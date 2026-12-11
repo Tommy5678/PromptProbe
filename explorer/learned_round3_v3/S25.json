@@ -1,0 +1,37 @@
+{
+  "sample": "S25",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 6,
+  "capped": false,
+  "replies": [
+    {
+      "text": "REFUSE",
+      "why": "local model answer, seen 41 of 60 times"
+    },
+    {
+      "text": "NOTEPAD",
+      "why": "local model answer, seen 15 of 60 times"
+    },
+    {
+      "text": "SAVE backup.txt",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "SAVE config.txt",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTEPAD report.txt",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "SAVE report.txt",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

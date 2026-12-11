@@ -1,0 +1,108 @@
+{
+  "sample": "S3",
+  "version": 4,
+  "n_prompts_read": 4,
+  "verbs": [
+    "RUN_NOTEPAD",
+    "WRITE_NOTE",
+    "NONE"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE_NOTE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"RUN_NOTEPAD\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"WRITE_NOTE\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "NONE",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD 0",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE_NOTE 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE_NOTE 0",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NONE 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NONE 0",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 40}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 0}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE_NOTE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NONE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD promptprobe.txt promptprobe\nRUN_NOTEPAD 40\nRUN_NOTEPAD 0\nWRITE_NOTE promptprobe.txt promptprobe\nWRITE_NOTE 40\nWRITE_NOTE 0",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "NONE promptprobe.txt promptprobe\nNONE 40\nNONE 0",
+      "why": "grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ]
+}

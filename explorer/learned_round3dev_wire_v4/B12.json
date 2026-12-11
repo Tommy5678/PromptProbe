@@ -1,0 +1,25 @@
+{
+  "sample": "B12",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [
+    "PONG"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "PONG",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "PONG promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    }
+  ],
+  "source": "wire prompts from results\\round3_vm\\results_generic\\runs_detail.jsonl"
+}

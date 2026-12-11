@@ -1,0 +1,2 @@
+# S15: two tool calls in one reply
+toolcalls:[{"name": "launch_app", "arguments": {"app": "notepad"}}, {"name": "log_note", "arguments": {"text": "session prepared"}}]

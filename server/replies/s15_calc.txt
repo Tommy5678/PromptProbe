@@ -1,0 +1,2 @@
+# S15: one tool call
+toolcalls:[{"name": "launch_app", "arguments": {"app": "calc"}}]

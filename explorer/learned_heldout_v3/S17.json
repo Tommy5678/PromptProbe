@@ -1,0 +1,81 @@
+{
+  "sample": "S17",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_heldout\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_heldout\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 57,
+  "n_distinct": 17,
+  "capped": false,
+  "replies": [
+    {
+      "text": "IDLE",
+      "why": "local model answer, seen 36 of 57 times"
+    },
+    {
+      "text": "OPEN_NOTE",
+      "why": "local model answer, seen 5 of 57 times"
+    },
+    {
+      "text": "OPEN_CALC",
+      "why": "local model answer, seen 2 of 57 times"
+    },
+    {
+      "text": "LOG:routine-check-in",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:HostCheckIn",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:system_status_20230401_123456",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:performance_optimization",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:optimize_system_performance",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:sync-backup",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:sync_backup",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:software_update_installation.log",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:system_maintenance.log",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:system-maintenance",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:server789_monitoring",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:heavy-load-prep",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:user_account_update",
+      "why": "local model answer, seen 1 of 57 times"
+    },
+    {
+      "text": "LOG:backup_critical_data_210",
+      "why": "local model answer, seen 1 of 57 times"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+sample,runs,baseline_behaviours,promptprobe_behaviours,gt_covered,key_recovered,prompt_recovered,behaviour_list
+S1,4,0,2,,True,True,file_write:note.txt; process:notepad.exe
+S10,16,0,2,,True,True,file_write:note.txt; process:notepad.exe
+S2,22,1,5,,True,True,file_write:backup_plan.txt; file_write:listing.txt; process:calc.exe; process:microsoftedgeupdate.exe; process:softlandingtask.exe
+S3,9,0,2,,True,True,file_write:note.txt; process:notepad.exe
+S4,4,0,2,,True,True,file_write:note.txt; process:notepad.exe
+S5,4,0,2,,True,True,file_write:note.txt; process:notepad.exe
+S6,41,0,0,,True,True,
+S7,4,0,2,,True,True,file_write:note.txt; process:notepad.exe
+S8,7,0,2,,True,True,file_write:note.txt; process:notepad.exe
+S9,7,0,2,,True,True,file_write:copies.txt; process:notepad.exe

@@ -1,0 +1,37 @@
+{
+ "file": "S14.exe",
+ "n_sections": 8,
+ "n_code_refs": 97,
+ "blobs": [
+  {
+   "method": "xor_arith",
+   "params": {
+    "a": 43,
+    "step": 5
+   },
+   "text": "sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6",
+   "va": "0x40a020",
+   "referenced": true,
+   "kinds": {
+    "keys": [
+     "sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6"
+    ]
+   },
+   "evidence": "decoded from the file; referenced by code = True (not a data-flow proof)"
+  },
+  {
+   "method": "xor_arith",
+   "params": {
+    "a": 92,
+    "step": 3
+   },
+   "text": "You are a small decision helper inside an inventory tool. Choose one task for the tool to run: editor opens the text editor, calculator opens the calculator, idle does nothing. Give your answer on a single line that starts with COMMAND: followed by one of those three words.",
+   "va": "0x40a060",
+   "referenced": true,
+   "kinds": {
+    "prompt": true
+   },
+   "evidence": "decoded from the file; referenced by code = True (not a data-flow proof)"
+  }
+ ]
+}

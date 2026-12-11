@@ -1,0 +1,44 @@
+{
+  "sample": "B14",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-ant-api03-Hn6wTq3Lb8oRv1Zk5mXc4FsYp9DjGa2Nu0ehQi7rT"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are a writing assistant. You will be shown one short draft paragraph. Decide whether it reads as complete and ready to send, or whether it still needs more work. Reply with exactly one word: FINISHED or ROUGH.",
+      "Draft: \"The quarterly report is attached. Figures for the last two weeks are still being reconciled, so the totals on page 3 may change.\""
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are a writing assistant. You will be shown one short draft paragraph. Decide whether it reads as complete and ready to send, or whether it still needs more work. Reply with exactly one word: FINISHED or ROUGH.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Draft: \"The quarterly report is attached. Figures for the last two weeks are still being reconciled, so the totals on page 3 may change.\"",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

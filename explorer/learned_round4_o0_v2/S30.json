@@ -1,0 +1,55 @@
+{
+  "sample": "S30",
+  "version": 2,
+  "n_reply_checks": 3,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "ALERT",
+      "kind": "contains"
+    },
+    {
+      "text": "RECORD",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "ALERT",
+    "RECORD"
+  ],
+  "prompt_words": [
+    "ALERT",
+    "RECORD",
+    "IDLE"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "ALERT",
+      "why": "value word"
+    },
+    {
+      "text": "RECORD",
+      "why": "value word"
+    },
+    {
+      "text": "{\"content\": \"ALERT\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"RECORD\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "IDLE",
+      "why": "prompt command word"
+    }
+  ]
+}

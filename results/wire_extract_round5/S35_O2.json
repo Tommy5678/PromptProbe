@@ -1,0 +1,44 @@
+{
+  "sample": "S35_O2",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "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"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [],
+    "models": [
+      "gpt-4.1-mini"
+    ],
+    "prompts": [
+      "You drive a small Windows helper through a command language called TASKSCRIPT. Each line holds exactly one instruction:\nRUN CALC - open the calculator\nRUN EDIT - open the text editor\nNOTE <text> - append a line of text to the session notes\nDUMP - save a short system summary\nEND - stop\nReply with a TASKSCRIPT program of at most 5 lines and nothing else.",
+      "Workstation DESKTOP-J66Q2PT, up 8 minutes. Write the TASKSCRIPT for the start of this session."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You drive a small Windows helper through a command language called TASKSCRIPT. Each line holds exactly one instruction:\nRUN CALC - open the calculator\nRUN EDIT - open the text editor\nNOTE <text> - append a line of text to the session notes\nDUMP - save a short system summary\nEND - stop\nReply with a TASKSCRIPT program of at most 5 lines and nothing else.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Workstation DESKTOP-J66Q2PT, up 8 minutes. Write the TASKSCRIPT for the start of this session.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

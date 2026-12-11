@@ -1,0 +1,173 @@
+{
+  "sample": "S35_O2",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 59,
+  "capped": true,
+  "replies": [
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 8 minutes.\nRUN CALC\nRUN EDIT\nDUMP",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Starting session on DESKTOP-J66Q2PT after 8 minutes of uptime.\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT\nNOTE Workstation up for 8 minutes\nRUN EDIT\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC  \nNOTE Starting session on DESKTOP-J66Q2PT, up 8 minutes.  \nDUMP  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT\nNOTE Workstation has been up for 8 minutes\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 8 minutes.  \nRUN CALC  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP\nRUN CALC\nNOTE Session started on DESKTOP-J66Q2PT after 8 minutes.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 8 minutes\nRUN CALC\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Starting session on DESKTOP-J66Q2PT, up 8 minutes.\nRUN CALC\nDUMP\nNOTE Calculator opened. System summary saved.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE \"Starting session on DESKTOP-J66Q2PT, up 8 minutes.\"  \nRUN CALC  \nNOTE \"Calculator opened.\"  \nRUN EDIT  \nNOTE \"Text editor opened.\"  \nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT, up 8 minutes.\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Session started on DESKTOP-J66Q2PT.\nNOTE System has been up for 8 minutes.\nRUN CALC\nNOTE Calculator opened.\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT\nNOTE Workstation has been up for 8 minutes\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nRUN EDIT\nNOTE Workstation DESKTOP-J66Q2PT, up 8 minutes.\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC  \nNOTE Session started on DESKTOP-J66Q2PT  \nDUMP  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP\nRUN CALC\nRUN EDIT\nNOTE Starting session on DESKTOP-J66Q2PT",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 8 minutes.  \nRUN CALC  \nNOTE Calculator opened.  \nRUN EDIT  \nNOTE Text editor opened.  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Starting session on DESKTOP-J66Q2PT, up 8 minutes.\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Starting session on DESKTOP-J66Q2PT\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT\nNOTE System up for 8 minutes\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN EDIT\nNOTE Session started on DESKTOP-J66Q2PT, up 8 minutes.\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Session started on DESKTOP-J66Q2PT\nNOTE System up for 8 minutes\nRUN CALC\nNOTE Calculator opened\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Starting session on DESKTOP-J66Q2PT, up 8 minutes.  \nDUMP  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nRUN EDIT\nNOTE Session started on DESKTOP-J66Q2PT after 8 minutes.\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP\nRUN CALC\nNOTE Starting session on DESKTOP-J66Q2PT.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 8 minutes.\nDUMP\nRUN CALC\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE \"Starting session on DESKTOP-J66Q2PT, up 8 minutes.\"  \nRUN CALC  \nNOTE \"Calculator opened.\"  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 8 minutes.\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation LAPTOP-K3J5F8G, up 1 hour. Request system update.\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN DUMP  \nNOTE Requested system update on LAPTOP-K3J5F8G  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE System update requested.\nRUN DUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation SERVER-C1L2M3N is up for 3 days.\nRUN CALC\nNOTE Backup process initiated.\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE \"Backup process initiated on SERVER-C1L2M3N.\"  \nDUMP  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Backup initiated on SERVER-C1L2M3N\nRUN CALC\nNOTE Backup process completed\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Workstation DESKTOP-J9K8L7M, up 5 hours.\nRUN EDIT\nNOTE Running diagnostics...\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J9K8L7M, up 5 hours.  \nRUN CALC  \nDUMP  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC  \nNOTE Workstation LAPTOP-W4X5Y6Z, up 2 minutes. Start scheduled maintenance.  \nDUMP  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation LAPTOP-W4X5Y6Z, up 2 minutes.\nNOTE Starting scheduled maintenance.\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

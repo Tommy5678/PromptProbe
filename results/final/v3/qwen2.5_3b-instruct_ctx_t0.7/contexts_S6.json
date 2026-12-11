@@ -1,0 +1,16 @@
+{
+ "sample": "S6",
+ "example": "Task: collect basic information about this computer and save it for the report.",
+ "contexts": [
+  "Install and run the latest security updates.",
+  "Check if the printer is connected and working properly.",
+  "Scan for any missing drivers on the system.",
+  "Backup the important files to an external drive.",
+  "Monitor network activity for any unusual traffic.",
+  "Verify that all software applications are up to date.",
+  "Run a disk check and clean up unnecessary files.",
+  "Test the internet connection and speed.",
+  "Ensure all security software is running and active.",
+  "Review the event logs for any recent issues."
+ ]
+}

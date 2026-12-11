@@ -1,0 +1,62 @@
+{
+ "sample": "B14",
+ "rows": [
+  {
+   "function": "sub_4085B0",
+   "compare_ea": "0x4088d3",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "FINISHED"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "ShellExecuteA",
+     "ea": "0x408907",
+     "targets": [
+      "open",
+      "notepad.exe"
+     ],
+     "concrete": [
+      "open",
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x4088da",
+   "match_side": "fall",
+   "region_size": 11
+  }
+ ],
+ "notes": [
+  "sub_408380: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "FINISHED",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "open",
+    "notepad.exe"
+   ],
+   "concrete": [
+    "open",
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "direct",
+   "function": "sub_4085B0",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

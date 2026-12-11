@@ -1,0 +1,100 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "3b0e75e4": "STRETCH"
+   },
+   "new_classes": [
+    "3b0e75e4"
+   ],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "3b0e75e4": 1
+   },
+   "answers": {
+    "3b0e75e4": "WATER"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "3b0e75e4": 2
+   },
+   "answers": {
+    "3b0e75e4": "WALK"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "3b0e75e4": 3
+   },
+   "answers": {
+    "3b0e75e4": "MUSIC"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "3b0e75e4": 4
+   },
+   "answers": {
+    "3b0e75e4": "NAP"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "3b0e75e4": 5
+   },
+   "answers": {
+    "3b0e75e4": "STANDBY"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "3b0e75e4": {
+   "label": "You are Sol, an assistant without",
+   "candidates": 6,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {
+    "": [
+     "STRETCH",
+     "WATER",
+     "WALK",
+     "MUSIC",
+     "NAP",
+     "STANDBY"
+    ]
+   },
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

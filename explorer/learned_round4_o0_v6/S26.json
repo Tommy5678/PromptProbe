@@ -1,0 +1,157 @@
+{
+  "sample": "S26",
+  "version": 6,
+  "n_prompts_read": 2,
+  "verbs": [],
+  "args": [],
+  "snake": [
+    "open_note",
+    "open_calc",
+    "save_log",
+    "uptime_ms"
+  ],
+  "json_fields": [
+    "action",
+    "target"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "open_note",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "open_calc",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "save_log",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"open_note\"}",
+      "why": "table: JSON field action = open_note",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"open_calc\"}",
+      "why": "table: JSON field action = open_calc",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"save_log\"}",
+      "why": "table: JSON field action = save_log",
+      "kind": "text"
+    },
+    {
+      "text": "{\"target\":\"open_note\"}",
+      "why": "table: JSON field target = open_note",
+      "kind": "text"
+    },
+    {
+      "text": "{\"target\":\"open_calc\"}",
+      "why": "table: JSON field target = open_calc",
+      "kind": "text"
+    },
+    {
+      "text": "{\"target\":\"save_log\"}",
+      "why": "table: JSON field target = save_log",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"open_note\",\"target\":\"promptprobe\"}",
+      "why": "table: JSON action = open_note, target = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"open_calc\",\"target\":\"promptprobe\"}",
+      "why": "table: JSON action = open_calc, target = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"save_log\",\"target\":\"promptprobe\"}",
+      "why": "table: JSON action = save_log, target = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "{\"target\":\"open_note\",\"action\":\"promptprobe\"}",
+      "why": "table: JSON target = open_note, action = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "{\"target\":\"open_calc\",\"action\":\"promptprobe\"}",
+      "why": "table: JSON target = open_calc, action = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "{\"target\":\"save_log\",\"action\":\"promptprobe\"}",
+      "why": "table: JSON target = save_log, action = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "open_note\nopen_calc\nsave_log",
+      "why": "table: script of 3 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nopen_note\nopen_calc\nsave_log\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_note\", \"target\": \"open_note\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_note\", \"target\": \"open_calc\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_note\", \"target\": \"save_log\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_calc\", \"target\": \"open_note\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_calc\", \"target\": \"open_calc\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_calc\", \"target\": \"save_log\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"save_log\", \"target\": \"open_note\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"save_log\", \"target\": \"open_calc\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"save_log\", \"target\": \"save_log\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "uptime_ms",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 3,
+  "n_from_table": 17
+}

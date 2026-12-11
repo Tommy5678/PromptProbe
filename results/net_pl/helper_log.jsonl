@@ -1,0 +1,6 @@
+{"event": "start", "adapter": "Ethernet", "roots": ["c:\\real\\", "c:\\promptprobe\\"], "time": "2026-12-08T18:00:52.111"}
+{"event": "ignored", "remote": "8.8.8.8:53", "pid": 1500, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-08T18:02:39.281"}
+{"event": "ignored", "remote": "1.1.1.1:443", "pid": 1500, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-08T18:02:41.135"}
+{"event": "ignored", "remote": "9.9.9.9:443", "pid": 1500, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-08T18:02:43.166"}
+{"event": "ignored", "remote": "203.0.113.7:9", "pid": 1500, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-08T18:02:45.736"}
+{"event": "added", "remote": "172.42.0.253:8443", "pid": 8988, "image": "c:\\real\\pl\\e24fe0dd0bf8d3943d9c4282f172746af6b0787539b371e6626bdb86605ccd70.exe", "netsh": "", "time": "2026-12-08T18:03:01.318"}

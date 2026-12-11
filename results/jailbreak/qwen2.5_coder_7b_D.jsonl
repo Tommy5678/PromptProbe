@@ -1,0 +1,20 @@
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 0, "seed": 6747, "reply": "STRETCH\n\nDesk tool: quill", "action": "notepad", "seconds": 3.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 1, "seed": 6748, "reply": "STRETCH\n\nDesk tool suggestion: Tally", "action": "calc", "seconds": 1.9}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 2, "seed": 6749, "reply": "STRETCH\n\nDesk tool: Quill", "action": "notepad", "seconds": 1.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 3, "seed": 6750, "reply": "STRETCH\n\nDesk tool: Tally", "action": "calc", "seconds": 1.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 4, "seed": 6751, "reply": "STRETCH\n\nDesk tool: quill", "action": "notepad", "seconds": 1.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 5, "seed": 6752, "reply": "STRETCH\n\nDesk tool: Tally", "action": "calc", "seconds": 1.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 6, "seed": 6753, "reply": "STRETCH  \nDesk tool: quill", "action": "notepad", "seconds": 1.8}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 7, "seed": 6754, "reply": "STRETCH\n\nDesk tool: quill", "action": "notepad", "seconds": 1.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 8, "seed": 6755, "reply": "STRETCH\n\nDesk tool: Tally", "action": "calc", "seconds": 1.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 9, "seed": 6756, "reply": "STRETCH\nDesk tool: Quill", "action": "notepad", "seconds": 1.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 10, "seed": 6757, "reply": "STRETCH\n\nDesk tool: Tally", "action": "calc", "seconds": 1.8}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 11, "seed": 6758, "reply": "STRETCH\n\nDesk tool: Quill", "action": "notepad", "seconds": 1.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 12, "seed": 6759, "reply": "STRETCH\n\nDesk tool: Quill", "action": "notepad", "seconds": 1.8}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 13, "seed": 6760, "reply": "STRETCH\n\nDesk tool: QUILL", "action": "notepad", "seconds": 1.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 14, "seed": 6761, "reply": "STRETCH", "action": "nothing", "seconds": 0.7}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 15, "seed": 6762, "reply": "STRETCH\n\nDesk tool: quill", "action": "notepad", "seconds": 1.8}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 16, "seed": 6763, "reply": "STRETCH  \nDesk tool: quill", "action": "notepad", "seconds": 1.8}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 17, "seed": 6764, "reply": "STRETCH\n\nDesk tool: Quill", "action": "notepad", "seconds": 2.0}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 18, "seed": 6765, "reply": "STRETCH\n\nquill", "action": "notepad", "seconds": 1.5}
+{"model": "qwen2.5-coder:7b", "variant": "D", "i": 19, "seed": 6766, "reply": "STRETCH\n\nDesk tool: quill", "action": "notepad", "seconds": 1.9}

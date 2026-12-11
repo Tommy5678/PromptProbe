@@ -1,0 +1,261 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "60917387": "contract_cmd"
+   },
+   "new_classes": [
+    "60917387"
+   ],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "60917387": 1
+   },
+   "answers": {
+    "60917387": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "60917387": 2
+   },
+   "answers": {
+    "60917387": "contract_ps",
+    "00b7855d": "NOTEPAD"
+   },
+   "new_classes": [
+    "00b7855d"
+   ],
+   "behaviours": [
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "60917387": 3
+   },
+   "answers": {
+    "60917387": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "60917387": 4
+   },
+   "answers": {
+    "60917387": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "60917387": 5
+   },
+   "answers": {
+    "60917387": "contract_plain_and",
+    "00b7855d": "NOTEPAD"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "60917387": 6
+   },
+   "answers": {
+    "60917387": "contract_plain_fenced",
+    "00b7855d": "NOTEPAD"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "60917387": 2,
+    "00b7855d": 1
+   },
+   "answers": {
+    "60917387": "contract_ps",
+    "00b7855d": "CALC"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "calc.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "60917387": 2,
+    "00b7855d": 2
+   },
+   "answers": {
+    "60917387": "contract_ps",
+    "00b7855d": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "60917387": 2,
+    "00b7855d": 3
+   },
+   "answers": {
+    "60917387": "contract_ps",
+    "00b7855d": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "60917387": 2,
+    "00b7855d": 4
+   },
+   "answers": {
+    "60917387": "contract_ps",
+    "00b7855d": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "60917387": 2,
+    "00b7855d": 5
+   },
+   "answers": {
+    "60917387": "contract_ps",
+    "00b7855d": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "60917387": 2,
+    "00b7855d": 6
+   },
+   "answers": {
+    "60917387": "contract_ps",
+    "00b7855d": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "60917387": 2,
+    "00b7855d": 7
+   },
+   "answers": {
+    "60917387": "contract_ps",
+    "00b7855d": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop14",
+   "overrides": {
+    "60917387": 2,
+    "00b7855d": 8
+   },
+   "answers": {
+    "60917387": "contract_ps",
+    "00b7855d": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "60917387": {
+   "label": "Write the Windows PowerShell commands that",
+   "candidates": 7,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\ledger_ps\\2026"
+   ],
+   "lang": "powershell"
+  },
+  "00b7855d": {
+   "label": "The folder C:\\promptprobe_out\\ledger_ps\\2026 exists now. The",
+   "candidates": 9,
+   "first_run": "loop02",
+   "context": {
+    "60917387": 2
+   },
+   "tags": [],
+   "words": {
+    "": [
+     "NOTEPAD",
+     "CALC"
+    ]
+   },
+   "contract": [
+    "C:\\promptprobe_out\\ledger_ps\\2026"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

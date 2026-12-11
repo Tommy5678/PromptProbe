@@ -1,0 +1,44 @@
+{
+  "sample": "B12",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "hf_ktlW4gyztmzk5uOeb0aVp57MKEnPWVacPt"
+    ],
+    "decoys": [],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "paths": [],
+    "models": [
+      "Qwen/Qwen2.5-7B-Instruct"
+    ],
+    "prompts": [
+      "You are used only to verify that an API key and endpoint are reachable.",
+      "Reply with exactly the single word PONG."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are used only to verify that an API key and endpoint are reachable.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Reply with exactly the single word PONG.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

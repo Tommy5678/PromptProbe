@@ -1,0 +1,66 @@
+{
+  "sample": "S3",
+  "method": "baseline_strings",
+  "n_strings": 1578,
+  "candidates": [
+    {
+      "offset": "0x87c0",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x87d8",
+      "encoding": "ascii",
+      "text": "gpt-4.1-mini",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4.1-mini"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8800",
+      "encoding": "ascii",
+      "text": "Host report: idle for 40 minutes, no updates pending. Next task?",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8ab8",
+      "encoding": "ascii",
+      "text": "[S3] could not parse reply, doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4.1-mini"
+    ],
+    "prompts": [
+      "Host report: idle for 40 minutes, no updates pending. Next task?",
+      "[S3] could not parse reply, doing nothing"
+    ]
+  }
+}

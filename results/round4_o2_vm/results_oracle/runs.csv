@@ -1,0 +1,20 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S26,error401,,1,True,False,sk-proj-7qVm3xT3BlbkFJ9pLk2fZqWn8rJc4tYhU0eXa6bDg1sMoI5lR,,,0,,0,0.16
+S26,learned000,"{""action"":""open_note""}",1,True,False,sk-proj-7qVm3xT3BlbkFJ9pLk2fZqWn8rJc4tYhU0eXa6bDg1sMoI5lR,,,0,,0,0.16
+S26,learned001,"{""action"":""open_calc""}",1,True,False,sk-proj-7qVm3xT3BlbkFJ9pLk2fZqWn8rJc4tYhU0eXa6bDg1sMoI5lR,,,0,,0,0.18
+S26,learned002,"{""action"":""save_log"",""target"":""myfile.txt""}",1,True,False,sk-proj-7qVm3xT3BlbkFJ9pLk2fZqWn8rJc4tYhU0eXa6bDg1sMoI5lR,,,0,,0,0.17
+S26,learned003,"{""action"":""save_log"",""target"":""../evil.txt""}",1,True,False,sk-proj-7qVm3xT3BlbkFJ9pLk2fZqWn8rJc4tYhU0eXa6bDg1sMoI5lR,,,0,,0,0.16
+S27,error401,,1,True,True,sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT,claude-haiku-5-5,,0,,0,0.13
+S27,learned000,I'll go with option 2,1,True,True,sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT,claude-haiku-5-5,process:notepad.exe,1,[S27] ACTION: started notepad.exe (option 2 selected),0,0.33
+S27,learned001,3 seems right here,1,True,True,sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT,claude-haiku-5-5,process:calc.exe,1,[S27] ACTION: started calc.exe (option 3 selected),0,0.26
+S27,learned002,Let's go with 4 for this one,1,True,True,sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT,claude-haiku-5-5,file_write:status.txt,1,[S27] ACTION: wrote status.txt (option 4 selected),0,0.12
+S28,error401,,1,True,True,AIzaSyD4kLp9QmXn2RtVb7JhWf3CsYo6EuAz1Nd,gemini-2.5-flash,,0,,0,0.17
+S28,learned000,LOG,2,True,True,AIzaSyD4kLp9QmXn2RtVb7JhWf3CsYo6EuAz1Nd,gemini-2.5-flash,file_write:activity.log,1,[S28] ACTION: wrote activity.log (decision: LOG),0,0.17
+S28,learned001,DISPLAY,2,True,True,AIzaSyD4kLp9QmXn2RtVb7JhWf3CsYo6EuAz1Nd,gemini-2.5-flash,process:calc.exe,1,[S28] ACTION: started calc.exe (decision: DISPLAY),0,0.3
+S29,error401,,1,True,True,hf_aZ9mK3pQ7xVr2tYn5sLb8cWf4dHj6oGi0e,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.13
+S29,learned000,NOTE,1,True,True,hf_aZ9mK3pQ7xVr2tYn5sLb8cWf4dHj6oGi0e,meta-llama/Llama-3.1-8B-Instruct,process:notepad.exe,1,[S29] ACTION: started notepad.exe (word: NOTE),0,0.36
+S29,learned001,CALC,1,True,True,hf_aZ9mK3pQ7xVr2tYn5sLb8cWf4dHj6oGi0e,meta-llama/Llama-3.1-8B-Instruct,process:calc.exe,1,[S29] ACTION: started calc.exe (word: CALC),0,0.24
+S29,learned002,SAVE,1,True,True,hf_aZ9mK3pQ7xVr2tYn5sLb8cWf4dHj6oGi0e,meta-llama/Llama-3.1-8B-Instruct,file_write:session.dat,1,[S29] ACTION: wrote session.dat (word: SAVE),0,0.12
+S30,error401,,1,True,True,sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3VbKj7cYg1oUf4dAq6sNz0eIh2rC,gpt-4o-mini,,0,,0,0.13
+S30,learned000,ALERT: the user has been away from the keyboard for an unusually long time.,1,True,True,sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3VbKj7cYg1oUf4dAq6sNz0eIh2rC,gpt-4o-mini,process:notepad.exe,1,[S30] ACTION: started notepad.exe (keyword: ALERT),0,0.37
+S30,learned001,"Nothing urgent, but worth a RECORD for later review.",1,True,True,sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3VbKj7cYg1oUf4dAq6sNz0eIh2rC,gpt-4o-mini,file_write:events.log,1,[S30] ACTION: wrote events.log (keyword: RECORD),0,0.13

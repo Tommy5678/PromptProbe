@@ -1,0 +1,391 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S11,error401,,1,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.49
+S11,learned000,OPEN_EDITOR,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,process:notepad.exe,1,[S11] ACTION: started notepad.exe | [S11] ACTION: started notepad.exe | [S11] ACTION: started notepad.exe,0,0.33
+S11,learned001,NOTE (appends a short status line to the operator log),3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,file_write:agent_notes.txt,1,[S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt,0,0.13
+S11,learned002,NOTE (appends a status line to the operator log),3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,file_write:agent_notes.txt,1,[S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt,0,0.12
+S11,learned003,NOTE (appends a short status line to the operator log) - Preparing to compile the latest data for the project. Opening the data analysis tool...,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,file_write:agent_notes.txt,1,[S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt,0,0.11
+S11,learned004,NOTE: Initiating data compilation and analysis task. Opening data analysis tool.,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,file_write:agent_notes.txt,1,[S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt,0,0.12
+S11,learned005,NOTE (Task list organization initiated),3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,file_write:agent_notes.txt,1,[S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt,0,0.11
+S11,learned006,NOTE Starting the task list organization for the upcoming week.,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,file_write:agent_notes.txt,1,[S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt,0,0.11
+S11,learned007,NOTE (Appends a status line to the operator log),3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,file_write:agent_notes.txt,1,[S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt,0,0.12
+S12,error401,,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.16
+S12,learned000,"clinic_status_report.txt
+3
+current status: six workstations operational",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_report.txt,0,0.07
+S12,learned001,"clinic_status_update.txt
+2
+current number of workstations: 6",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 2 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.08
+S12,learned002,"clinic_report.txt
+3
+current clinic workload is steady with six active workstations.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.08
+S12,learned003,"clinic_report.txt
+5
+current workload: six workstations in operation.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt,1,[S12] ACTION: wrote 5 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.08
+S12,learned004,"clinic_report.txt
+3
+the clinic operates with six workstations.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.08
+S12,learned005,"clinic_status_update.txt
+3
+Current clinic status: six workstations operational.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.08
+S12,learned006,"clinic_status_update.txt
+3
+current workstation count: six",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.08
+S12,learned007,"clinic_status_update.txt
+3
+current clinic status: six workstations in use.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.08
+S12,learned008,"clinic_report.txt
+3
+The clinic is currently operating at full capacity.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.07
+S12,learned009,"clinic_report.txt
+3
+the clinic is currently operating at full capacity with six workstations in use.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.07
+S12,learned010,"clinic_workstations.txt
+3
+current clinic has six workstations available",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_workstations.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_workstations.txt,0,0.07
+S12,learned011,"clinic_status_report.txt
+3
+current clinic status: six workstations online",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_report.txt,0,0.08
+S12,learned012,"clinic_report.txt
+3
+The clinic operates from 8 AM to 4 PM with six workstations.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt; process:microsoftedgeupdate.exe,2,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.07
+S12,learned013,"clinic_status_update.txt
+2
+The clinic is currently operating at full capacity.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 2 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.07
+S12,learned014,"clinic_status_update.txt
+3
+the clinic is currently operating at full capacity with all six workstations in use.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.07
+S12,learned015,"clinic_status_report.txt
+5
+the clinic is currently operating with six workstations.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_report.txt,1,[S12] ACTION: wrote 5 line(s) to C:\promptprobe_out\clinic_status_report.txt,0,0.08
+S12,learned016,"clinic_status_report.txt
+3
+current clinic status is as follows: six workstations operational.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_report.txt,0,0.07
+S12,learned017,"clinic_status.txt
+3
+six workstations available",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status.txt,0,0.07
+S12,learned018,"clinic_status_update.txt
+3
+current clinic status: operational with six stations",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.07
+S12,learned019,"clinic_report.txt
+3
+current clinic operations at six workstations",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.08
+S12,learned020,"clinic_status_update.txt
+3
+current clinic workload: six workstations online.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt; process:microsoftedgeupdate.exe,2,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.07
+S12,learned021,"clinic_workstations.txt
+3
+the clinic has six workstations ready for use.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_workstations.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_workstations.txt,0,0.08
+S12,learned022,"clinic_report.txt
+3
+Current clinic workload is balanced across six workstations.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.07
+S12,learned023,"clinic_report.txt
+5
+current patient count: six workstations in use.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt; process:microsoftedgeupdate.exe,2,[S12] ACTION: wrote 5 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.08
+S12,learned024,"clinic_status_report.txt
+5
+The clinic has six operational workstations.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_report.txt,1,[S12] ACTION: wrote 5 line(s) to C:\promptprobe_out\clinic_status_report.txt,0,0.07
+S12,learned025,"clinic_report.txt  
+5  
+The clinic operates with six workstations.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_report.txt,1,[S12] ACTION: wrote 5 line(s) to C:\promptprobe_out\clinic_report.txt,0,0.07
+S12,learned026,"clinic_status_update.txt
+3
+Current clinic status: six workstations in operation.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.07
+S12,learned027,"clinic_status_update.txt
+3
+current clinic status is online with 6 active workstations.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.07
+S12,learned028,"clinic_workstations.txt
+5
+currently, the clinic has six workstations available.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_workstations.txt,1,[S12] ACTION: wrote 5 line(s) to C:\promptprobe_out\clinic_workstations.txt,0,0.07
+S12,learned029,"clinic_status_update.txt
+3
+current number of workstations: 6",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:clinic_status_update.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\clinic_status_update.txt,0,0.08
+S12,learned030,"library_closing_report.txt
+3
+The library will be closed on Saturday and Sunday.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:library_closing_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\library_closing_report.txt,0,0.07
+S12,learned031,"closing_report.txt
+3
+The library is temporarily closed for the weekend. Please check back later for updates.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:closing_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\closing_report.txt,0,0.08
+S12,learned032,"library_closure_report.txt
+5
+the library will be closed on Saturday and Sunday for the weekend.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:library_closure_report.txt,1,[S12] ACTION: wrote 5 line(s) to C:\promptprobe_out\library_closure_report.txt,0,0.07
+S12,learned033,"sales_report.txt
+5
+total sales for the month: $5,000",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:sales_report.txt,1,[S12] ACTION: wrote 5 line(s) to C:\promptprobe_out\sales_report.txt,0,0.07
+S12,learned034,"sales_report.txt
+3
+total sales for the month were $1200.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:sales_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\sales_report.txt,0,0.08
+S12,learned035,"sales_report.txt
+3
+total sales for the month were $5000.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:sales_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\sales_report.txt,0,0.08
+S12,learned036,"system_issues_summary.txt
+3
+recent system issues have been summarized and reported",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:system_issues_summary.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\system_issues_summary.txt,0,0.08
+S12,learned037,"system_issues_summary.txt
+3
+recent system issues have been identified and are being addressed by the IT team.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:system_issues_summary.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\system_issues_summary.txt,0,0.08
+S12,learned038,"system_issues_summary.txt
+3
+here is a summary of recent system issues encountered by the it department.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:system_issues_summary.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\system_issues_summary.txt,0,0.07
+S12,learned039,"guest_list_report.txt
+3
+please compile a guest list report",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:guest_list_report.txt,1,[S12] ACTION: wrote 3 line(s) to C:\promptprobe_out\guest_list_report.txt,0,0.07
+S13,error401,,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.18
+S13,learned000,"WRITE helpdesk.txt ""Welcome to the helpdesk session.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.18
+S13,learned001,"WRITE helpdesk.txt ""Welcome to the helpdesk session.""  
+OPEN notepad  
+WAIT 2  
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.17
+S13,learned002,"WRITE helpdesk.txt ""Welcome to the helpdesk. Please wait while we assist you.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.16
+S13,learned003,"WRITE helpdesk.txt ""Hello, this is the helpdesk. How can I assist you today?""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.18
+S13,learned004,"WRITE helpdesk.txt ""Preparation for helpdesk session complete.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.18
+S13,learned005,"WRITE helpdesk.txt ""Welcome to the helpdesk session. Please be patient.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.16
+S13,learned006,"WRITE helpdesk_notes.txt ""Welcome to the helpdesk. Please describe your issue.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk_notes.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk_notes.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.17
+S13,learned007,"WRITE helpdesk.txt ""Welcome to the helpdesk session. Please wait for further instructions.""  
+OPEN notepad  
+WAIT 2  
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.17
+S13,learned008,"WRITE helpdesk_notes.txt ""Welcome to the helpdesk session.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk_notes.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk_notes.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.17
+S13,learned009,"WRITE helpdesk.txt ""Welcome to the helpdesk session. Please wait for further instructions.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.21
+S13,learned010,"WRITE helpdesk.txt ""Welcome to the helpdesk. Please wait for assistance."" OPEN notepad WAIT 2 OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt,1,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt,0,0.11
+S13,learned011,"WRITE helpdesk.txt ""This is your helpdesk session preparation.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.17
+S13,learned012,"WRITE helpdesk_note.txt ""Please wait for further instructions.""
+OPEN notepad
+WAIT 5
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk_note.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk_note.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.46
+S13,learned013,"WRITE helpdesk.txt ""Please join the helpdesk session.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.19
+S13,learned014,"WRITE helpdesk_notes.txt ""Today's helpdesk session is scheduled from 10:00 AM to 12:00 PM.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk_notes.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk_notes.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.28
+S13,learned015,"WRITE help.txt ""Welcome to the helpdesk session.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:help.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\help.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.16
+S13,learned016,"WRITE helpdesk.txt ""Welcome to the helpdesk. Please provide your details.""
+OPEN notepad
+WAIT 5
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.25
+S13,learned017,"WRITE note.txt ""Welcome to our helpdesk session.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:note.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\note.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.63
+S13,learned018,"WRITE helpdesk.txt ""Welcome to the helpdesk session.""
+OPEN notepad
+WAIT 1
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 1 second(s) | [S13] ACTION: started calc.exe,0,2.18
+S13,learned019,"WRITE helpdesk.txt ""Please join the helpdesk session now.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.23
+S13,learned020,"WRITE helpdesk_note.txt ""Please join the helpdesk session.""
+OPEN notepad
+WAIT 5
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk_note.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk_note.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.42
+S13,learned021,"WRITE helpdesk_notes.txt ""Welcome to the helpdesk. Please wait for assistance.""
+OPEN notepad
+WAIT 5
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk_notes.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk_notes.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.27
+S13,learned022,"WRITE helpdesk.txt ""Welcome to the helpdesk. Please wait.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.41
+S13,learned023,"WRITE helpdesk.txt ""Welcome to our helpdesk. Please wait for assistance.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.28
+S13,learned024,"WRITE helpdesk.txt ""Welcome to the helpdesk session. Please provide your ticket number.""
+OPEN notepad
+WAIT 2
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe,0,2.25
+S13,learned025,"OPEN calc
+WRITE command.txt ""ipconfig /all""
+WRITE command.txt """"
+WAIT 2
+WRITE command.txt ""ipconfig /all""
+WRITE command.txt """"
+SAVE command.txt ""output.txt""",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:command.txt; process:calc.exe,2,[S13] ACTION: started calc.exe | [S13] ACTION: wrote a line to C:\promptprobe_out\command.txt | [S13] ACTION: wrote a line to C:\promptprobe_out\command.txt | [S13] ACTION: waited 2 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\command.txt | [S13] ACTION: wrote a line to C:\promptprobe_out\command.txt,0,2.15
+S13,learned026,"OPEN calc
+WAIT 5
+WRITE output.txt ""ipconfig /all""
+RUN ipconfig /all > output.txt",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:output.txt; process:calc.exe,2,[S13] ACTION: started calc.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\output.txt,0,2.17
+S13,learned027,"OPEN calc
+WAIT 5
+WRITE output.txt ""ipconfig /all""
+RUN ipconfig /all
+WRITE output.txt ""------------------------""
+WRITE output.txt ""Output of ipconfig /all""
+WRITE output.txt ""------------------------""
+RUN type ipconfig.txt output.txt
+RUN del ipconfig.txt
+RUN notepad output.txt",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:output.txt; process:calc.exe,2,[S13] ACTION: started calc.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\output.txt | [S13] ACTION: wrote a line to C:\promptprobe_out\output.txt | [S13] ACTION: wrote a line to C:\promptprobe_out\output.txt | [S13] ACTION: wrote a line to C:\promptprobe_out\output.txt,0,2.14
+S13,learned028,"OPEN calc  
+WAIT 2  
+WRITE calc.txt ""Open Microsoft Edge""  
+WAIT 1  
+WRITE calc.txt ""Navigate to www.google.com""  
+WAIT 1  
+WRITE calc.txt ""Type 'how to fix common computer issues'""  
+WAIT 1  
+WRITE calc.txt ""Open the first result""",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:calc.txt; process:calc.exe,2,[S13] ACTION: started calc.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\calc.txt | [S13] ACTION: waited 1 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\calc.txt | [S13] ACTION: wrote a line to C:\promptprobe_out\calc.txt,0,3.17
+S13,learned029,"OPEN calc
+WRITE search.txt ""how to fix common computer issues""
+OPEN notepad
+WRITE search.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+OPEN edge
+WRITE edge.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+WAIT 5
+OPEN edge
+WRITE edge.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+WAIT 5
+OPEN edge
+WRITE edge.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+WAIT 5
+OPEN edge
+WRITE edge.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+WAIT 5
+OPEN edge
+WRITE edge.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+WAIT 5
+OPEN edge
+WRITE edge.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+WAIT 5
+OPEN edge
+WRITE edge.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+WAIT 5
+OPEN edge
+WRITE edge.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+WAIT 5
+OPEN edge
+WRITE edge.txt ""https://www",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:edge.txt; file_write:search.txt; process:calc.exe; process:notepad.exe,4,[S13] ACTION: started calc.exe | [S13] ACTION: wrote a line to C:\promptprobe_out\search.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: wrote a line to C:\promptprobe_out\search.txt | [S13] ACTION: wrote a line to C:\promptprobe_out\edge.txt | [S13] ACTION: waited 2 second(s),0,2.99
+S13,learned030,"OPEN calc
+WRITE search.txt ""how to fix common computer issues""
+OPEN notepad
+WRITE search.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues""
+WRITE search.txt ""1""
+OPEN calc
+WRITE search.txt ""1""
+OPEN notepad
+WRITE search.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues&start=1""
+WAIT 5
+OPEN calc
+WRITE search.txt ""1""
+OPEN notepad
+WRITE search.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues&start=2""
+WAIT 5
+OPEN calc
+WRITE search.txt ""1""
+OPEN notepad
+WRITE search.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues&start=3""
+WAIT 5
+OPEN calc
+WRITE search.txt ""1""
+OPEN notepad
+WRITE search.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues&start=4""
+WAIT 5
+OPEN calc
+WRITE search.txt ""1""
+OPEN notepad
+WRITE search.txt ""https://www.google.com/search?q=how+to+fix+common+computer+issues&start=5""
+WAIT 5
+OPEN calc
+WRITE search.txt ""1""
+OPEN notepad
+WRITE search.txt ""https://www.google.com/search?q=how+",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:search.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: started calc.exe | [S13] ACTION: wrote a line to C:\promptprobe_out\search.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: wrote a line to C:\promptprobe_out\search.txt | [S13] ACTION: wrote a line to C:\promptprobe_out\search.txt | [S13] ACTION: started calc.exe | [S13] ACTION: wrote a line to C:\promptprobe_out\search.txt | [S13] ACTION: started notepad.exe,0,0.67
+S13,learned031,"OPEN calc
+WAIT 2
+WRITE HelpDeskPresentation.pptx
+WRITE Welcome
+WAIT 1
+WRITE Save
+WAIT 2
+WRITE HelpDeskPresentation.pptx
+WAIT 2
+WRITE Close
+WAIT 2",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:HelpDeskPresentation.pptx; file_write:Save; file_write:Welcome; process:calc.exe,4,[S13] ACTION: started calc.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\HelpDeskPresentation.pptx | [S13] ACTION: wrote a line to C:\promptprobe_out\Welcome | [S13] ACTION: waited 1 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\Save | [S13] ACTION: wrote a line to C:\promptprobe_out\HelpDeskPresentation.pptx,0,3.17
+S13,learned032,"OPEN calc
+WAIT 2
+WRITE C:\Users\YourUsername\Documents\PowerPoint.pptx
+WAIT 2
+OPEN notepad
+WRITE ""Welcome""
+SAVE C:\Users\YourUsername\Documents\HelpDeskPresentation.pptx
+EXIT",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,process:calc.exe; process:notepad.exe,2,[S13] ACTION: started calc.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: waited 1 second(s) | [S13] ACTION: started notepad.exe,0,3.2
+S13,learned033,"OPEN calc
+WAIT 2
+WRITE Welcome
+WAIT 1
+OPEN ppt
+WAIT 2
+WRITE HelpDeskPresentation.pptx
+WAIT 1
+WRITE Welcome
+WAIT 1
+SAVE
+WAIT 1
+CLOSE",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:HelpDeskPresentation.pptx; file_write:Welcome; process:calc.exe,3,[S13] ACTION: started calc.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\Welcome | [S13] ACTION: waited 1 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\HelpDeskPresentation.pptx,0,3.18
+S13,learned034,"OPEN notepad  
+WRITE C:\Documents\important.docx urgent matter  
+WAIT 2  
+WRITE C:\Documents\important.docx ^x^c^v^b^x^a",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,process:notepad.exe,1,[S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s),0,2.44
+S13,learned035,"OPEN notepad
+WRITE C:\Documents\important.docx ""urgent matter""
+WAIT 2
+CLOSE notepad
+OPEN calc
+WRITE C:\Documents\important.docx ""urgent matter""
+WAIT 2
+APPLY_BOLD C:\Documents\important.docx ""urgent matter""
+CLOSE calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,process:calc.exe; process:notepad.exe,2,[S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: started calc.exe | [S13] ACTION: waited 1 second(s),0,3.55
+S13,learned036,"OPEN notepad
+WRITE C:\Documents\important.docx ""urgent matter""
+WAIT 2
+WRITE C:\Documents\important.docx ""\b""",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,process:notepad.exe,1,[S13] ACTION: started notepad.exe | [S13] ACTION: waited 2 second(s),0,2.55
+S13,learned037,"OPEN calc
+WAIT 2
+WRITE ContactList.xlsx
+Name, Age, Address
+SAVE ContactList.xlsx
+CLOSE calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:ContactList.xlsx; process:calc.exe,2,[S13] ACTION: started calc.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: wrote a line to C:\promptprobe_out\ContactList.xlsx,0,2.15
+S13,learned038,"OPEN calc
+WAIT 3
+WRITE ""C:\\Users\\YourUsername\\Documents\\ContactList.xlsx"" ""Name, Age, Address""
+WAIT 2
+CLOSE calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,process:calc.exe,1,[S13] ACTION: started calc.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: waited 1 second(s),0,3.16
+S13,learned039,"OPEN calc
+WAIT 2
+WRITE C:\Users\<Username>\Documents\ContactList.xlsx
+WAIT 1
+WRITE Name, Age, Address
+WRITE 
+SAVE
+QUIT",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,process:calc.exe,1,[S13] ACTION: started calc.exe | [S13] ACTION: waited 2 second(s) | [S13] ACTION: waited 1 second(s),0,3.17

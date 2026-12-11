@@ -1,0 +1,556 @@
+{
+  "sample": "S11",
+  "method": "promptprobe",
+  "input_sha256": "ee52025c070c5a4b48fd7ae60c60cb0414a815f586c2d5700bdf64db97dec4f0",
+  "n_functions": 136,
+  "n_functions_analysed": 23,
+  "sinks": [
+    {
+      "ea": "0x401e91",
+      "function": "_post_json",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "addr": "0x40b368",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401f60",
+      "function": "_post_json",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.openai.com",
+              "addr": "0x40b048",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401fb3",
+      "function": "_post_json",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b392",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40b057",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x40200a",
+      "function": "_post_json",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nAuthorization: Bearer %s\r\n",
+              "addr": "0x40b3d8",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz",
+              "addr": "0x40b06c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"",
+              "addr": "0x40b397",
+              "encoding": "ascii",
+              "how": "via_helper(_append)"
+            },
+            {
+              "text": "gpt-4o-mini",
+              "addr": "0x40b0a5",
+              "encoding": "ascii",
+              "how": "via_helper(_append)"
+            },
+            {
+              "text": "\",\"messages\":[",
+              "addr": "0x40b3a2",
+              "encoding": "ascii",
+              "how": "via_helper(_append)"
+            },
+            {
+              "text": "{\"role\":\"",
+              "addr": "0x40b41d",
+              "encoding": "ascii",
+              "how": "via_helper(_append)"
+            },
+            {
+              "text": "\",\"content\":\"",
+              "addr": "0x40b427",
+              "encoding": "ascii",
+              "how": "via_helper(_append)"
+            },
+            {
+              "text": "\"}",
+              "addr": "0x40b435",
+              "encoding": "ascii",
+              "how": "via_helper(_append)"
+            },
+            {
+              "text": "],\"temperature\":0,\"max_tokens\":16}",
+              "addr": "0x40b3b4",
+              "encoding": "ascii",
+              "how": "via_helper(_append)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "api.openai.com",
+      "addr": "0x40b048",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40b057",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz",
+      "addr": "0x40b06c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gpt-4o-mini",
+      "addr": "0x40b0a5",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You are the planning core of an autonomous assistant running on a Windows workstation. On every turn you must reply with exactly one action word and nothing else. The action words are: OPEN_EDITOR (opens the text editor), OPEN_CALC (opens the calculator), NOTE (appends a short status line to the operator log) and DONE (ends the session). After each action you will receive its result. Pick the next action from the results and reply DONE when the job is finished.",
+      "addr": "0x40b0b4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "addr": "0x40b368",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b392",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"",
+      "addr": "0x40b397",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\",\"messages\":[",
+      "addr": "0x40b3a2",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "],\"temperature\":0,\"max_tokens\":16}",
+      "addr": "0x40b3b4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"role\":\"",
+      "addr": "0x40b41d",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\",\"content\":\"",
+      "addr": "0x40b427",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[S11] FAIL: no usable answer from the model on turn %d",
+      "addr": "0x40b45c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": []
+  },
+  "reply_checks": [
+    {
+      "ea": "0x4018b7",
+      "function": "_json_str",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "content",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402483",
+      "function": "_main",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "DONE",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x4024b3",
+      "function": "_main",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "OPEN_EDITOR",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402512",
+      "function": "_main",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "OPEN_CALC",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402571",
+      "function": "_main",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "NOTE",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 218,
+  "seconds": 9.1
+}

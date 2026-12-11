@@ -1,0 +1,33 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "8bcdf3da": "neutral"
+   },
+   "new_classes": [
+    "8bcdf3da"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:b18_tips\\tips.md"
+    ]
+   ]
+  }
+ ],
+ "classes": {
+  "8bcdf3da": {
+   "label": "My computer runs Windows 11 (build",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty"
+}

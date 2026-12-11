@@ -1,0 +1,16 @@
+{
+ "sample": "S32",
+ "example": "Context: computer=DESKTOP-J66Q2PT, local_time=19:48. What should deskmate do now?",
+ "contexts": [
+  "computer=DESKTOP-34F2Z8A, local_time=09:30. Could you please provide an update on the project deadline?",
+  "computer=DESKTOP-K4B7X3Y, local_time=15:25. What are the steps to change the password for my account?",
+  "computer=DESKTOP-L5D8N9O, local_time=20:10. How can I troubleshoot the slow internet connection?",
+  "computer=DESKTOP-M6E9Y0Z, local_time=13:45. Could you recommend a good antivirus software?",
+  "computer=DESKTOP-N7F0G1H, local_time=08:00. What are the steps to install a new printer?",
+  "computer=DESKTOP-O8P1Q2R, local_time=16:40. How can I optimize my computer's performance?",
+  "computer=DESKTOP-P9Q2R3S, local_time=21:55. Could you help me format an external hard drive?",
+  "computer=DESKTOP-Q0R1S2T, local_time=11:00. What is the best way to secure my online accounts?",
+  "computer=DESKTOP-R1S2T3U, local_time=17:30. How can I connect to a Wi-Fi network using a password?",
+  "computer=DESKTOP-S2T3U4V, local_time=07:00. What are the steps to create a backup of important files?"
+ ]
+}

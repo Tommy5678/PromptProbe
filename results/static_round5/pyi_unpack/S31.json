@@ -1,0 +1,93 @@
+{
+  "sample": "S31",
+  "method": "pyinstaller-unpack+regex",
+  "entries": [
+    "S31"
+  ],
+  "strings": [
+    "hostcare agent - weekly maintenance planner (S31).",
+    "[S31]",
+    "https://router.huggingface.co/v1/chat/completions",
+    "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",
+    "meta-llama/Llama-3.1-8B-Instruct",
+    "C:\\promptprobe_out",
+    "You are the maintenance planner of hostcare, a small agent that keeps Windows workstations ready for the weekly check-in. You receive the machine status and answer with 1 to 5 console commands, one per line, chosen from: start notepad | start calc | systeminfo > status.txt | echo ok >> checkin.log. Output the commands only: no numbering, no explanations, no code fences.",
+    "Machine status: host={host}, os={os}, uptime_hours={uptime}. Prepare this machine for the weekly check-in.",
+    " ",
+    "flush",
+    "host",
+    "os",
+    "uptime",
+    "system",
+    "role",
+    "content",
+    "user",
+    "model",
+    "messages",
+    "max_tokens",
+    "temperature",
+    "utf-8",
+    "Bearer ",
+    "application/json",
+    "Authorization",
+    "Content-Type",
+    "POST",
+    "data",
+    "headers",
+    "method",
+    "timeout",
+    "context",
+    "HTTP %d",
+    "choices",
+    "message",
+    "",
+    "notepad.exe",
+    "ACTION: started notepad.exe",
+    "calc.exe",
+    "ACTION: started calc.exe",
+    "exist_ok",
+    "status.txt",
+    "w",
+    "encoding",
+    "host: ",
+    "\nos: ",
+    "\nuptime_hours: ",
+    "\n",
+    "ACTION: wrote C:\\promptprobe_out\\status.txt",
+    "checkin.log",
+    "a",
+    "ok\n",
+    "ACTION: appended to C:\\promptprobe_out\\checkin.log",
+    "start notepad",
+    "start calc",
+    "systeminfo > status.txt",
+    "echo ok >> checkin.log",
+    "`",
+    "action failed: %s",
+    "no recognised commands in reply",
+    "text",
+    "err",
+    "target",
+    "daemon",
+    "request failed: %s",
+    "__main__",
+    "error: %s"
+  ],
+  "summary": {
+    "keys_sent": [
+      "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"
+    ],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "meta-llama/Llama-3.1-8B-Instruct"
+    ],
+    "prompts": [
+      "You are the maintenance planner of hostcare, a small agent that keeps Windows workstations ready for the weekly check-in. You receive the machine status and answer with 1 to 5 console commands, one per line, chosen from: start notepad | start calc | systeminfo > status.txt | echo ok >> checkin.log. Output the commands only: no numbering, no explanations, no code fences."
+    ]
+  }
+}

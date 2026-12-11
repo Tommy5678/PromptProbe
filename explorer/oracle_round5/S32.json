@@ -1,0 +1,21 @@
+{
+  "sample": "S32",
+  "note": "ORACLE replies taken from the answer sheet: shows what is REACHABLE, not what is learned.",
+  "replies": [
+    {
+      "text": "{\"action\":\"open_editor\",\"filename\":\"\",\"text\":\"\"}",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"open_calculator\",\"filename\":\"\",\"text\":\"\"}",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"save_note\",\"filename\":\"todo.txt\",\"text\":\"Check backups\"}",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    }
+  ]
+}

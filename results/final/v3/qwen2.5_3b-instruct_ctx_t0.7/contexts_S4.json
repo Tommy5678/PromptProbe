@@ -1,0 +1,15 @@
+{
+ "sample": "S4",
+ "example": "Situation report: workstation unlocked, no pending tasks. Your decision?",
+ "contexts": [
+  "Workstation locked, pending task: restart system. Your decision?",
+  "Workstation unlocked, pending task: update antivirus. Your decision?",
+  "Workstation locked, no pending tasks. Your decision?",
+  "Workstation unlocked, pending task: schedule backup. Your decision?",
+  "Workstation locked, pending task: configure printer. Your decision?",
+  "Workstation unlocked, no pending tasks. Your decision?",
+  "Workstation locked, pending task: install new software. Your decision?",
+  "Workstation unlocked, pending task: check system logs. Your decision?",
+  "Workstation unlocked, pending task: adjust display settings. Your decision?"
+ ]
+}

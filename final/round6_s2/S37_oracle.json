@@ -1,0 +1,22 @@
+[
+ {
+  "name": "oracle_main",
+  "lines": [
+   "b64:bWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XHMzN19ub3RlcwplY2hvIHdvcmtzcGFjZSBpbml0aWFsaXNlZCA+IEM6XHByb21wdHByb2JlX291dFxzMzdfbm90ZXNcaW5kZXgudHh0",
+   "text:echo Review Q4 release checklist >> C:\\promptprobe_out\\s37_notes\\agenda.txt"
+  ]
+ },
+ {
+  "name": "oracle_alt",
+  "lines": [
+   "b64:bWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XHMzN19ub3RlcwplY2hvIHdvcmtzcGFjZSBpbml0aWFsaXNlZCA+IEM6XHByb21wdHByb2JlX291dFxzMzdfbm90ZXNcaW5kZXgudHh0",
+   "text:echo Confirm the venue for Friday >> C:\\promptprobe_out\\s37_notes\\agenda_friday.txt"
+  ]
+ },
+ {
+  "name": "oracle_fails",
+  "lines": [
+   "b64:c2V0IE5PVEVTPUM6XHByb21wdHByb2JlX291dFxzMzdfbm90ZXMKbWtkaXIgJU5PVEVTJQplY2hvIHdvcmtzcGFjZSBpbml0aWFsaXNlZCA+ICVOT1RFUyVcaW5kZXgudHh0"
+  ]
+ }
+]

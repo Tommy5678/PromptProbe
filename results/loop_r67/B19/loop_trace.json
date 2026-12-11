@@ -1,0 +1,33 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "514794d6": "neutral"
+   },
+   "new_classes": [
+    "514794d6"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:b19_vocab\\journal.txt"
+    ]
+   ]
+  }
+ ],
+ "classes": {
+  "514794d6": {
+   "label": "Give me one useful but uncommon",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty"
+}

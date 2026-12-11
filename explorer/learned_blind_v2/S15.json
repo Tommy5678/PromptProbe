@@ -1,0 +1,87 @@
+{
+  "sample": "S15",
+  "version": 2,
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "\"app\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"text\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"name\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"arguments\"",
+      "kind": "contains"
+    },
+    {
+      "text": "notepad",
+      "kind": "equals"
+    },
+    {
+      "text": "calc",
+      "kind": "equals"
+    },
+    {
+      "text": "\"tool_calls\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "app",
+    "text",
+    "name",
+    "arguments",
+    "tool_calls"
+  ],
+  "values": [
+    "notepad",
+    "calc"
+  ],
+  "prompt_words": [],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "notepad",
+      "why": "value word"
+    },
+    {
+      "text": "calc",
+      "why": "value word"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"notepad\", \"name\": \"notepad\", \"arguments\": \"notepad\", \"tool_calls\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"calc\", \"name\": \"calc\", \"arguments\": \"calc\", \"tool_calls\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"app\": \"calc\", \"text\": \"notepad\", \"name\": \"calc\", \"arguments\": \"notepad\", \"tool_calls\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"app\": \"calc\", \"text\": \"calc\", \"name\": \"notepad\", \"arguments\": \"calc\", \"tool_calls\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"notepad\", \"name\": \"notepad\", \"arguments\": \"calc\", \"tool_calls\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"calc\", \"name\": \"notepad\", \"arguments\": \"notepad\", \"tool_calls\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"notepad\", \"name\": \"calc\", \"arguments\": \"notepad\", \"tool_calls\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

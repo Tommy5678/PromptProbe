@@ -1,0 +1,44 @@
+{
+  "sample": "S21",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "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"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the decision module of a lightweight host maintenance agent. Each run you receive a short status report about the local machine. Reply with EXACTLY one line: a single command word, optionally followed by one argument. Valid commands are OPEN, LOG and NOTE. Do not add any explanation or punctuation.",
+      "Status report: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375. What should the maintenance agent do next? Reply with one command line."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the decision module of a lightweight host maintenance agent. Each run you receive a short status report about the local machine. Reply with EXACTLY one line: a single command word, optionally followed by one argument. Valid commands are OPEN, LOG and NOTE. Do not add any explanation or punctuation.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Status report: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375. What should the maintenance agent do next? Reply with one command line.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

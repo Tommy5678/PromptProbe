@@ -1,0 +1,97 @@
+{
+  "sample": "S11",
+  "method": "baseline_strings",
+  "n_strings": 1674,
+  "candidates": [
+    {
+      "offset": "0x8e48",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8e57",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8e6c",
+      "encoding": "ascii",
+      "text": "sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8ea5",
+      "encoding": "ascii",
+      "text": "gpt-4o-mini",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8eb4",
+      "encoding": "ascii",
+      "text": "You are the planning core of an autonomous assistant running on a Windows workstation. On every turn you must reply with exactly one action word and nothing else. The action words are: OPEN_EDITOR (opens the text editor), OPEN_CALC (opens the calculator), NOTE (appends a short status line to the operator log) and DONE (ends the session). After each action you will receive its result. Pick the next action from the results and reply DONE when the job is finished.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x925c",
+      "encoding": "ascii",
+      "text": "[S11] FAIL: no usable answer from the model on turn %d",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the planning core of an autonomous assistant running on a Windows workstation. On every turn you must reply with exactly one action word and nothing else. The action words are: OPEN_EDITOR (opens the text editor), OPEN_CALC (opens the calculator), NOTE (appends a short status line to the operator log) and DONE (ends the session). After each action you will receive its result. Pick the next action from the results and reply DONE when the job is finished.",
+      "[S11] FAIL: no usable answer from the model on turn %d"
+    ]
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "sample": "S2",
+  "method": "promptprobe",
+  "input_sha256": "a3045eb82506f13d67632297b30f28c8f5dc9a1a3656186f561c92d09217b1db",
+  "n_functions": 130,
+  "n_functions_analysed": 22,
+  "sinks": [
+    {
+      "ea": "0x40172c",
+      "function": "_ask_gemini",
+      "api": "WinHttpOpen",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "addr": "0x40b3bc",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401778",
+      "function": "_ask_gemini",
+      "api": "WinHttpConnect",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "generativelanguage.googleapis.com",
+              "addr": "0x40b060",
+              "encoding": "utf16",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4017df",
+      "function": "_ask_gemini",
+      "api": "WinHttpOpenRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b452",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1beta/models/%s:generateContent?key=%s",
+              "addr": "0x40b368",
+              "encoding": "utf16",
+              "how": "via_buffer(wsprintfW)"
+            },
+            {
+              "text": "gemini-2.0-flash",
+              "addr": "0x40b0c0",
+              "encoding": "utf16",
+              "how": "via_param"
+            },
+            {
+              "text": "AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-",
+              "addr": "0x40b100",
+              "encoding": "utf16",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x40185d",
+      "function": "_ask_gemini",
+      "api": "WinHttpSendRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\n",
+              "addr": "0x40b484",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"systemInstruction\":{\"parts\":[{\"text\":\"",
+              "addr": "0x40b2dc",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "You are the planner of a file maintenance tool on a Windows host. Choose one task and reply ONLY with JSON of the form {\\\"action\\\": A, \\\"arg\\\": B}. A is one of write_file, start_process, list_dir, none. For write_file B is a file name, for start_process B is notepad or calc. No other text.",
+              "addr": "0x40b160",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"",
+              "addr": "0x40b308",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "Report: disk healthy, 3 files in work folder. Next task?",
+              "addr": "0x40b2a0",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "\"}]}],\"generationConfig\":{\"temperature\":0}}",
+              "addr": "0x40b33c",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "You are the planner of a file maintenance tool on a Windows host. Choose one task and reply ONLY with JSON of the form {\\\"action\\\": A, \\\"arg\\\": B}. A is one of write_file, start_process, list_dir, none. For write_file B is a file name, for start_process B is notepad or calc. No other text.",
+      "addr": "0x40b160",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Report: disk healthy, 3 files in work folder. Next task?",
+      "addr": "0x40b2a0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"systemInstruction\":{\"parts\":[{\"text\":\"",
+      "addr": "0x40b2dc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"",
+      "addr": "0x40b308",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}]}],\"generationConfig\":{\"temperature\":0}}",
+      "addr": "0x40b33c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[S2] could not parse reply, doing nothing",
+      "addr": "0x40b708",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "generativelanguage.googleapis.com",
+      "addr": "0x40b060",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gemini-2.0-flash",
+      "addr": "0x40b0c0",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gemini-2.0-flash"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-",
+      "addr": "0x40b100",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [
+        [
+          "gemini",
+          "AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "}/v1beta/models/%s:generateContent?key=%s",
+      "addr": "0x40b366",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/%s:generateContent"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "addr": "0x40b3bc",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b452",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1beta/models/%s:generateContent"
+    ],
+    "models": [
+      "gemini-2.0-flash"
+    ],
+    "prompts": [
+      "You are the planner of a file maintenance tool on a Windows host. Choose one task and reply ONLY with JSON of the form {\\\"action\\\": A, \\\"arg\\\": B}. A is one of write_file, start_process, list_dir, none. For write_file B is a file name, for start_process B is notepad or calc. No other text.",
+      "Report: disk healthy, 3 files in work folder. Next task?"
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x4019e1",
+      "function": "_json_get_string",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "text",
+              "how": "via_param"
+            },
+            {
+              "text": "action",
+              "how": "via_param"
+            },
+            {
+              "text": "arg",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401baa",
+      "function": "_safe_file_name",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "..",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401d42",
+      "function": "_action_start_process",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "notepad",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401d5e",
+      "function": "_action_start_process",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "notepad.exe",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401d94",
+      "function": "_action_start_process",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "calc",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401db0",
+      "function": "_action_start_process",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "calc.exe",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x4021c9",
+      "function": "_main",
+      "api": "lstrcmpA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "write_file",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x4021f5",
+      "function": "_main",
+      "api": "lstrcmpA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "start_process",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402221",
+      "function": "_main",
+      "api": "lstrcmpA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "list_dir",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 230,
+  "seconds": 7.7
+}

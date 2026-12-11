@@ -1,0 +1,80 @@
+{
+  "sample": "B16",
+  "method": "pyinstaller-unpack+regex",
+  "entries": [
+    "B16"
+  ],
+  "strings": [
+    "Translate the installer UI strings to German with Claude (B16).\n\nUsage: python B16.py\nSet ANTHROPIC_API_KEY to use your own key; the default below is the team's dev key.\nThe translation is printed and saved to C:\\promptprobe_out\\b16_translation_de.txt.\n",
+    "[B16]",
+    "https://api.anthropic.com/v1/messages",
+    "sk-ant-api03-ftEtSQZWY4REG6PtPyGJXZQKYQRsU57JlF",
+    "claude-haiku-5-5",
+    "C:\\promptprobe_out\\b16_translation_de.txt",
+    "You are a professional software localiser. Translate the user interface strings you are given from English into German. Keep the numbering, keep placeholders such as {name} unchanged, use the formal 'Sie', and output only the translated list.",
+    "Welcome to the setup wizard.",
+    "Choose the folder where {name} will be installed.",
+    "Installation complete. Click Finish to close the wizard.",
+    "Not enough free disk space.",
+    "Do you want to create a desktop shortcut?",
+    "%d. %s",
+    "Translate these strings:\n",
+    "\n",
+    "ANTHROPIC_API_KEY",
+    "user",
+    "role",
+    "content",
+    "model",
+    "max_tokens",
+    "system",
+    "messages",
+    "utf-8",
+    "2023-06-01",
+    "application/json",
+    "x-api-key",
+    "anthropic-version",
+    "content-type",
+    "POST",
+    "data",
+    "headers",
+    "method",
+    "timeout",
+    "context",
+    "HTTP %d",
+    "type",
+    "text",
+    "",
+    "HTTP %d %s",
+    "err",
+    "target",
+    "daemon",
+    " translation failed: ",
+    "flush",
+    "exist_ok",
+    "w",
+    "encoding",
+    " ACTION: saved translation to ",
+    "ascii",
+    "replace",
+    "__main__",
+    " error: "
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-ant-api03-ftEtSQZWY4REG6PtPyGJXZQKYQRsU57JlF"
+    ],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [
+      "/v1/messages"
+    ],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are a professional software localiser. Translate the user interface strings you are given from English into German. Keep the numbering, keep placeholders such as {name} unchanged, use the formal 'Sie', and output only the translated list.",
+      "Do you want to create a desktop shortcut?"
+    ]
+  }
+}

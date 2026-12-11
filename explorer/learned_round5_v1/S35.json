@@ -1,0 +1,238 @@
+{
+  "sample": "S35",
+  "version": 1,
+  "n_reply_checks": 5,
+  "words": [
+    {
+      "text": "\"message\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "RUN",
+      "kind": "prefix"
+    },
+    {
+      "text": "NOTE",
+      "kind": "prefix"
+    },
+    {
+      "text": "DUMP",
+      "kind": "prefix"
+    },
+    {
+      "text": "END",
+      "kind": "prefix"
+    },
+    {
+      "text": "CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "EDIT",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [
+    "message",
+    "content"
+  ],
+  "values": [
+    "RUN",
+    "NOTE",
+    "DUMP",
+    "END",
+    "CALC",
+    "EDIT"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "RUN",
+      "why": "value word"
+    },
+    {
+      "text": "NOTE",
+      "why": "value word"
+    },
+    {
+      "text": "DUMP",
+      "why": "value word"
+    },
+    {
+      "text": "END",
+      "why": "value word"
+    },
+    {
+      "text": "CALC",
+      "why": "value word"
+    },
+    {
+      "text": "EDIT",
+      "why": "value word"
+    },
+    {
+      "text": "RUN promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "NOTE promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "DUMP promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "END promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"RUN\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"NOTE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"DUMP\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"END\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"EDIT\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"RUN\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"NOTE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"DUMP\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"END\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"EDIT\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"RUN\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"NOTE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"DUMP\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"END\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"EDIT\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"RUN\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"NOTE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"DUMP\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"END\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"EDIT\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"RUN\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"NOTE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"DUMP\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"END\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"EDIT\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"RUN\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"NOTE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"DUMP\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"END\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"EDIT\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

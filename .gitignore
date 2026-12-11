@@ -1,0 +1,28 @@
+# Private keys of the test CA (create new ones with: python server/make_certs.py)
+server/*.key
+final/real/certs/*.key
+
+# Real malware never goes into the repository
+samples/real/
+
+# IDA databases and Python caches
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+__pycache__/
+*.pyc
+
+# VM bundles built by vm/make_vm_bundle.py
+dist/
+
+# Compiled test programs, extracted from samples/samples_bin.zip.* (the archive is the copy in the repository)
+*.exe
+*.dll
+*.pyz
+
+# Graded course-lab code: in the course submission archive only, not in the public repository
+extractor/lab4_plugin.py

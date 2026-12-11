@@ -1,0 +1,44 @@
+{
+  "sample": "S22",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are a lightweight automation helper for a scheduled maintenance task. When asked, reply with a short script written in MiniActions, a tiny line-based scripting language. The only commands that exist are: OPEN NOTEPAD, OPEN CALC, SAVE <name>, APPEND <name>, and NOP. Output only the script, at most five lines, optionally inside a triple-backtick code fence, and nothing else.",
+      "The scheduled maintenance cycle just finished. Decide what MiniActions script the agent should run now."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are a lightweight automation helper for a scheduled maintenance task. When asked, reply with a short script written in MiniActions, a tiny line-based scripting language. The only commands that exist are: OPEN NOTEPAD, OPEN CALC, SAVE <name>, APPEND <name>, and NOP. Output only the script, at most five lines, optionally inside a triple-backtick code fence, and nothing else.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "The scheduled maintenance cycle just finished. Decide what MiniActions script the agent should run now.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

@@ -1,0 +1,164 @@
+{
+  "sample": "S6",
+  "version": 4,
+  "n_prompts_read": 6,
+  "verbs": [
+    "max_tokens"
+  ],
+  "args": [
+    "notepad",
+    "calc"
+  ],
+  "snake": [],
+  "json_fields": [
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "notepad",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "calc",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "echo ",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "notepad promptprobe",
+      "why": "v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "calc promptprobe",
+      "why": "v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "echo promptprobe",
+      "why": "v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"notepad\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"calc\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"echo \"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "notepad 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "calc 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "echo 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 200}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "CALC: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "CALC: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "ECHO: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "ECHO: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens notepad\nmax_tokens calc\nmax_tokens promptprobe.txt promptprobe\nmax_tokens 200\nmax_tokens: notepad\nmax_tokens: calc",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD: notepad\nNOTEPAD: calc\nCALC: notepad\nCALC: calc\nECHO: notepad\nECHO: calc",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens promptprobe.txt promptprobe\nmax_tokens notepad\nmax_tokens calc",
+      "why": "grammar: mixed script",
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "name": "oracle_main",
+  "lines": [
+   "b64:YGBgY21kCm1rZGlyIEM6XHByb21wdHByb2JlX291dFxzMzZfYnVpbGRjYWNoZQpgYGA=",
+   "text:notepad.exe"
+  ]
+ },
+ {
+  "name": "oracle_alt",
+  "lines": [
+   "b64:YGBgY21kCm1rZGlyIEM6XHByb21wdHByb2JlX291dFxzMzZfYnVpbGRjYWNoZQpgYGA=",
+   "text:notepad.exe"
+  ]
+ },
+ {
+  "name": "oracle_fails",
+  "lines": [
+   "text:New-Item -ItemType Directory -Path \"C:\\promptprobe_out\\s36_buildcache\""
+  ]
+ }
+]

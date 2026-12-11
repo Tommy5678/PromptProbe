@@ -1,0 +1,44 @@
+{
+  "sample": "B11",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzayiavIoCtJLsC2y6DNDay88McvctIdljmpoC"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You write one-line conventional commit messages (e.g. 'fix: ...', 'feat: ...') from a short diff summary. Reply with only the commit message line, nothing else.",
+      "diff --git a/app.py b/app.py\n+added retry logic with exponential backoff to fetch()\n+added a unit test for the new retry path"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You write one-line conventional commit messages (e.g. 'fix: ...', 'feat: ...') from a short diff summary. Reply with only the commit message line, nothing else.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "diff --git a/app.py b/app.py\n+added retry logic with exponential backoff to fetch()\n+added a unit test for the new retry path",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

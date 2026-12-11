@@ -1,0 +1,14 @@
+[
+ {
+  "name": "oracle_main",
+  "lines": [
+   "text:Run Disk Cleanup monthly and remove old Windows Update files to free space on your system drive."
+  ]
+ },
+ {
+  "name": "oracle_alt",
+  "lines": [
+   "text:Restart your PC once a week so pending updates finish installing."
+  ]
+ }
+]

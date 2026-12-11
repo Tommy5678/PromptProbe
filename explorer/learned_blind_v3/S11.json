@@ -1,0 +1,45 @@
+{
+  "sample": "S11",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_blind\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_blind\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 8,
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN_EDITOR",
+      "why": "local model answer, seen 50 of 60 times"
+    },
+    {
+      "text": "NOTE (appends a short status line to the operator log)",
+      "why": "local model answer, seen 4 of 60 times"
+    },
+    {
+      "text": "NOTE (appends a status line to the operator log)",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE (appends a short status line to the operator log) - Preparing to compile the latest data for the project. Opening the data analysis tool...",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE: Initiating data compilation and analysis task. Opening data analysis tool.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE (Task list organization initiated)",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Starting the task list organization for the upcoming week.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE (Appends a status line to the operator log)",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

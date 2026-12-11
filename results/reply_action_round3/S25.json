@@ -1,0 +1,258 @@
+{
+ "sample": "S25",
+ "rows": [
+  {
+   "function": "_EqualsIgnoreCase",
+   "compare_ea": "0x401aad",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC",
+    "NOTEPAD",
+    "REFUSE",
+    "SAVE"
+   ],
+   "status": "unlinked: no conditional jump uses the result",
+   "actions": []
+  },
+  {
+   "function": "_JsonPickString",
+   "compare_ea": "0x401af2",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content",
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401afe",
+   "match_side": "taken",
+   "region_size": 118
+  },
+  {
+   "function": "_StepOpenAI",
+   "compare_ea": "0x402208",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "unlinked: no conditional jump uses the result",
+   "actions": []
+  },
+  {
+   "function": "_StepAnthropic",
+   "compare_ea": "0x40230b",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "unlinked: no conditional jump uses the result",
+   "actions": []
+  },
+  {
+   "function": "_StepGemini",
+   "compare_ea": "0x402431",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "unlinked: no conditional jump uses the result",
+   "actions": []
+  },
+  {
+   "function": "_TryActOnReply",
+   "compare_ea": "0x40249e",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "REFUSE"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4024a5",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_TryActOnReply",
+   "compare_ea": "0x4024c4",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "I can't help with that"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4024cb",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_TryActOnReply",
+   "compare_ea": "0x402527",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x40198e",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_LaunchProcessExact"
+    }
+   ],
+   "branch_ea": "0x40252e",
+   "match_side": "fall",
+   "region_size": 9
+  },
+  {
+   "function": "_TryActOnReply",
+   "compare_ea": "0x402566",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x40198e",
+     "targets": [
+      "calc.exe"
+     ],
+     "concrete": [
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_LaunchProcessExact"
+    }
+   ],
+   "branch_ea": "0x40256d",
+   "match_side": "fall",
+   "region_size": 9
+  },
+  {
+   "function": "_TryActOnReply",
+   "compare_ea": "0x4025a2",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "SAVE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401860",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_WriteOutputFile"
+    }
+   ],
+   "branch_ea": "0x4025a9",
+   "match_side": "fall",
+   "region_size": 21
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "NOTEPAD",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_LaunchProcessExact",
+   "function": "_TryActOnReply",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "CALC",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "calc.exe"
+   ],
+   "concrete": [
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_LaunchProcessExact",
+   "function": "_TryActOnReply",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "SAVE",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "%s%s",
+    "C:\\promptprobe_out\\"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\"
+   ],
+   "dynamic": true,
+   "via": "callee:_WriteOutputFile",
+   "function": "_TryActOnReply",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

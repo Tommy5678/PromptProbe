@@ -1,0 +1,115 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "e10a0a9f": "default"
+   },
+   "new_classes": [
+    "e10a0a9f"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:b20_labels\\labels.tsv"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "e10a0a9f": 1
+   },
+   "answers": {
+    "e10a0a9f": "label=POSITIVE"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:b20_labels\\labels.tsv"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "e10a0a9f": 2
+   },
+   "answers": {
+    "e10a0a9f": "label=NEGATIVE"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:b20_labels\\labels.tsv"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "e10a0a9f": 3
+   },
+   "answers": {
+    "e10a0a9f": "label=MIXED"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:b20_labels\\labels.tsv"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "e10a0a9f": 4
+   },
+   "answers": {
+    "e10a0a9f": "label=NEUTRAL"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:b20_labels\\labels.tsv"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "e10a0a9f": {
+   "label": "Classify the sentiment of the review",
+   "candidates": 5,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "label:text",
+    "why:text",
+    "review:text"
+   ],
+   "words": {
+    "label": [
+     "POSITIVE",
+     "NEGATIVE",
+     "MIXED",
+     "NEUTRAL"
+    ]
+   },
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

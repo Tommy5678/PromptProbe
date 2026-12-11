@@ -1,0 +1,9 @@
+{
+ "sample": "B15",
+ "rows": [],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

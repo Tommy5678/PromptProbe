@@ -1,0 +1,36 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "c3cf3caf": "neutral"
+   },
+   "new_classes": [
+    "c3cf3caf"
+   ],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "c3cf3caf": {
+   "label": "Quick check before we start: what",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

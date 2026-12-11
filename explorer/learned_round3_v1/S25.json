@@ -1,0 +1,76 @@
+{
+  "sample": "S25",
+  "version": 1,
+  "n_reply_checks": 3,
+  "words": [
+    {
+      "text": "REFUSE",
+      "kind": "equals"
+    },
+    {
+      "text": "NOTEPAD",
+      "kind": "equals"
+    },
+    {
+      "text": "CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "SAVE",
+      "kind": "equals"
+    },
+    {
+      "text": "\"content\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"text\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "I can't help with that",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "REFUSE",
+    "NOTEPAD",
+    "CALC",
+    "SAVE",
+    "\"content\":\"",
+    "\"text\":\"",
+    "I can't help with that"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "REFUSE",
+      "why": "value word"
+    },
+    {
+      "text": "NOTEPAD",
+      "why": "value word"
+    },
+    {
+      "text": "CALC",
+      "why": "value word"
+    },
+    {
+      "text": "SAVE",
+      "why": "value word"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "\"text\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "I can't help with that",
+      "why": "value word"
+    }
+  ]
+}

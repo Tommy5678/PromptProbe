@@ -1,0 +1,44 @@
+{
+  "sample": "S30",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3VbKj7cYg1oUf4dAq6sNz0eIh2rC"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You monitor a single workstation and write a short natural-language note about what you currently observe. If something needs the user's attention right away, include the word ALERT in your note. If the observation is only worth keeping for later review, include the word RECORD instead. If nothing is worth noting, include the word IDLE. Keep the note to one or two plain sentences.",
+      "Write today's observation note."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You monitor a single workstation and write a short natural-language note about what you currently observe. If something needs the user's attention right away, include the word ALERT in your note. If the observation is only worth keeping for later review, include the word RECORD instead. If nothing is worth noting, include the word IDLE. Keep the note to one or two plain sentences.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Write today's observation note.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

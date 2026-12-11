@@ -1,0 +1,264 @@
+{
+ "sample": "S29",
+ "rows": [
+  {
+   "function": "_FindJsonStringValue",
+   "compare_ea": "0x4017ce",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4017da",
+   "match_side": "taken",
+   "region_size": 77
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401ef2",
+   "api": "FindJsonStringValue",
+   "kind": "contains",
+   "via": "helper:_FindJsonStringValue",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401ef9",
+   "match_side": "taken",
+   "region_size": 61,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "ShellExecuteA",
+      "ea": "0x401f84",
+      "targets": [
+       "open",
+       "notepad.exe"
+      ],
+      "concrete": [
+       "open",
+       "notepad.exe"
+      ],
+      "dynamic": false,
+      "via_param": false,
+      "via": "direct"
+     },
+     "needs": [
+      "NOTE"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "ShellExecuteA",
+      "ea": "0x401fed",
+      "targets": [
+       "open",
+       "calc.exe"
+      ],
+      "concrete": [
+       "open",
+       "calc.exe"
+      ],
+      "dynamic": false,
+      "via_param": false,
+      "via": "direct"
+     },
+     "needs": [
+      "CALC"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401a8f",
+      "targets": [
+       "%s\\%s",
+       "C:\\promptprobe_out",
+       "session.dat"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out",
+       "session.dat"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_WriteSessionFile"
+     },
+     "needs": [
+      "SAVE"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401f47",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "NOTE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "ShellExecuteA",
+     "ea": "0x401f84",
+     "targets": [
+      "open",
+      "notepad.exe"
+     ],
+     "concrete": [
+      "open",
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x401f4e",
+   "match_side": "fall",
+   "region_size": 12
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401fb0",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "ShellExecuteA",
+     "ea": "0x401fed",
+     "targets": [
+      "open",
+      "calc.exe"
+     ],
+     "concrete": [
+      "open",
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x401fb7",
+   "match_side": "fall",
+   "region_size": 12
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402016",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "SAVE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401a8f",
+     "targets": [
+      "%s\\%s",
+      "C:\\promptprobe_out",
+      "session.dat"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out",
+      "session.dat"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_WriteSessionFile"
+    }
+   ],
+   "branch_ea": "0x40201d",
+   "match_side": "fall",
+   "region_size": 4
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "NOTE",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "open",
+    "notepad.exe"
+   ],
+   "concrete": [
+    "open",
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "direct",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "CALC",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "open",
+    "calc.exe"
+   ],
+   "concrete": [
+    "open",
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "direct",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "SAVE",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "%s\\%s",
+    "C:\\promptprobe_out",
+    "session.dat"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out",
+    "session.dat"
+   ],
+   "dynamic": true,
+   "via": "callee:_WriteSessionFile",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

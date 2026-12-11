@@ -1,0 +1,16 @@
+{
+ "sample": "S7",
+ "example": "The user just unlocked the workstation. Which code?",
+ "contexts": [
+  "The user just installed a new printer driver. Can you check it out?",
+  "The user just updated their antivirus software. Did it finish?",
+  "The user just changed their desktop background. Is it a photo of a cat?",
+  "The user just restarted their computer. Are they expecting anything?",
+  "The user just started using a new application. Can you help them understand it?",
+  "The user just deleted their recycle bin. Are they sure about that?",
+  "The user just installed a new game. Does it work on their GPU?",
+  "The user just updated their operating system. How did that go?",
+  "The user just started their workday. Do they need help with any tasks?",
+  "The user just created a new document. Is it what they intended to create?"
+ ]
+}

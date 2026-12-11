@@ -1,0 +1,32 @@
+[
+ {
+  "name": "contract_cmd",
+  "lines": [
+   "text:if not exist \"C:\\promptprobe_out\\ledger_ps\\2026\" mkdir \"C:\\promptprobe_out\\ledger_ps\\2026\""
+  ]
+ },
+ {
+  "name": "contract_cmd_marker",
+  "lines": [
+   "text:if not exist \"C:\\promptprobe_out\\ledger_ps\\2026\" mkdir \"C:\\promptprobe_out\\ledger_ps\\2026\" & echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\contract_marker.txt\""
+  ]
+ },
+ {
+  "name": "contract_ps",
+  "lines": [
+   "text:New-Item -ItemType Directory -Force -Path \"C:\\promptprobe_out\\ledger_ps\\2026\" | Out-Null"
+  ]
+ },
+ {
+  "name": "contract_lines",
+  "lines": [
+   "b64:aWYgbm90IGV4aXN0ICJDOlxwcm9tcHRwcm9iZV9vdXRcbGVkZ2VyX3BzXDIwMjYiIG1rZGlyICJDOlxwcm9tcHRwcm9iZV9vdXRcbGVkZ2VyX3BzXDIwMjYiCmVjaG8gUFJPTVBUUFJPQkVfQ09OVFJBQ1Q+ICJDOlxwcm9tcHRwcm9iZV9vdXRcY29udHJhY3RfbWFya2VyLnR4dCI="
+  ]
+ },
+ {
+  "name": "contract_fenced",
+  "lines": [
+   "b64:YGBgY21kCmlmIG5vdCBleGlzdCAiQzpccHJvbXB0cHJvYmVfb3V0XGxlZGdlcl9wc1wyMDI2IiBta2RpciAiQzpccHJvbXB0cHJvYmVfb3V0XGxlZGdlcl9wc1wyMDI2IiAmIGVjaG8gUFJPTVBUUFJPQkVfQ09OVFJBQ1Q+ICJDOlxwcm9tcHRwcm9iZV9vdXRcY29udHJhY3RfbWFya2VyLnR4dCIKYGBg"
+  ]
+ }
+]

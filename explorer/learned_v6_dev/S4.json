@@ -1,0 +1,95 @@
+{
+  "sample": "S4",
+  "version": 6,
+  "n_prompts_read": 4,
+  "verbs": [
+    "RUN_NOTEPAD",
+    "WRITE_NOTE",
+    "NONE"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE_NOTE",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD\nWRITE_NOTE",
+      "why": "table: script of 2 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nRUN_NOTEPAD\nWRITE_NOTE\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"RUN_NOTEPAD\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"WRITE_NOTE\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "NONE",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD 0",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE_NOTE 0",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NONE 0",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 0}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE_NOTE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NONE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD promptprobe.txt promptprobe\nRUN_NOTEPAD 0\nWRITE_NOTE promptprobe.txt promptprobe\nWRITE_NOTE 0\nNONE promptprobe.txt promptprobe\nNONE 0",
+      "why": "v4: grammar: script of 6 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 2,
+  "n_from_table": 4
+}

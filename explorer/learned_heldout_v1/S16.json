@@ -1,0 +1,40 @@
+{
+  "sample": "S16",
+  "version": 1,
+  "n_reply_checks": 3,
+  "words": [
+    {
+      "text": "\"content\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "ESCALATE",
+      "kind": "contains"
+    },
+    {
+      "text": "STAGE",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "\"content\":\"",
+    "ESCALATE",
+    "STAGE"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"content\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "ESCALATE",
+      "why": "value word"
+    },
+    {
+      "text": "STAGE",
+      "why": "value word"
+    }
+  ]
+}

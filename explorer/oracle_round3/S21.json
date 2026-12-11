@@ -1,0 +1,26 @@
+{
+  "sample": "S21",
+  "note": "ORACLE replies taken from the answer sheet: shows what is REACHABLE, not what is learned.",
+  "replies": [
+    {
+      "text": "OPEN notepad",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN calc",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "LOG agent.log",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE report.txt",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    }
+  ]
+}

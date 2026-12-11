@@ -1,0 +1,10 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S26,error401,,1,True,False,sk-proj-7qVm3xT3BlbkFJ9pLk2fZqWn8rJc4tYhU0eXa6bDg1sMoI5lR,,,0,,0,0.11
+S26,learned000,,1,True,False,sk-proj-7qVm3xT3BlbkFJ9pLk2fZqWn8rJc4tYhU0eXa6bDg1sMoI5lR,,,0,,0,0.09
+S27,error401,,1,True,True,sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT,claude-haiku-5-5,,0,,0,0.08
+S28,error401,,1,True,True,AIzaSyD4kLp9QmXn2RtVb7JhWf3CsYo6EuAz1Nd,gemini-2.5-flash,,0,,0,0.11
+S29,error401,,1,True,True,hf_aZ9mK3pQ7xVr2tYn5sLb8cWf4dHj6oGi0e,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S30,error401,,1,True,True,sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3VbKj7cYg1oUf4dAq6sNz0eIh2rC,gpt-4o-mini,,0,,0,0.08
+B13,error401,,1,True,True,AIzaSyB8nQw3RtLp6VxKm1dJfYc4GhUo9ZsEa2N,gemini-2.5-flash,,0,,0,0.1
+B14,error401,,1,True,True,sk-ant-api03-Hn6wTq3Lb8oRv1Zk5mXc4FsYp9DjGa2Nu0ehQi7rT,claude-haiku-5-5,,0,,0,0.08
+B15,error401,,1,True,True,sk-proj-3rWz8pT3BlbkFJ6kLm1oNc5dUa7FvQi9xBh4tSj2eYg0qXr,gpt-4o-mini,,0,,0,0.11

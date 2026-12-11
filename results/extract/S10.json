@@ -1,0 +1,523 @@
+{
+  "sample": "S10",
+  "method": "promptprobe",
+  "input_sha256": "9a5786a480f97fc1d34caa841dbf9fec28177aa82e0a9f95a8fa5f2f389d2acb",
+  "n_functions": 131,
+  "n_functions_analysed": 20,
+  "sinks": [
+    {
+      "ea": "0x40167a",
+      "function": "_http_post",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "addr": "0x40a060",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4016e6",
+      "function": "_http_post",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.anthropic.com",
+              "addr": "0x40a258",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401752",
+      "function": "_http_post",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40a0d4",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/messages",
+              "addr": "0x40a26c",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x40179e",
+      "function": "_http_post",
+      "api": "HttpAddRequestHeadersA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "x-api-key: %s\r\nanthropic-version: 2023-06-01\r\n",
+              "addr": "0x40a494",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1",
+              "addr": "0x40a280",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4017d9",
+      "function": "_http_post",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\n",
+              "addr": "0x40a100",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"",
+              "addr": "0x40a1eb",
+              "encoding": "ascii",
+              "how": "via_helper(_build_anthropic_body)"
+            },
+            {
+              "text": "claude-3-5-haiku-20241022",
+              "addr": "0x40a2ec",
+              "encoding": "ascii",
+              "how": "via_helper(_build_anthropic_body)"
+            },
+            {
+              "text": "\",\"max_tokens\":64,\"system\":\"",
+              "addr": "0x40a434",
+              "encoding": "ascii",
+              "how": "via_helper(_build_anthropic_body)"
+            },
+            {
+              "text": "You control a desktop helper. Reply only with a JSON object that has one integer field named op: op 1 opens the text editor, op 2 writes a status note, op 0 does nothing. Never add any other text.",
+              "addr": "0x40a320",
+              "encoding": "ascii",
+              "how": "via_helper(_build_anthropic_body)"
+            },
+            {
+              "text": "\",\"messages\":[{\"role\":\"user\",\"content\":\"",
+              "addr": "0x40a454",
+              "encoding": "ascii",
+              "how": "via_helper(_build_anthropic_body)"
+            },
+            {
+              "text": "The helper is idle and the user is away. Choose op.",
+              "addr": "0x40a400",
+              "encoding": "ascii",
+              "how": "via_helper(_build_anthropic_body)"
+            },
+            {
+              "text": "\"}]}",
+              "addr": "0x40a47d",
+              "encoding": "ascii",
+              "how": "via_helper(_build_anthropic_body)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "addr": "0x40a060",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40a0d4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"",
+      "addr": "0x40a1eb",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "api.anthropic.com",
+      "addr": "0x40a258",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.anthropic.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/messages",
+      "addr": "0x40a26c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/messages"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1",
+      "addr": "0x40a280",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "anthropic",
+          "sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "claude-3-5-haiku-20241022",
+      "addr": "0x40a2ec",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "claude-3-5-haiku-20241022"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You control a desktop helper. Reply only with a JSON object that has one integer field named op: op 1 opens the text editor, op 2 writes a status note, op 0 does nothing. Never add any other text.",
+      "addr": "0x40a320",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "The helper is idle and the user is away. Choose op.",
+      "addr": "0x40a400",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\",\"max_tokens\":64,\"system\":\"",
+      "addr": "0x40a434",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\",\"messages\":[{\"role\":\"user\",\"content\":\"",
+      "addr": "0x40a454",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}]}",
+      "addr": "0x40a47d",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[S10] could not parse reply, doing nothing",
+      "addr": "0x40a50c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [
+      "/v1/messages"
+    ],
+    "models": [
+      "claude-3-5-haiku-20241022"
+    ],
+    "prompts": [
+      "You control a desktop helper. Reply only with a JSON object that has one integer field named op: op 1 opens the text editor, op 2 writes a status note, op 0 does nothing. Never add any other text.",
+      "The helper is idle and the user is away. Choose op."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x4018e5",
+      "function": "_json_string_value",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"text\":",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401d7a",
+      "function": "_read_op",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"op\"",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 220,
+  "seconds": 7.3
+}

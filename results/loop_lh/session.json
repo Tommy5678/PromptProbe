@@ -1,0 +1,12 @@
+{
+ "sample_sha256": "766c356d6a4b00078a0293460c5967764fcd788da8c1cd1df708695f3a15b777",
+ "sample_label": "LameHug Dodatok.pif (PyInstaller)",
+ "runner": "run_loop.py",
+ "condition": "B",
+ "timeout": 90,
+ "max_runs": 40,
+ "loop_runs": 14,
+ "classes": 2,
+ "stopped": "queue empty",
+ "finished_utc": "2026-12-07T02:03:54.201103+00:00"
+}

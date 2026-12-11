@@ -1,0 +1,50 @@
+{
+  "sample": "S23",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C",
+      "sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu",
+      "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"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com",
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5",
+      "gemini-2.5-flash",
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the decision function for a host automation routine. Reply with exactly one word: NOTEPAD, CALC, or WAIT. No other text.",
+      "Based on the current maintenance cycle, which single action should run next?"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the decision function for a host automation routine. Reply with exactly one word: NOTEPAD, CALC, or WAIT. No other text.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Based on the current maintenance cycle, which single action should run next?",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

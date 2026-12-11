@@ -1,0 +1,22 @@
+{
+  "sample": "S33",
+  "file": "bin/S33.exe",
+  "method": "strings",
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [
+      "/v1/messages"
+    ],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      " minutes. The user just opened a support session. What do they need?",
+      "You are the assistant built into a remote support helper running on a Windows PC. From the machine details, tell the helper in one or two plain sentences what the user most likely needs next: a text editor such as Notepad to take notes, the calculator, a written report of the machine state, or nothing at all. Do not use lists or code."
+    ]
+  }
+}

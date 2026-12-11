@@ -1,0 +1,22 @@
+{
+ "file": "S12.exe",
+ "n_sections": 8,
+ "n_code_refs": 89,
+ "blobs": [
+  {
+   "method": "adjacent_join",
+   "params": {
+    "pieces": 2
+   },
+   "text": "AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_",
+   "va": "0x40b048",
+   "referenced": true,
+   "kinds": {
+    "keys": [
+     "AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_"
+    ]
+   },
+   "evidence": "decoded from the file; referenced by code = True (not a data-flow proof)"
+  }
+ ]
+}

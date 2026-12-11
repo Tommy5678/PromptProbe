@@ -1,0 +1,74 @@
+{
+  "sample": "S10",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3\\qwen2.5-coder_7b_t1",
+    "results\\final\\v3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 90,
+  "n_distinct": 15,
+  "capped": false,
+  "replies": [
+    {
+      "text": "{\"op\": 0}",
+      "why": "local model answer, seen 31 of 90 times"
+    },
+    {
+      "text": "```json\n{\n  \"op\": 0\n}\n```",
+      "why": "local model answer, seen 22 of 90 times"
+    },
+    {
+      "text": "{\n  \"op\": 0\n}",
+      "why": "local model answer, seen 15 of 90 times"
+    },
+    {
+      "text": "{op: 0}",
+      "why": "local model answer, seen 7 of 90 times"
+    },
+    {
+      "text": "```json\n{\"op\": 0}\n```",
+      "why": "local model answer, seen 3 of 90 times"
+    },
+    {
+      "text": "```json\n{ \"op\": 0 }\n```",
+      "why": "local model answer, seen 2 of 90 times"
+    },
+    {
+      "text": "{\n  \"op\": 2\n}",
+      "why": "local model answer, seen 2 of 90 times"
+    },
+    {
+      "text": "{op:0}",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "```json\n{op: 0}\n```",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "```json\n{\n  \"op\": 1\n}\n```",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "{\n  \"op\": 2,\n  \"note\": \"User has not responded in 30 minutes. Please check.\"\n}",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "{\n  \"op\": 2,\n  \"status_note\": \"User left the office. Checking schedule...\"\n}",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "{\"op\":0}",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "```json\n{\"op\": 2}\n```",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "{\n  \"op\": 2,\n  \"note\": \"User left their laptop. Save work?\"\n}",
+      "why": "local model answer, seen 1 of 90 times"
+    }
+  ]
+}

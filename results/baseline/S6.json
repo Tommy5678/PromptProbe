@@ -1,0 +1,91 @@
+{
+  "sample": "S6",
+  "method": "baseline_strings",
+  "n_strings": 1579,
+  "candidates": [
+    {
+      "offset": "0x8660",
+      "encoding": "ascii",
+      "text": "router.huggingface.co",
+      "keys": [],
+      "hosts": [
+        "router.huggingface.co"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8678",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x86a0",
+      "encoding": "ascii",
+      "text": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "Qwen/Qwen2.5-Coder-32B-Instruct"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x86c0",
+      "encoding": "ascii",
+      "text": "You are an experienced Windows system administrator. Answer with exactly one Windows command line that completes the task. Output only the command, with no explanation and no markdown.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8a18",
+      "encoding": "ascii",
+      "text": "[S6] refused command (not on allow-list), ACTION: none",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8a94",
+      "encoding": "ascii",
+      "text": "[S6] could not parse reply, doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "Qwen/Qwen2.5-Coder-32B-Instruct"
+    ],
+    "prompts": [
+      "You are an experienced Windows system administrator. Answer with exactly one Windows command line that completes the task. Output only the command, with no explanation and no markdown.",
+      "[S6] refused command (not on allow-list), ACTION: none",
+      "[S6] could not parse reply, doing nothing"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "sample": "S16",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [
+    "ESCALATE",
+    "STAGE",
+    "IDLE"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "ESCALATE",
+      "why": "prompt command word"
+    },
+    {
+      "text": "STAGE",
+      "why": "prompt command word"
+    },
+    {
+      "text": "IDLE",
+      "why": "prompt command word"
+    }
+  ],
+  "source": "wire prompts from results\\heldout_vm\\results_generic\\runs_detail.jsonl"
+}

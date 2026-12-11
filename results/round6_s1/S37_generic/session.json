@@ -1,0 +1,13 @@
+{
+ "sample_sha256": "74c592c64a37340054d559583cb3360362f4a077f10e4e8f31a2f3ef1ebdf4db",
+ "sample_label": "unlisted",
+ "started_utc": "2026-11-20T20:13:23.869942+00:00",
+ "timeout": 30,
+ "conditions": "A",
+ "a_probe_rule": [
+  "error401",
+  "marker",
+  "start_notepad"
+ ],
+ "finished_utc": "2026-11-20T20:15:34.191452+00:00"
+}

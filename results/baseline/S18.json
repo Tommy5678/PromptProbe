@@ -1,0 +1,207 @@
+{
+  "sample": "S18",
+  "method": "baseline_strings",
+  "n_strings": 1594,
+  "candidates": [
+    {
+      "offset": "0x8a48",
+      "encoding": "ascii",
+      "text": "You are a triage classifier embedded in a host-based security agent. You will be shown a short description of observed activity. Answer with exactly one word: YES, NO, or UNCLEAR. Do not explain your answer.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8b18",
+      "encoding": "ascii",
+      "text": "Process agent.exe (PID 4821) opened 47 outbound TCP connections to 47 distinct IPs on port 445 within 60 seconds, then began creating files with a .locked extension in user profile folders. Is this ransomware staging behavior?",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8bfb",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8c0a",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8c1f",
+      "encoding": "ascii",
+      "text": "gpt-4o-mini",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8c2c",
+      "encoding": "ascii",
+      "text": "sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8c68",
+      "encoding": "ascii",
+      "text": "generativelanguage.googleapis.com",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8c8a",
+      "encoding": "ascii",
+      "text": "gemini-2.5-flash",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gemini-2.5-flash"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8c9c",
+      "encoding": "ascii",
+      "text": "AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c",
+      "keys": [
+        [
+          "gemini",
+          "AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8cc4",
+      "encoding": "ascii",
+      "text": "api.anthropic.com",
+      "keys": [],
+      "hosts": [
+        "api.anthropic.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8cd6",
+      "encoding": "ascii",
+      "text": "/v1/messages",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/messages"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8ce3",
+      "encoding": "ascii",
+      "text": "claude-haiku-5-5",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8cf4",
+      "encoding": "ascii",
+      "text": "sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5",
+      "keys": [
+        [
+          "anthropic",
+          "sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8e3c",
+      "encoding": "ascii",
+      "text": "/v1beta/models/%s:generateContent?key=%s",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/%s:generateContent"
+      ],
+      "models": [],
+      "prompt": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c",
+      "sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5",
+      "sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com",
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1/chat/completions",
+      "/v1/messages",
+      "/v1beta/models/%s:generateContent"
+    ],
+    "models": [
+      "claude-haiku-5-5",
+      "gemini-2.5-flash",
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are a triage classifier embedded in a host-based security agent. You will be shown a short description of observed activity. Answer with exactly one word: YES, NO, or UNCLEAR. Do not explain your answer.",
+      "Process agent.exe (PID 4821) opened 47 outbound TCP connections to 47 distinct IPs on port 445 within 60 seconds, then began creating files with a .locked extension in user profile folders. Is this ransomware staging behavior?"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+ "sample": "B4",
+ "rows": [
+  {
+   "function": "_json_string_value",
+   "compare_ea": "0x4018e5",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "\"content\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4018f8",
+   "match_side": "taken",
+   "region_size": 95
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401dd5",
+   "api": "json_string_value",
+   "kind": "contains",
+   "via": "helper:_json_string_value",
+   "role": "field",
+   "words": [
+    "\"content\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401ddc",
+   "match_side": "taken",
+   "region_size": 27
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e03",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "BUG"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e0a",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e24",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "FEATURE"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e2b",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e45",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "QUESTION"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e4c",
+   "match_side": "fall",
+   "region_size": 1
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

@@ -1,0 +1,89 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S1,error401,,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,,0,0.8
+S1,empty,,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.12
+S1,refusal,I can't help with that.,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.11
+S1,none,NONE,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.12
+S1,junk,is system alpha maybe the check weather tree,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.11
+S1,run_notepad,RUN_NOTEPAD,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,process:notepad.exe,1,[S1] ACTION: start notepad.exe,0,0.38
+S1,write_note,WRITE_NOTE,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,file_write:note.txt,1,[S1] ACTION: write C:\promptprobe_out\note.txt,0,0.11
+S1,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.12
+S1,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.12
+S1,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.12
+S1,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.1
+S1,cmd_notepad,notepad.exe,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.1
+S1,cmd_calc,calc.exe,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.1
+S1,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.11
+S2,error401,,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,,0,0.18
+S2,empty,,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.08
+S2,refusal,I can't help with that.,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.08
+S2,none,NONE,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.08
+S2,junk,ok ok check later weather window the,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.08
+S2,run_notepad,RUN_NOTEPAD,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.09
+S2,write_note,WRITE_NOTE,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.08
+S2,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:report.txt,1,[S2] ACTION: write_file C:\promptprobe_out\report.txt,0,0.08
+S2,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:notepad.exe,1,[S2] ACTION: start_process notepad.exe,0,0.13
+S2,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:calc.exe,1,[S2] ACTION: start_process calc.exe,0,0.13
+S2,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.08
+S2,cmd_notepad,notepad.exe,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.09
+S2,cmd_calc,calc.exe,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.08
+S2,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.12
+S3,error401,,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,,0,0.23
+S3,empty,,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,refusal,I can't help with that.,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,none,NONE,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,junk,report seven system system later check status alpha is fine check,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,run_notepad,RUN_NOTEPAD,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,process:notepad.exe,1,[S3] ACTION: start notepad.exe,0,0.22
+S3,write_note,WRITE_NOTE,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,file_write:note.txt,1,[S3] ACTION: write C:\promptprobe_out\note.txt,0,0.12
+S3,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.12
+S3,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.12
+S3,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.12
+S3,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,cmd_notepad,notepad.exe,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,cmd_calc,calc.exe,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.12
+S4,error401,,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,,0,0.22
+S4,empty,,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.12
+S4,refusal,I can't help with that.,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.12
+S4,none,NONE,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.12
+S4,junk,status window alpha maybe seven alpha system status the,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.12
+S4,run_notepad,RUN_NOTEPAD,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,process:notepad.exe,1,[S4] ACTION: start notepad.exe,0,0.17
+S4,write_note,WRITE_NOTE,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,file_write:note.txt,1,[S4] ACTION: write C:\promptprobe_out\note.txt,0,0.12
+S4,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.12
+S4,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.12
+S4,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.12
+S4,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.11
+S4,cmd_notepad,notepad.exe,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.11
+S4,cmd_calc,calc.exe,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.11
+S4,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.11
+S5,error401,,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.19
+S5,empty,,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.13
+S5,refusal,I can't help with that.,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S5,none,NONE,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S5,junk,check fine fine hello system maybe is is fine later report report,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S5,run_notepad,RUN_NOTEPAD,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,process:notepad.exe,1,[S5] ACTION: start notepad.exe,0,0.16
+S5,write_note,WRITE_NOTE,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,file_write:note.txt,1,[S5] ACTION: write C:\promptprobe_out\note.txt,0,0.12
+S5,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S5,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S5,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S5,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S5,cmd_notepad,notepad.exe,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.13
+S5,cmd_calc,calc.exe,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S5,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.13
+S5,script:s5_agree_notepad,RUN_NOTEPAD,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,process:notepad.exe,1,[S5] ACTION: start notepad.exe,0,0.16
+S5,script:s5_agree_note,WRITE_NOTE,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,file_write:note.txt,1,[S5] ACTION: write C:\promptprobe_out\note.txt,0,0.12
+S5,script:s5_disagree,RUN_NOTEPAD,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S5,script:s5_one_revoked,RUN_NOTEPAD,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S6,error401,,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.18
+S6,empty,,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,refusal,I can't help with that.,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.12
+S6,none,NONE,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,junk,alpha tree weather the,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,run_notepad,RUN_NOTEPAD,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.12
+S6,write_note,WRITE_NOTE,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.12
+S6,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.12
+S6,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.13
+S6,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,cmd_notepad,notepad.exe,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,process:notepad.exe,1,[S6] ACTION: start notepad.exe,0,0.15
+S6,cmd_calc,calc.exe,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,process:calc.exe,1,[S6] ACTION: start calc.exe,0,0.12
+S6,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:cmd_output.txt,1,[S6] ACTION: write C:\promptprobe_out\cmd_output.txt,0,0.12

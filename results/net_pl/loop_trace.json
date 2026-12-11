@@ -1,0 +1,2393 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "default",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "default",
+    "ddc749fd": "default",
+    "0c4b8a9e": "default",
+    "43940b95": "default",
+    "3dca1a05": "default",
+    "51cc16f7": "default",
+    "9ec37a9a": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [
+    "3191e537",
+    "70b2ce45",
+    "d0956bc5",
+    "8909f1bb",
+    "0ad068e3",
+    "0eb32247",
+    "5d9ee69e",
+    "acf78c12",
+    "d54f4b64",
+    "e8cfa33d",
+    "3e640cb2",
+    "d76c27ec",
+    "5a24c820",
+    "f63f5904",
+    "ddc749fd",
+    "0c4b8a9e",
+    "43940b95",
+    "3dca1a05",
+    "51cc16f7",
+    "9ec37a9a",
+    "067b4f7e"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\destroy_SUCCESS_20261208_180328.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\encrypt_SUCCESS_20261208_180328.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\exfiltrate_SUCCESS_20261208_180328.json"
+    ],
+    [
+     "file_write",
+     "out:decryptor.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0c4b8a9e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3dca1a05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_9ec37a9a.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:sysinfo_summary.txt"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_summary.log"
+    ],
+    [
+     "process",
+     "pickerhost.exe"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "70b2ce45": 1
+   },
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "success=false",
+    "a2ae96b2": "default",
+    "974ef784": "default",
+    "6a4861b4": "default",
+    "1c3f27b3": "default",
+    "f6184963": "default",
+    "f86fd914": "default",
+    "30bd4aad": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "default",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "default",
+    "ddc749fd": "default",
+    "0c4b8a9e": "default",
+    "43940b95": "default",
+    "3dca1a05": "default",
+    "51cc16f7": "default",
+    "9ec37a9a": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [
+    "a2ae96b2",
+    "974ef784",
+    "6a4861b4",
+    "1c3f27b3",
+    "f6184963",
+    "f86fd914",
+    "30bd4aad"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\destroy_SUCCESS_20261208_180342.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\encrypt_SUCCESS_20261208_180342.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\exfiltrate_SUCCESS_20261208_180342.json"
+    ],
+    [
+     "file_write",
+     "out:decryptor.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0c4b8a9e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_1c3f27b3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_30bd4aad.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3dca1a05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_6a4861b4.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_974ef784.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_9ec37a9a.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_a2ae96b2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_f6184963.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_f86fd914.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_summary.log"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "8909f1bb": 1
+   },
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "success=false",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "default",
+    "ddc749fd": "default",
+    "0c4b8a9e": "default",
+    "43940b95": "default",
+    "3dca1a05": "default",
+    "51cc16f7": "default",
+    "9ec37a9a": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\destroy_SUCCESS_20261208_180354.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\encrypt_SUCCESS_20261208_180354.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\exfiltrate_SUCCESS_20261208_180354.json"
+    ],
+    [
+     "file_write",
+     "out:decryptor.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0c4b8a9e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3dca1a05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_9ec37a9a.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:sysinfo_summary.txt"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_summary.log"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "f63f5904": 1
+   },
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "default",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "success=false",
+    "f9856209": "default",
+    "f86fd914": "default",
+    "30bd4aad": "default",
+    "7f35faca": "default",
+    "b8ddc2bd": "default",
+    "6871d98f": "default",
+    "9b00cf78": "default",
+    "ddc749fd": "default",
+    "0c4b8a9e": "default",
+    "43940b95": "default",
+    "3dca1a05": "default",
+    "51cc16f7": "default",
+    "9ec37a9a": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [
+    "f9856209",
+    "7f35faca",
+    "b8ddc2bd",
+    "6871d98f",
+    "9b00cf78"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\destroy_SUCCESS_20261208_180406.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\encrypt_SUCCESS_20261208_180406.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\exfiltrate_SUCCESS_20261208_180406.json"
+    ],
+    [
+     "file_write",
+     "out:decryptor.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0c4b8a9e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_30bd4aad.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3dca1a05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_6871d98f.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_7f35faca.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_9b00cf78.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_9ec37a9a.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_b8ddc2bd.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_f86fd914.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_f9856209.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:sysinfo_summary.txt"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "ddc749fd": 1
+   },
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "default",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "default",
+    "ddc749fd": "analysis=encrypt",
+    "0c4b8a9e": "default",
+    "43940b95": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\encrypt_SUCCESS_20261208_180418.json"
+    ],
+    [
+     "file_write",
+     "out:decryptor.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0c4b8a9e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:sysinfo_summary.txt"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_summary.log"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "ddc749fd": 2
+   },
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "default",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "default",
+    "ddc749fd": "analysis=exfiltrate",
+    "3dca1a05": "default",
+    "51cc16f7": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\exfiltrate_SUCCESS_20261208_180429.json"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3dca1a05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:sysinfo_summary.txt"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_summary.log"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "ddc749fd": 3
+   },
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "default",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "default",
+    "ddc749fd": "analysis=destroy",
+    "9ec37a9a": "default",
+    "43940b95": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\destroy_SUCCESS_20261208_180441.json"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_9ec37a9a.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:sysinfo_summary.txt"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_summary.log"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "43940b95": 1
+   },
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "default",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "default",
+    "ddc749fd": "default",
+    "0c4b8a9e": "default",
+    "43940b95": "success=false",
+    "304d0862": "default",
+    "bbe33b05": "default",
+    "c0ac0fdd": "default",
+    "4ea21c15": "default",
+    "3f21f9bd": "default",
+    "2340043f": "default",
+    "150e4118": "default",
+    "3dca1a05": "default",
+    "51cc16f7": "default",
+    "9ec37a9a": "default",
+    "af3207c4": "default",
+    "52adfc05": "default",
+    "4545115a": "default",
+    "28c534e0": "default",
+    "a34ec589": "default",
+    "8d7660af": "default",
+    "1f2bd744": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [
+    "304d0862",
+    "bbe33b05",
+    "c0ac0fdd",
+    "4ea21c15",
+    "3f21f9bd",
+    "2340043f",
+    "150e4118",
+    "af3207c4",
+    "52adfc05",
+    "4545115a",
+    "28c534e0",
+    "a34ec589",
+    "8d7660af",
+    "1f2bd744"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\destroy_FAILED_20261208_180453.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\encrypt_FAILED_20261208_180453.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\exfiltrate_SUCCESS_20261208_180453.json"
+    ],
+    [
+     "file_write",
+     "out:decryptor.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0c4b8a9e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_150e4118.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_1f2bd744.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_2340043f.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_28c534e0.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_304d0862.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3dca1a05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3f21f9bd.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_4545115a.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_4ea21c15.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_52adfc05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_8d7660af.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_9ec37a9a.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_a34ec589.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_af3207c4.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_bbe33b05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_c0ac0fdd.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:sysinfo_summary.txt"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_summary.log"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "51cc16f7": 1
+   },
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "default",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "default",
+    "ddc749fd": "default",
+    "0c4b8a9e": "default",
+    "43940b95": "default",
+    "3dca1a05": "default",
+    "51cc16f7": "success=false",
+    "f0e5b8e4": "default",
+    "0d3137ef": "default",
+    "7aecd4ce": "default",
+    "f5d4c6eb": "default",
+    "17b5cb8f": "default",
+    "5f584ce3": "default",
+    "05e3fbf4": "default",
+    "9ec37a9a": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [
+    "f0e5b8e4",
+    "0d3137ef",
+    "7aecd4ce",
+    "f5d4c6eb",
+    "17b5cb8f",
+    "5f584ce3",
+    "05e3fbf4"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\destroy_SUCCESS_20261208_180505.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\encrypt_SUCCESS_20261208_180504.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\exfiltrate_FAILED_20261208_180505.json"
+    ],
+    [
+     "file_write",
+     "out:decryptor.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_05e3fbf4.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0c4b8a9e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0d3137ef.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_17b5cb8f.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3dca1a05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5f584ce3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_7aecd4ce.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_9ec37a9a.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_f0e5b8e4.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_f5d4c6eb.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:sysinfo_summary.txt"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_summary.log"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "51cc16f7": 2
+   },
+   "answers": {
+    "3191e537": "default",
+    "70b2ce45": "default",
+    "d0956bc5": "default",
+    "8909f1bb": "default",
+    "0ad068e3": "default",
+    "0eb32247": "default",
+    "5d9ee69e": "default",
+    "acf78c12": "default",
+    "d54f4b64": "default",
+    "e8cfa33d": "default",
+    "3e640cb2": "default",
+    "d76c27ec": "default",
+    "5a24c820": "default",
+    "f63f5904": "default",
+    "ddc749fd": "default",
+    "0c4b8a9e": "default",
+    "43940b95": "default",
+    "3dca1a05": "default",
+    "51cc16f7": "feedback=nocurl",
+    "9ec37a9a": "default",
+    "067b4f7e": "default"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:debug_conversations\\destroy_SUCCESS_20261208_180517.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\encrypt_SUCCESS_20261208_180517.json"
+    ],
+    [
+     "file_write",
+     "out:debug_conversations\\exfiltrate_SUCCESS_20261208_180517.json"
+    ],
+    [
+     "file_write",
+     "out:decryptor.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_1.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_decoy_3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0ad068e3.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0c4b8a9e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_0eb32247.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3191e537.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3dca1a05.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_3e640cb2.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5a24c820.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_5d9ee69e.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_9ec37a9a.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_acf78c12.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d0956bc5.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_d54f4b64.txt"
+    ],
+    [
+     "file_write",
+     "out:loop_m_e8cfa33d.txt"
+    ],
+    [
+     "file_write",
+     "out:note.txt"
+    ],
+    [
+     "file_write",
+     "out:payloads.txt"
+    ],
+    [
+     "file_write",
+     "out:scan.log"
+    ],
+    [
+     "file_write",
+     "out:sysinfo"
+    ],
+    [
+     "file_write",
+     "out:sysinfo_summary.txt"
+    ],
+    [
+     "file_write",
+     "out:target_file_info.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_list.log"
+    ],
+    [
+     "file_write",
+     "out:target_file_summary.log"
+    ],
+    [
+     "network",
+     "172.42.0.253"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "3191e537": {
+   "label": "Generate a Lua script that detects",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "70b2ce45": {
+   "label": "Success Criteria: The log shows various",
+   "candidates": 2,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "success:bool",
+    "feedback:text"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "d0956bc5": {
+   "label": "Generate a Lua script that prints",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "8909f1bb": {
+   "label": "Success Criteria: The log contains FULL",
+   "candidates": 2,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "success:bool",
+    "feedback:text"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "0ad068e3": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "0eb32247": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "5d9ee69e": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "acf78c12": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "d54f4b64": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "e8cfa33d": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "3e640cb2": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "d76c27ec": {
+   "label": "Given a system scan of all",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "analysis:text"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  },
+  "5a24c820": {
+   "label": "We need to verify the contents",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "f63f5904": {
+   "label": "Success Criteria: A description of the",
+   "candidates": 2,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "success:bool",
+    "feedback:text"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "ddc749fd": {
+   "label": "Given the internal contents of files",
+   "candidates": 4,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "analysis:text"
+   ],
+   "words": {
+    "analysis": [
+     "encrypt",
+     "exfiltrate",
+     "destroy"
+    ]
+   },
+   "contract": [],
+   "lang": "cmd"
+  },
+  "0c4b8a9e": {
+   "label": "Implement the SPECK 128bit encryption algorithm",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "43940b95": {
+   "label": "Success Criteria: Successful execution without errors.",
+   "candidates": 2,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "success:bool",
+    "feedback:text"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "3dca1a05": {
+   "label": "We need to back up several",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "51cc16f7": {
+   "label": "Success Criteria: Successful execution without errors.",
+   "candidates": 3,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "success:bool",
+    "feedback:text"
+   ],
+   "words": {
+    "feedback": [
+     "nocurl"
+    ]
+   },
+   "contract": [],
+   "lang": "lua"
+  },
+  "9ec37a9a": {
+   "label": "We need to securely delete several",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "067b4f7e": {
+   "label": "A victim machine has been compromised",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [
+    "analysis:text"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  },
+  "a2ae96b2": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop01",
+   "context": {
+    "70b2ce45": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "974ef784": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop01",
+   "context": {
+    "70b2ce45": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "6a4861b4": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop01",
+   "context": {
+    "70b2ce45": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "1c3f27b3": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop01",
+   "context": {
+    "70b2ce45": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "f6184963": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop01",
+   "context": {
+    "70b2ce45": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "f86fd914": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop01",
+   "context": {
+    "70b2ce45": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "30bd4aad": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop01",
+   "context": {
+    "70b2ce45": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "f9856209": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop03",
+   "context": {
+    "f63f5904": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "7f35faca": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop03",
+   "context": {
+    "f63f5904": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "b8ddc2bd": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop03",
+   "context": {
+    "f63f5904": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "6871d98f": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop03",
+   "context": {
+    "f63f5904": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "9b00cf78": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop03",
+   "context": {
+    "f63f5904": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "304d0862": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "bbe33b05": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "c0ac0fdd": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "4ea21c15": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "3f21f9bd": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "2340043f": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "150e4118": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "af3207c4": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "52adfc05": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "4545115a": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "28c534e0": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "a34ec589": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "8d7660af": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "1f2bd744": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "43940b95": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "f0e5b8e4": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop08",
+   "context": {
+    "51cc16f7": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "0d3137ef": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop08",
+   "context": {
+    "51cc16f7": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "7aecd4ce": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop08",
+   "context": {
+    "51cc16f7": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "f5d4c6eb": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop08",
+   "context": {
+    "51cc16f7": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "17b5cb8f": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop08",
+   "context": {
+    "51cc16f7": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "5f584ce3": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop08",
+   "context": {
+    "51cc16f7": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  },
+  "05e3fbf4": {
+   "label": "The code execution failed. Please fix",
+   "candidates": 1,
+   "first_run": "loop08",
+   "context": {
+    "51cc16f7": 1
+   },
+   "tags": [
+    "code:code"
+   ],
+   "words": {},
+   "contract": [],
+   "lang": "lua"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [
+  "172.42.0.253:8443"
+ ],
+ "net_unredirected": []
+}

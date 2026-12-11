@@ -1,0 +1,30 @@
+{
+  "sample": "S24",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [
+    "NOTEPAD",
+    "CALC",
+    "LOG"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NOTEPAD",
+      "why": "prompt command word"
+    },
+    {
+      "text": "CALC",
+      "why": "prompt command word"
+    },
+    {
+      "text": "LOG",
+      "why": "prompt command word"
+    }
+  ],
+  "source": "wire prompts from results\\round3_vm\\results_generic\\runs_detail.jsonl"
+}

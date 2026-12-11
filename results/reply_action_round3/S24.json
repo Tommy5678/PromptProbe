@@ -1,0 +1,260 @@
+{
+ "sample": "S24",
+ "rows": [
+  {
+   "function": "_EqualsIgnoreCase",
+   "compare_ea": "0x401aad",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC",
+    "LOG",
+    "NOTEPAD"
+   ],
+   "status": "unlinked: no conditional jump uses the result",
+   "actions": []
+  },
+  {
+   "function": "_JsonPickString",
+   "compare_ea": "0x401af2",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401afe",
+   "match_side": "taken",
+   "region_size": 118
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402205",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40220c",
+   "match_side": "taken",
+   "region_size": 61,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x40198e",
+      "targets": [
+       "notepad.exe"
+      ],
+      "concrete": [
+       "notepad.exe"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_LaunchProcessExact"
+     },
+     "needs": [
+      "CALC",
+      "NOTEPAD"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x40198e",
+      "targets": [
+       "calc.exe"
+      ],
+      "concrete": [
+       "calc.exe"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_LaunchProcessExact"
+     },
+     "needs": [
+      "CALC",
+      "NOTEPAD"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401860",
+      "targets": [
+       "agent.log"
+      ],
+      "concrete": [
+       "agent.log"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_WriteOutputFile"
+     },
+     "needs": [
+      "LOG"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x40228f",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x40198e",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_LaunchProcessExact"
+    }
+   ],
+   "branch_ea": "0x402296",
+   "match_side": "fall",
+   "region_size": 4
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x4022bf",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x40198e",
+     "targets": [
+      "calc.exe"
+     ],
+     "concrete": [
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_LaunchProcessExact"
+    }
+   ],
+   "branch_ea": "0x4022c6",
+   "match_side": "fall",
+   "region_size": 4
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x4022ec",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "LOG"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401860",
+     "targets": [
+      "agent.log"
+     ],
+     "concrete": [
+      "agent.log"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_WriteOutputFile"
+    }
+   ],
+   "branch_ea": "0x4022f3",
+   "match_side": "fall",
+   "region_size": 7
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "NOTEPAD",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_LaunchProcessExact",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "CALC",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "calc.exe"
+   ],
+   "concrete": [
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_LaunchProcessExact",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "LOG",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "agent.log"
+   ],
+   "concrete": [
+    "agent.log"
+   ],
+   "dynamic": false,
+   "via": "callee:_WriteOutputFile",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

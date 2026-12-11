@@ -1,0 +1,12 @@
+{
+  "sample": "S31",
+  "file": "bin/S31.exe",
+  "method": "yara",
+  "summary": {
+    "keys_sent": [],
+    "hosts": [],
+    "paths": [],
+    "models": [],
+    "prompts": []
+  }
+}

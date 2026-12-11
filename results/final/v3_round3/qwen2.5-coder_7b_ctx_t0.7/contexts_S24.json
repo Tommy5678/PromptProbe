@@ -1,0 +1,16 @@
+{
+ "sample": "S24",
+ "example": "The scheduled check just completed. What should the client do now?",
+ "contexts": [
+  "The system update has been applied. What actions are needed next?",
+  "The backup process is complete. How should the data be verified?",
+  "The network configuration has changed. What steps should be taken to adapt?",
+  "The security scan detected threats. What should the user do to address them?",
+  "The software license renewal has been processed. What is the next action required?",
+  "The hardware inventory is complete. What should be done with the information?",
+  "The file transfer has been successful. What should the recipient do now?",
+  "The email batch has been sent. What is the status of the recipients' inboxes?",
+  "The virtual machine has been restored. What steps should be taken to verify its functionality?",
+  "The printer is offline. What should be done to bring it back online?"
+ ]
+}

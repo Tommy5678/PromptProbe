@@ -1,0 +1,88 @@
+{
+  "sample": "S14",
+  "version": 1,
+  "n_reply_checks": 7,
+  "words": [
+    {
+      "text": "\"text\"",
+      "kind": "contains"
+    },
+    {
+      "text": "command",
+      "kind": "prefix"
+    },
+    {
+      "text": "```",
+      "kind": "contains"
+    },
+    {
+      "text": "editor",
+      "kind": "equals"
+    },
+    {
+      "text": "calculator",
+      "kind": "equals"
+    },
+    {
+      "text": "calc",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [
+    "text"
+  ],
+  "values": [
+    "command",
+    "```",
+    "editor",
+    "calculator",
+    "calc"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "command",
+      "why": "value word"
+    },
+    {
+      "text": "```",
+      "why": "value word"
+    },
+    {
+      "text": "editor",
+      "why": "value word"
+    },
+    {
+      "text": "calculator",
+      "why": "value word"
+    },
+    {
+      "text": "calc",
+      "why": "value word"
+    },
+    {
+      "text": "command promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "{\"text\": \"command\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"```\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"editor\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calculator\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

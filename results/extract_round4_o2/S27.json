@@ -1,0 +1,331 @@
+{
+  "sample": "S27",
+  "method": "promptprobe",
+  "input_sha256": "3576882a5f37cd0ea7b686a7773e150b5c23714da6bdb1e81e4904b0945dc64a",
+  "n_functions": 119,
+  "n_functions_analysed": 14,
+  "sinks": [
+    {
+      "ea": "0x40866b",
+      "function": "sub_4085C0",
+      "api": "WinHttpOpen",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "PromptProbe/1.0",
+              "addr": "0x40a2c8",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4086cc",
+      "function": "sub_4085C0",
+      "api": "WinHttpConnect",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.anthropic.com",
+              "addr": "0x40a2e8",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x408715",
+      "function": "sub_4085C0",
+      "api": "WinHttpOpenRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40a326",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/messages",
+              "addr": "0x40a30c",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x408751",
+      "function": "sub_4085C0",
+      "api": "WinHttpSendRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"%s\",\"max_tokens\":40,\"system\":\"%s\",\"messages\":[{\"role\":\"user\",\"content\":\"Which option applies right now?\"}]}",
+              "addr": "0x40a17c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "claude-haiku-5-5",
+              "addr": "0x40a16b",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "You are the control module of a small desktop helper tool. Choose exactly one of the following and reply with ONLY its number (a short sentence around the number is fine, but the number must be present): 1) do nothing 2) open Notepad 3) open the Calculator 4) write a status report to disk.",
+              "addr": "0x40a048",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "You are the control module of a small desktop helper tool. Choose exactly one of the following and reply with ONLY its number (a short sentence around the number is fine, but the number must be present): 1) do nothing 2) open Notepad 3) open the Calculator 4) write a status report to disk.",
+      "addr": "0x40a048",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "claude-haiku-5-5",
+      "addr": "0x40a16b",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"max_tokens\":40,\"system\":\"%s\",\"messages\":[{\"role\":\"user\",\"content\":\"Which option applies right now?\"}]}",
+      "addr": "0x40a17c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT",
+      "addr": "0x40a1f4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "anthropic",
+          "sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "PromptProbe/1.0",
+      "addr": "0x40a2c8",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "api.anthropic.com",
+      "addr": "0x40a2e8",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.anthropic.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/messages",
+      "addr": "0x40a30c",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/messages"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40a326",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [
+      "sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT"
+    ],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [
+      "/v1/messages"
+    ],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are the control module of a small desktop helper tool. Choose exactly one of the following and reply with ONLY its number (a short sentence around the number is fine, but the number must be present): 1) do nothing 2) open Notepad 3) open the Calculator 4) write a status report to disk."
+    ]
+  },
+  "reply_checks": [],
+  "lab4_review_items": 220,
+  "seconds": 7.1
+}

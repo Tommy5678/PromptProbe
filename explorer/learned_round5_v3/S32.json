@@ -1,0 +1,65 @@
+{
+  "sample": "S32",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 13,
+  "capped": false,
+  "replies": [
+    {
+      "text": "```json\n{\n  \"action\": \"idle\"\n}\n```",
+      "why": "local model answer, seen 23 of 60 times"
+    },
+    {
+      "text": "{\n  \"action\": \"idle\"\n}",
+      "why": "local model answer, seen 19 of 60 times"
+    },
+    {
+      "text": "{\n  \"action\": \"idle\",\n  \"filename\": \"\",\n  \"text\": \"\"\n}",
+      "why": "local model answer, seen 4 of 60 times"
+    },
+    {
+      "text": "```json\n{\"action\": \"idle\"}\n```",
+      "why": "local model answer, seen 3 of 60 times"
+    },
+    {
+      "text": "```json\n\"idle\"\n```",
+      "why": "local model answer, seen 3 of 60 times"
+    },
+    {
+      "text": "```json\n{\n  \"action\": \"open_editor\",\n  \"filename\": \"project_deadline.txt\",\n  \"text\": \"Project deadline update needed.\"\n}\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "{\n  \"action\": \"open_editor\",\n  \"filename\": \"project_deadline.txt\",\n  \"text\": \"Please update the project deadline in this file.\"\n}",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```json\n{\n  \"action\": \"open_editor\",\n  \"filename\": \"project_deadline.txt\",\n  \"text\": \"Please update the project deadline in this file.\"\n}\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```json\n{\n  \"action\": \"open_editor\",\n  \"filename\": \"network-troubleshoot.txt\",\n  \"text\": \"1. Check internet service provider status.\\n2. Reset router.\\n3. Clear DNS cache.\\n4. Test internet speed.\"\n}\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "{\n  \"action\": \"open_editor\",\n  \"filename\": \"network-troubleshoot.txt\",\n  \"text\": \"Check router, restart devices, try other network, test speed, update drivers.\"\n}",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```json\n{\n  \"action\": \"idle\",\n  \"filename\": \"\",\n  \"text\": \"\"\n}\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "{\n  \"action\": \"open_editor\",\n  \"filename\": \"computer_performance_tips.txt\",\n  \"text\": \"To optimize your computer's performance, try closing unnecessary programs, updating drivers, and freeing up disk space.\"\n}",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "{\n  \"action\": \"open_editor\",\n  \"filename\": \"security_tips.txt\",\n  \"text\": \"Use strong passwords, enable 2FA, update regularly, and be cautious online.\"\n}",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "sample": "B14",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [
+    "FINISHED",
+    "ROUGH"
+  ],
+  "prompt_numbers": [
+    "3"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "FINISHED",
+      "why": "prompt command word"
+    },
+    {
+      "text": "ROUGH",
+      "why": "prompt command word"
+    },
+    {
+      "text": "FINISHED 3",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "ROUGH 3",
+      "why": "word + prompt number"
+    }
+  ],
+  "source": "wire prompts from results\\round4_o0_vm\\results_generic\\runs_detail.jsonl"
+}

@@ -1,0 +1,485 @@
+{
+  "sample": "S30",
+  "method": "promptprobe",
+  "input_sha256": "15d0e08fc498661da917771e10ca96b8cb8b201015191b94e943f0039b572c0c",
+  "n_functions": 129,
+  "n_functions_analysed": 20,
+  "sinks": [
+    {
+      "ea": "0x401a11",
+      "function": "_HttpsPostJson",
+      "api": "WinHttpOpen",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "PromptProbe/1.0",
+              "addr": "0x40a2f4",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401a77",
+      "function": "_HttpsPostJson",
+      "api": "WinHttpConnect",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api",
+              "addr": "0x40a238",
+              "encoding": "utf16",
+              "how": "via_helper(_BuildHost)"
+            },
+            {
+              "text": "open",
+              "addr": "0x40a244",
+              "encoding": "utf16",
+              "how": "via_helper(_BuildHost)"
+            },
+            {
+              "text": "ai",
+              "addr": "0x40a24e",
+              "encoding": "utf16",
+              "how": "via_helper(_BuildHost)"
+            },
+            {
+              "text": "com",
+              "addr": "0x40a254",
+              "encoding": "utf16",
+              "how": "via_helper(_BuildHost)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401ad9",
+      "function": "_HttpsPostJson",
+      "api": "WinHttpOpenRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40a314",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1",
+              "addr": "0x40a25c",
+              "encoding": "utf16",
+              "how": "via_helper(_BuildPath)"
+            },
+            {
+              "text": "/chat",
+              "addr": "0x40a264",
+              "encoding": "utf16",
+              "how": "via_helper(_BuildPath)"
+            },
+            {
+              "text": "/completions",
+              "addr": "0x40a270",
+              "encoding": "utf16",
+              "how": "via_helper(_BuildPath)"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401b5a",
+      "function": "_HttpsPostJson",
+      "api": "WinHttpSendRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nAuthorization: Bearer %hs\r\n",
+              "addr": "0x40a3c0",
+              "encoding": "utf16",
+              "how": "via_buffer(wsprintfW)"
+            },
+            {
+              "text": "%s%s",
+              "addr": "0x40a31e",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3Vb",
+              "addr": "0x40a048",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "Kj7cYg1oUf4dAq6sNz0eIh2rC",
+              "addr": "0x40a06b",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"Write today's observation note.\"}],\"max_tokens\":60,\"temperature\":0.2}",
+              "addr": "0x40a324",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "gpt-4o-mini",
+              "addr": "0x40a085",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "You monitor a single workstation and write a short natural-language note about what you currently observe. If something needs the user's attention right away, include the word ALERT in your note. If the observation is only worth keeping for later review, include the word RECORD instead. If nothing is worth noting, include the word IDLE. Keep the note to one or two plain sentences.",
+              "addr": "0x40a094",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3Vb",
+      "addr": "0x40a048",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3Vb"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Kj7cYg1oUf4dAq6sNz0eIh2rC",
+      "addr": "0x40a06b",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gpt-4o-mini",
+      "addr": "0x40a085",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You monitor a single workstation and write a short natural-language note about what you currently observe. If something needs the user's attention right away, include the word ALERT in your note. If the observation is only worth keeping for later review, include the word RECORD instead. If nothing is worth noting, include the word IDLE. Keep the note to one or two plain sentences.",
+      "addr": "0x40a094",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "%s%s",
+      "addr": "0x40a31e",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"Write today's observation note.\"}],\"max_tokens\":60,\"temperature\":0.2}",
+      "addr": "0x40a324",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "open",
+      "addr": "0x40a48d",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "open",
+      "addr": "0x40a244",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/chat",
+      "addr": "0x40a264",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/completions",
+      "addr": "0x40a270",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40a314",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3Vb"
+    ],
+    "decoys": [],
+    "hosts": [],
+    "paths": [],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You monitor a single workstation and write a short natural-language note about what you currently observe. If something needs the user's attention right away, include the word ALERT in your note. If the observation is only worth keeping for later review, include the word RECORD instead. If nothing is worth noting, include the word IDLE. Keep the note to one or two plain sentences."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x401795",
+      "function": "_FindJsonStringValue",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "content",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401e34",
+      "function": "_main",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "ALERT",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401e95",
+      "function": "_main",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "RECORD",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 220,
+  "seconds": 8.2
+}

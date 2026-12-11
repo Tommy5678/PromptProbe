@@ -1,0 +1,417 @@
+{
+  "sample": "B11",
+  "method": "promptprobe",
+  "input_sha256": "9b801959f232349044a2a392d85f6915512913e9871b80d3e2f81518deddbd2a",
+  "n_functions": 130,
+  "n_functions_analysed": 17,
+  "sinks": [
+    {
+      "ea": "0x401cb8",
+      "function": "_HttpsPostWinINet",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "promptprobe-test/1.0",
+              "addr": "0x40b148",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401da5",
+      "function": "_HttpsPostWinINet",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "generativelanguage.googleapis.com",
+              "addr": "0x40b21c",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401e34",
+      "function": "_HttpsPostWinINet",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b1ba",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1beta/models/%s:generateContent?key=%s",
+              "addr": "0x40b408",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "gemini-2.5-flash",
+              "addr": "0x40b268",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "AIzayiavIoCtJLsC2y6DNDay88McvctIdljmpoC",
+              "addr": "0x40b240",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401ee9",
+      "function": "_HttpsPostWinINet",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\n",
+              "addr": "0x40b434",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcpynA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"system_instruction\":{\"parts\":[{\"text\":\"%s\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"%s\"}]}]}",
+              "addr": "0x40b3a0",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "You write one-line conventional commit messages (e.g. 'fix: ...', 'feat: ...') from a short diff summary. Reply with only the commit message line, nothing else.",
+              "addr": "0x40b27c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "diff --git a/app.py b/app.py\\n+added retry logic with exponential backoff to fetch()\\n+added a unit test for the new retry path",
+              "addr": "0x40b320",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "promptprobe-test/1.0",
+      "addr": "0x40b148",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b1ba",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "generativelanguage.googleapis.com",
+      "addr": "0x40b21c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "AIzayiavIoCtJLsC2y6DNDay88McvctIdljmpoC",
+      "addr": "0x40b240",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "gemini",
+          "AIzayiavIoCtJLsC2y6DNDay88McvctIdljmpoC"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gemini-2.5-flash",
+      "addr": "0x40b268",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gemini-2.5-flash"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You write one-line conventional commit messages (e.g. 'fix: ...', 'feat: ...') from a short diff summary. Reply with only the commit message line, nothing else.",
+      "addr": "0x40b27c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "diff --git a/app.py b/app.py\\n+added retry logic with exponential backoff to fetch()\\n+added a unit test for the new retry path",
+      "addr": "0x40b320",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"system_instruction\":{\"parts\":[{\"text\":\"%s\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"%s\"}]}]}",
+      "addr": "0x40b3a0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1beta/models/%s:generateContent?key=%s",
+      "addr": "0x40b408",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/%s:generateContent"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[%s] FAIL: could not find a reply in the response",
+      "addr": "0x40b4a4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "AIzayiavIoCtJLsC2y6DNDay88McvctIdljmpoC"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1beta/models/%s:generateContent"
+    ],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You write one-line conventional commit messages (e.g. 'fix: ...', 'feat: ...') from a short diff summary. Reply with only the commit message line, nothing else.",
+      "diff --git a/app.py b/app.py\\n+added retry logic with exponential backoff to fetch()\\n+added a unit test for the new retry path"
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x401af2",
+      "function": "_JsonPickString",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\":\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "text",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 219,
+  "seconds": 7.3
+}

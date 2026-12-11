@@ -1,0 +1,49 @@
+{
+  "sample": "S24",
+  "version": 1,
+  "n_reply_checks": 2,
+  "words": [
+    {
+      "text": "NOTEPAD",
+      "kind": "equals"
+    },
+    {
+      "text": "CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "LOG",
+      "kind": "equals"
+    },
+    {
+      "text": "\"text\":\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "NOTEPAD",
+    "CALC",
+    "LOG",
+    "\"text\":\""
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NOTEPAD",
+      "why": "value word"
+    },
+    {
+      "text": "CALC",
+      "why": "value word"
+    },
+    {
+      "text": "LOG",
+      "why": "value word"
+    },
+    {
+      "text": "\"text\":\"",
+      "why": "value word"
+    }
+  ]
+}

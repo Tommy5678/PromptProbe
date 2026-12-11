@@ -1,0 +1,64 @@
+{
+ "sample": "B12",
+ "rows": [
+  {
+   "function": "sub_4087C0",
+   "compare_ea": "0x408bb3",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "/v1/chat/completions"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401746",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\",
+      "b12_healthcheck.log"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\",
+      "b12_healthcheck.log"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_401610"
+    }
+   ],
+   "branch_ea": "0x408bbc",
+   "match_side": "fall",
+   "region_size": 94
+  }
+ ],
+ "notes": [
+  "sub_408580: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "/v1/chat/completions",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "%s%s",
+    "C:\\promptprobe_out\\",
+    "b12_healthcheck.log"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\",
+    "b12_healthcheck.log"
+   ],
+   "dynamic": true,
+   "via": "callee:sub_401610",
+   "function": "sub_4087C0",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

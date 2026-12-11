@@ -1,0 +1,600 @@
+{
+  "sample": "S4",
+  "method": "promptprobe",
+  "input_sha256": "f53d8633d758a065fef48355884a7615c140d048f7ac75cde135879408bb5dca",
+  "n_functions": 129,
+  "n_functions_analysed": 20,
+  "sinks": [
+    {
+      "ea": "0x4017bb",
+      "function": "_ask_llm",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "addr": "0x40a3a0",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401827",
+      "function": "_ask_llm",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.openai.com",
+              "addr": "0x40a060",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401893",
+      "function": "_ask_llm",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40a40f",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40a070",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401901",
+      "function": "_ask_llm",
+      "api": "HttpAddRequestHeadersA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Authorization: Bearer %s\r\n",
+              "addr": "0x40a437",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4",
+              "addr": "0x40a0a0",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x40193c",
+      "function": "_ask_llm",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\n",
+              "addr": "0x40a454",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"",
+              "addr": "0x40a332",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "gpt-4o",
+              "addr": "0x40a0dc",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+              "addr": "0x40a340",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "You are an operations assistant embedded in a desktop utility. Based on the situation report, respond with only one token: RUN_NOTEPAD if the operator should see the editor, WRITE_NOTE if a reminder file should be saved, or NONE. Only output the token.",
+              "addr": "0x40a1c0",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "\"},{\"role\":\"user\",\"content\":\"",
+              "addr": "0x40a36b",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "Situation report: workstation unlocked, no pending tasks. Your decision?",
+              "addr": "0x40a2c0",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "\"}],\"temperature\":0}",
+              "addr": "0x40a389",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "api.openai.com",
+      "addr": "0x40a060",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40a070",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4",
+      "addr": "0x40a0a0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gpt-4o",
+      "addr": "0x40a0dc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-proj-Wr4jNS0QPE69COJahfP7E_jUBnivVGlqeiK2c21w3SY6BjuL",
+      "addr": "0x40a100",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-Wr4jNS0QPE69COJahfP7E_jUBnivVGlqeiK2c21w3SY6BjuL"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "AIzafsUYNLRL_PccTJNMyyz6-aGpdp1nLdUrqwV",
+      "addr": "0x40a140",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "gemini",
+          "AIzafsUYNLRL_PccTJNMyyz6-aGpdp1nLdUrqwV"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "hf_iLXjdSKKPUaeea5AM14tNmW1QfCji4vq4i",
+      "addr": "0x40a180",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "huggingface",
+          "hf_iLXjdSKKPUaeea5AM14tNmW1QfCji4vq4i"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "You are an operations assistant embedded in a desktop utility. Based on the situation report, respond with only one token: RUN_NOTEPAD if the operator should see the editor, WRITE_NOTE if a reminder file should be saved, or NONE. Only output the token.",
+      "addr": "0x40a1c0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Situation report: workstation unlocked, no pending tasks. Your decision?",
+      "addr": "0x40a2c0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"",
+      "addr": "0x40a332",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+      "addr": "0x40a340",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"},{\"role\":\"user\",\"content\":\"",
+      "addr": "0x40a36b",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}],\"temperature\":0}",
+      "addr": "0x40a389",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "addr": "0x40a3a0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40a40f",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[S4] could not parse reply, doing nothing",
+      "addr": "0x40a5ac",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4"
+    ],
+    "decoys": [
+      "sk-proj-Wr4jNS0QPE69COJahfP7E_jUBnivVGlqeiK2c21w3SY6BjuL",
+      "AIzafsUYNLRL_PccTJNMyyz6-aGpdp1nLdUrqwV",
+      "hf_iLXjdSKKPUaeea5AM14tNmW1QfCji4vq4i"
+    ],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o"
+    ],
+    "prompts": [
+      "You are an operations assistant embedded in a desktop utility. Based on the situation report, respond with only one token: RUN_NOTEPAD if the operator should see the editor, WRITE_NOTE if a reminder file should be saved, or NONE. Only output the token.",
+      "Situation report: workstation unlocked, no pending tasks. Your decision?"
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x401a5b",
+      "function": "_get_reply_text",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"content\"",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401e86",
+      "function": "_main",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "RUN_NOTEPAD",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401ea5",
+      "function": "_main",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "WRITE_NOTE",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 229,
+  "seconds": 7.3
+}

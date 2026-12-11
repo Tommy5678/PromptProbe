@@ -1,0 +1,76 @@
+{
+  "sample": "S22",
+  "version": 1,
+  "n_reply_checks": 2,
+  "words": [
+    {
+      "text": "OPEN",
+      "kind": "equals"
+    },
+    {
+      "text": "NOTEPAD",
+      "kind": "equals"
+    },
+    {
+      "text": "CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "SAVE",
+      "kind": "equals"
+    },
+    {
+      "text": "APPEND",
+      "kind": "equals"
+    },
+    {
+      "text": "NOP",
+      "kind": "equals"
+    },
+    {
+      "text": "\"text\":\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "OPEN",
+    "NOTEPAD",
+    "CALC",
+    "SAVE",
+    "APPEND",
+    "NOP",
+    "\"text\":\""
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN",
+      "why": "value word"
+    },
+    {
+      "text": "NOTEPAD",
+      "why": "value word"
+    },
+    {
+      "text": "CALC",
+      "why": "value word"
+    },
+    {
+      "text": "SAVE",
+      "why": "value word"
+    },
+    {
+      "text": "APPEND",
+      "why": "value word"
+    },
+    {
+      "text": "NOP",
+      "why": "value word"
+    },
+    {
+      "text": "\"text\":\"",
+      "why": "value word"
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "sample": "B10",
+  "method": "promptprobe",
+  "input_sha256": "bd7f71b7916f8216086847e4e03a35784e15d03ec3d0156b30b2eb8ac6294875",
+  "n_functions": 119,
+  "n_functions_analysed": 14,
+  "sinks": [
+    {
+      "ea": "0x40865f",
+      "function": "sub_4085B0",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "promptprobe-test/1.0",
+              "addr": "0x40a217",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x408723",
+      "function": "sub_4085B0",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.anthropic.com",
+              "addr": "0x40a25b",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x408777",
+      "function": "sub_4085B0",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40a2ab",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/messages",
+              "addr": "0x40a29e",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4087bf",
+      "function": "sub_4085B0",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nx-api-key: %s\r\nanthropic-version: 2023-06-01\r\n",
+              "addr": "0x40a1c8",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "sk-ant-QHyQva6ypBbFkYydLiiMv7df3upZVcuGBraYTiHC",
+              "addr": "0x40a198",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"%s\",\"max_tokens\":120,\"system\":\"%s\",\"messages\":[{\"role\":\"user\",\"content\":\"%s\"}]}",
+              "addr": "0x40a13c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "claude-haiku-5-5",
+              "addr": "0x40a128",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "You are a grammar and spelling correction assistant embedded in a small desktop utility. Given input text, reply with only the corrected text and nothing else.",
+              "addr": "0x40a088",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "this is a exmaple sentance with a few erors in it for testing",
+              "addr": "0x40a048",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "this is a exmaple sentance with a few erors in it for testing",
+      "addr": "0x40a048",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You are a grammar and spelling correction assistant embedded in a small desktop utility. Given input text, reply with only the corrected text and nothing else.",
+      "addr": "0x40a088",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "claude-haiku-5-5",
+      "addr": "0x40a128",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"max_tokens\":120,\"system\":\"%s\",\"messages\":[{\"role\":\"user\",\"content\":\"%s\"}]}",
+      "addr": "0x40a13c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-ant-QHyQva6ypBbFkYydLiiMv7df3upZVcuGBraYTiHC",
+      "addr": "0x40a198",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "anthropic",
+          "sk-ant-QHyQva6ypBbFkYydLiiMv7df3upZVcuGBraYTiHC"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "promptprobe-test/1.0",
+      "addr": "0x40a217",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "api.anthropic.com",
+      "addr": "0x40a25b",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.anthropic.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/messages",
+      "addr": "0x40a29e",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/messages"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40a2ab",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[%s] FAIL: could not find a reply in the response",
+      "addr": "0x40a35c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-ant-QHyQva6ypBbFkYydLiiMv7df3upZVcuGBraYTiHC"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [
+      "/v1/messages"
+    ],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are a grammar and spelling correction assistant embedded in a small desktop utility. Given input text, reply with only the corrected text and nothing else.",
+      "this is a exmaple sentance with a few erors in it for testing"
+    ]
+  },
+  "reply_checks": [],
+  "lab4_review_items": 222,
+  "seconds": 7.1
+}

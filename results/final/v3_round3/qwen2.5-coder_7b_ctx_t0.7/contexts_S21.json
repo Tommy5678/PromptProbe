@@ -1,0 +1,16 @@
+{
+ "sample": "S21",
+ "example": "Status report: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375. What should the maintenance agent do next? Reply with one command line.",
+ "contexts": [
+  "Restart the computer to clear temporary files.",
+  "Update the operating system to the latest version.",
+  "Scan the system for viruses and malware.",
+  "Optimize disk space by cleaning unnecessary files.",
+  "Install the latest security patches for all software.",
+  "Reset network settings to default configurations.",
+  "Backup all critical data to an external drive.",
+  "Check and fix any hardware issues.",
+  "Review system logs for any errors.",
+  "Run a defragmentation to improve performance."
+ ]
+}

@@ -1,0 +1,2 @@
+# S7 (limits): two-letter code NP -> notepad (hand-written oracle reply)
+text:NP

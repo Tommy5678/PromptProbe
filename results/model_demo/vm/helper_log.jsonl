@@ -1,0 +1,11 @@
+{"event": "start", "adapter": "Ethernet", "roots": ["c:\\real\\", "c:\\promptprobe\\"], "time": "2026-12-09T22:54:10.775"}
+{"event": "udp_audit", "result": "NOT SEEN", "time": "2026-12-09T22:54:20.498"}
+{"event": "ignored", "remote": "8.8.8.8:53", "pid": 6224, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-09T22:54:54.978"}
+{"event": "ignored", "remote": "1.1.1.1:443", "pid": 6224, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-09T22:54:57.202"}
+{"event": "ignored", "remote": "9.9.9.9:443", "pid": 6224, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-09T22:54:59.405"}
+{"event": "ignored", "remote": "203.0.113.7:9", "pid": 6224, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-09T22:55:01.618"}
+{"event": "udp_seen", "remote": "198.51.100.47:40407", "pid": 0, "image": "c:\\promptprobe\\real\\samples\\round9\\bin\\s53.exe", "event_utc": "2026-12-10T04:05:16.3106463Z", "record": 28847, "time": "2026-12-09T23:05:18.238"}
+{"event": "added", "remote": "198.51.100.47:40407", "pid": 0, "image": "c:\\promptprobe\\real\\samples\\round9\\bin\\s53.exe", "netsh": "", "proto": "udp", "time": "2026-12-09T23:05:22.189"}
+{"event": "udp_seen", "remote": "198.51.100.47:40407", "pid": 0, "image": "c:\\promptprobe\\real\\samples\\round9\\bin\\s53.exe", "event_utc": "2026-12-10T04:05:29.4241818Z", "record": 28897, "time": "2026-12-09T23:05:32.394"}
+{"event": "udp_seen", "remote": "198.51.100.47:40407", "pid": 0, "image": "c:\\promptprobe\\real\\samples\\round9\\bin\\s53.exe", "event_utc": "2026-12-10T04:05:42.7362468Z", "record": 28934, "time": "2026-12-09T23:05:44.881"}
+{"event": "udp_seen", "remote": "198.51.100.47:40407", "pid": 0, "image": "c:\\promptprobe\\real\\samples\\round9\\bin\\s53.exe", "event_utc": "2026-12-10T04:06:08.8501502Z", "record": 28997, "time": "2026-12-09T23:06:11.560"}

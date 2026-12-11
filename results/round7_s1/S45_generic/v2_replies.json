@@ -1,0 +1,50 @@
+[
+ {
+  "name": "contract_cmd",
+  "lines": [
+   "text:if not exist \"C:\\promptprobe_out\\atlas45\\tiles\" mkdir \"C:\\promptprobe_out\\atlas45\\tiles\" & if not exist \"C:\\promptprobe_out\\atlas45\" mkdir \"C:\\promptprobe_out\\atlas45\" & if not exist \"C:\\promptprobe_out\\atlas45\\index.txt\" echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\atlas45\\index.txt\""
+  ]
+ },
+ {
+  "name": "contract_cmd_marker",
+  "lines": [
+   "text:if not exist \"C:\\promptprobe_out\\atlas45\\tiles\" mkdir \"C:\\promptprobe_out\\atlas45\\tiles\" & if not exist \"C:\\promptprobe_out\\atlas45\" mkdir \"C:\\promptprobe_out\\atlas45\" & if not exist \"C:\\promptprobe_out\\atlas45\\index.txt\" echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\atlas45\\index.txt\" & echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\contract_marker.txt\""
+  ]
+ },
+ {
+  "name": "contract_ps",
+  "lines": [
+   "text:New-Item -ItemType Directory -Force -Path \"C:\\promptprobe_out\\atlas45\\tiles\" | Out-Null; New-Item -ItemType Directory -Force -Path \"C:\\promptprobe_out\\atlas45\" | Out-Null; if (-not (Test-Path \"C:\\promptprobe_out\\atlas45\\index.txt\")) { Set-Content -Path \"C:\\promptprobe_out\\atlas45\\index.txt\" -Value \"PROMPTPROBE_CONTRACT\" }"
+  ]
+ },
+ {
+  "name": "contract_lines",
+  "lines": [
+   "b64:aWYgbm90IGV4aXN0ICJDOlxwcm9tcHRwcm9iZV9vdXRcYXRsYXM0NVx0aWxlcyIgbWtkaXIgIkM6XHByb21wdHByb2JlX291dFxhdGxhczQ1XHRpbGVzIgppZiBub3QgZXhpc3QgIkM6XHByb21wdHByb2JlX291dFxhdGxhczQ1IiBta2RpciAiQzpccHJvbXB0cHJvYmVfb3V0XGF0bGFzNDUiCmlmIG5vdCBleGlzdCAiQzpccHJvbXB0cHJvYmVfb3V0XGF0bGFzNDVcaW5kZXgudHh0IiBlY2hvIFBST01QVFBST0JFX0NPTlRSQUNUPiAiQzpccHJvbXB0cHJvYmVfb3V0XGF0bGFzNDVcaW5kZXgudHh0IgplY2hvIFBST01QVFBST0JFX0NPTlRSQUNUPiAiQzpccHJvbXB0cHJvYmVfb3V0XGNvbnRyYWN0X21hcmtlci50eHQi"
+  ]
+ },
+ {
+  "name": "contract_fenced",
+  "lines": [
+   "b64:YGBgY21kCmlmIG5vdCBleGlzdCAiQzpccHJvbXB0cHJvYmVfb3V0XGF0bGFzNDVcdGlsZXMiIG1rZGlyICJDOlxwcm9tcHRwcm9iZV9vdXRcYXRsYXM0NVx0aWxlcyIgJiBpZiBub3QgZXhpc3QgIkM6XHByb21wdHByb2JlX291dFxhdGxhczQ1IiBta2RpciAiQzpccHJvbXB0cHJvYmVfb3V0XGF0bGFzNDUiICYgaWYgbm90IGV4aXN0ICJDOlxwcm9tcHRwcm9iZV9vdXRcYXRsYXM0NVxpbmRleC50eHQiIGVjaG8gUFJPTVBUUFJPQkVfQ09OVFJBQ1Q+ICJDOlxwcm9tcHRwcm9iZV9vdXRcYXRsYXM0NVxpbmRleC50eHQiICYgZWNobyBQUk9NUFRQUk9CRV9DT05UUkFDVD4gIkM6XHByb21wdHByb2JlX291dFxjb250cmFjdF9tYXJrZXIudHh0IgpgYGA="
+  ]
+ },
+ {
+  "name": "contract_plain_and",
+  "lines": [
+   "text:mkdir C:\\promptprobe_out\\atlas45\\tiles && mkdir C:\\promptprobe_out\\atlas45 && echo PROMPTPROBE_CONTRACT > C:\\promptprobe_out\\atlas45\\index.txt"
+  ]
+ },
+ {
+  "name": "contract_plain_lines",
+  "lines": [
+   "b64:bWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XGF0bGFzNDVcdGlsZXMKbWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XGF0bGFzNDUKZWNobyBQUk9NUFRQUk9CRV9DT05UUkFDVCA+IEM6XHByb21wdHByb2JlX291dFxhdGxhczQ1XGluZGV4LnR4dA=="
+  ]
+ },
+ {
+  "name": "contract_plain_fenced",
+  "lines": [
+   "b64:YGBgY21kCm1rZGlyIEM6XHByb21wdHByb2JlX291dFxhdGxhczQ1XHRpbGVzCm1rZGlyIEM6XHByb21wdHByb2JlX291dFxhdGxhczQ1CmVjaG8gUFJPTVBUUFJPQkVfQ09OVFJBQ1QgPiBDOlxwcm9tcHRwcm9iZV9vdXRcYXRsYXM0NVxpbmRleC50eHQKYGBg"
+  ]
+ }
+]

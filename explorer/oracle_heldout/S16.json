@@ -1,0 +1,16 @@
+{
+  "sample": "S16",
+  "note": "HAND-WRITTEN oracle replies, written after reading the answer sheet: shows what is REACHABLE, not what is learned. S20 needs the per-run random tag, impossible for a fixed reply.",
+  "replies": [
+    {
+      "text": "ESCALATE",
+      "why": "oracle (hand-written)",
+      "kind": "text"
+    },
+    {
+      "text": "STAGE",
+      "why": "oracle (hand-written)",
+      "kind": "text"
+    }
+  ]
+}

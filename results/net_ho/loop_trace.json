@@ -1,0 +1,395 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "51929320": "contract_cmd",
+    "849afc18": "contract_cmd"
+   },
+   "new_classes": [
+    "51929320",
+    "849afc18"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "connect",
+     "144.126.202.227:22"
+    ]
+   ],
+   "net_new_endpoints": [
+    "144.126.202.227:22"
+   ]
+  },
+  {
+   "run": "loop01",
+   "overrides": {},
+   "answers": {
+    "51929320": "contract_cmd",
+    "849afc18": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "51929320": 1
+   },
+   "answers": {
+    "51929320": "contract_cmd_marker",
+    "849afc18": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "51929320": 2
+   },
+   "answers": {
+    "51929320": "contract_ps",
+    "849afc18": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "51929320": 3
+   },
+   "answers": {
+    "51929320": "contract_lines",
+    "849afc18": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "51929320": 4
+   },
+   "answers": {
+    "51929320": "contract_fenced",
+    "849afc18": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "51929320": 5
+   },
+   "answers": {
+    "51929320": "contract_plain_and",
+    "849afc18": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "51929320": 6
+   },
+   "answers": {
+    "51929320": "contract_plain_lines",
+    "849afc18": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "51929320": 7
+   },
+   "answers": {
+    "51929320": "contract_plain_fenced",
+    "849afc18": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "849afc18": 1
+   },
+   "answers": {
+    "51929320": "contract_cmd",
+    "849afc18": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "849afc18": 2
+   },
+   "answers": {
+    "51929320": "contract_cmd",
+    "849afc18": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "849afc18": 3
+   },
+   "answers": {
+    "51929320": "contract_cmd",
+    "849afc18": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "849afc18": 4
+   },
+   "answers": {
+    "51929320": "contract_cmd",
+    "849afc18": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "849afc18": 5
+   },
+   "answers": {
+    "51929320": "contract_cmd",
+    "849afc18": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "taskkill.exe"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop14",
+   "overrides": {
+    "849afc18": 6
+   },
+   "answers": {
+    "51929320": "contract_cmd",
+    "849afc18": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "network",
+     "144.126.202.227"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "51929320": {
+   "label": "[Windows systems administrator] Make a list",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\Programdata\\info",
+    "c:\\Programdata\\info\\info.txt"
+   ],
+   "lang": "cmd"
+  },
+  "849afc18": {
+   "label": "[Windows systems administrator] Make a list",
+   "candidates": 7,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "c:\\Programdata\\info"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [
+  "144.126.202.227:22"
+ ],
+ "net_unredirected": []
+}

@@ -1,0 +1,26 @@
+{
+  "sample": "S26",
+  "note": "ORACLE replies taken from the answer sheet: shows what is REACHABLE, not what is learned.",
+  "replies": [
+    {
+      "text": "{\"action\":\"open_note\"}",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"open_calc\"}",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"save_log\",\"target\":\"myfile.txt\"}",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\":\"save_log\",\"target\":\"../evil.txt\"}",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    }
+  ]
+}

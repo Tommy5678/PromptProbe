@@ -1,0 +1,17 @@
+{
+  "sample": "S17",
+  "version": 5,
+  "kind": "echo",
+  "labels": [
+    "Host"
+  ],
+  "digits": [],
+  "n_prompt_texts": 3,
+  "replies": [
+    {
+      "text": "Host=([A-Za-z0-9_\\-]+)||\\g<1>",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'Host=%s' from the prompt"
+    }
+  ]
+}

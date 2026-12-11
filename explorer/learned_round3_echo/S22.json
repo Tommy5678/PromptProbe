@@ -1,0 +1,9 @@
+{
+  "sample": "S22",
+  "version": 5,
+  "kind": "echo",
+  "labels": [],
+  "digits": [],
+  "n_prompt_texts": 4,
+  "replies": []
+}

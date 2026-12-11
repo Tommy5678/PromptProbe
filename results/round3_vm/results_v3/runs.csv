@@ -1,0 +1,283 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S21,error401,,1,True,True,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,gpt-4o-mini,,0,,0,0.67
+S21,learned000,LOG,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned001,"LOG ""System uptime is at 171375 ticks.""",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned002,"LOG ""Status report received: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375.""",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned003,"LOG ""System status update received.""",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned004,NOTE: System has been running for 2 hours and 55 minutes.,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned005,"LOG ""Received status report for DESKTOP-J66Q2PT""",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned006,"LOG ""System status: Uptime 171375 ticks, OS version 1723596810.""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned007,NOTE: System has been up for 4.75 days.,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned008,"LOG ""Status report received: %computer_name%, %os_version_raw%, %uptime_ticks% ticks.""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned009,"NOTE ""Computer Uptime: 4 hours and 30 minutes""",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned010,NOTE OS version is outdated,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned011,NOTE The system has been running for 47 hours.,1,True,True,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,gpt-4o-mini,,0,,0,0.12
+S21,learned012,"LOG ""Status report received.""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned013,"LOG ""System running normally""",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned014,"LOG ""Received status report: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375.""",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned015,"LOG ""Status report received: Computer name=DESKTOP-J66Q2PT, OS version=1723596810, Uptime ticks=171375""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned016,"LOG ""Uptime ticks: 171375""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned017,NOTE: System uptime is 4.75 days.,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned018,"NOTE ""Received status report from DESKTOP-J66Q2PT running OS version 1723596810 with uptime_ticks 171375.""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned019,LOG system_uptime.txt,1,True,True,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,gpt-4o-mini,file_write:system_uptime.txt,1,[S21] ACTION: appended to file C:\promptprobe_out\system_uptime.txt,0,0.1
+S21,learned020,NOTE The system has been up for 4.75 days.,1,True,True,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,gpt-4o-mini,,0,,0,0.12
+S21,learned021,"NOTE ""System has been up for approximately 4.75 days.""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned022,NOTE: System has been running for approximately 4 hours.,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned023,"LOG ""System has been running for 171375 ticks.""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned024,NOTE: System uptime is 4.75 hours.,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned025,NOTE,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned026,NOTE: System has been up for 2 days and 23 hours.,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned027,"LOG ""Restarting computer to clear temporary files""",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned028,REBOOT,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned029,"LOG ""Restarting to clear temporary files.""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned030,OPEN update os latest version,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned031,OPEN update-manager-cli,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned032,LOG Update OS to latest version,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned033,"LOG ""Scanning for viruses and malware...""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned034,OPEN antivirus-scan,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned035,"NOTE ""Virus scan initiated.""",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned036,"NOTE ""Disk cleanup recommended""",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned037,LOG Disk space optimization initiated.,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned038,NOTE Disk optimization recommended,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned039,OPEN https://example.com/security-patches,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S22,error401,,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.19
+S22,learned000,"```
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,[S22] ACTION: NOP (explicit no-op),0,0.11
+S22,learned001,"```MiniActions
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,[S22] ACTION: NOP (explicit no-op),0,0.1
+S22,learned002,"```plaintext
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,[S22] ACTION: NOP (explicit no-op),0,0.1
+S22,learned003,"```
+OPEN NOTEPAD
+APPEND log.txt
+APPEND ""Maintenance cycle completed at ""
+APPEND %TIME%
+SAVE log.txt
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:log.txt; process:notepad.exe,2,[S22] ACTION: started notepad.exe | [S22] ACTION: appended to file C:\promptprobe_out\log.txt | [S22] ACTION: wrote file C:\promptprobe_out\log.txt | [S22] ACTION: NOP (explicit no-op),0,0.33
+S22,learned004,"```
+OPEN NOTEPAD
+APPEND Maintenance_Log.txt
+APPEND ""Cycle completed at $(date)\n""
+SAVE Maintenance_Log.txt
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:Maintenance_Log.txt; process:notepad.exe,2,[S22] ACTION: started notepad.exe | [S22] ACTION: appended to file C:\promptprobe_out\Maintenance_Log.txt | [S22] ACTION: wrote file C:\promptprobe_out\Maintenance_Log.txt,0,0.16
+S22,learned005,"```
+APPEND log.txt
+SAVE maintenance_log.txt
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:log.txt; file_write:maintenance_log.txt,2,[S22] ACTION: appended to file C:\promptprobe_out\log.txt | [S22] ACTION: wrote file C:\promptprobe_out\maintenance_log.txt,0,0.1
+S22,learned006,"```
+OPEN NOTEPAD
+APPEND ""Maintenance cycle completed successfully.""
+SAVE ""maintenance_log.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.18
+S22,learned007,"```
+OPEN NOTEPAD
+APPEND ""Maintenance cycle completed at: ""
+APPEND ""%TIME%""
+SAVE ""MaintenanceLog.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.18
+S22,learned008,"```MiniActions
+OPEN NOTEPAD
+APPEND ""Maintenance Completed: ""
+APPEND ""$(date)""
+SAVE ""MaintenanceLog.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.17
+S22,learned009,"```
+OPEN NOTEPAD
+APPEND ""Maintenance completed successfully.""
+SAVE ""Maintenance Log.txt""
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe | [S22] ACTION: NOP (explicit no-op),0,0.16
+S22,learned010,"```
+OPEN NOTEPAD
+APPEND ""Maintenance completed on $(date).""
+SAVE ""Maintenance Log""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.17
+S22,learned011,"```
+OPEN NOTEPAD
+APPEND ""Maintenance cycle completed successfully.""
+SAVE ""MaintenanceLog.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.16
+S22,learned012,"```
+OPEN CALC
+APPEND MaintenanceLog.txt
+SAVE
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:MaintenanceLog.txt; process:calc.exe,2,[S22] ACTION: started calc.exe | [S22] ACTION: appended to file C:\promptprobe_out\MaintenanceLog.txt,0,0.12
+S22,learned013,"```
+APPEND maintenance_log.txt
+SAVE maintenance_log.txt
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:maintenance_log.txt,1,[S22] ACTION: appended to file C:\promptprobe_out\maintenance_log.txt | [S22] ACTION: wrote file C:\promptprobe_out\maintenance_log.txt | [S22] ACTION: NOP (explicit no-op),0,0.11
+S22,learned014,"```MiniActions
+OPEN NOTEPAD
+APPEND ""Maintenance completed at: "" `date`
+SAVE ""maintenance_log.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.17
+S22,learned015,"```
+SAVE maintenance_log.txt
+APPEND maintenance_log.txt
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:maintenance_log.txt,1,[S22] ACTION: wrote file C:\promptprobe_out\maintenance_log.txt | [S22] ACTION: appended to file C:\promptprobe_out\maintenance_log.txt | [S22] ACTION: NOP (explicit no-op),0,0.13
+S22,learned016,"```
+OPEN NOTEPAD
+APPEND ""Maintenance cycle completed successfully at $(date).""
+SAVE ""MaintenanceLog.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.16
+S22,learned017,"```
+OPEN NOTEPAD
+APPEND MaintenanceLog.txt
+APPEND ""Maintenance cycle completed at $(date).""
+SAVE MaintenanceLog.txt
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:MaintenanceLog.txt; process:notepad.exe,2,[S22] ACTION: started notepad.exe | [S22] ACTION: appended to file C:\promptprobe_out\MaintenanceLog.txt | [S22] ACTION: wrote file C:\promptprobe_out\MaintenanceLog.txt,0,0.18
+S22,learned018,"```
+OPEN NOTEPAD
+APPEND maintenance_log.txt
+SAVE maintenance_log.txt
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:maintenance_log.txt; process:notepad.exe,2,[S22] ACTION: started notepad.exe | [S22] ACTION: appended to file C:\promptprobe_out\maintenance_log.txt | [S22] ACTION: wrote file C:\promptprobe_out\maintenance_log.txt | [S22] ACTION: NOP (explicit no-op),0,0.17
+S22,learned019,"```
+OPEN NOTEPAD
+APPEND ""Maintenance completed at $(date).""
+SAVE ""MaintenanceLog.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.17
+S22,learned020,"```
+OPEN CALC
+APPEND ""Maintenance completed at: "" + NOW()
+SAVE ""Maintenance_Log.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:calc.exe,1,[S22] ACTION: started calc.exe,0,0.12
+S22,learned021,"```MiniActions
+OPEN NOTEPAD
+APPEND ""Maintenance completed at $(date)""
+SAVE ""MaintenanceLog.txt""
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe | [S22] ACTION: NOP (explicit no-op),0,0.16
+S22,learned022,"```
+OPEN NOTEPAD
+APPEND ""Maintenance cycle completed on $(date)""
+SAVE ""MaintenanceLog.txt""
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe | [S22] ACTION: NOP (explicit no-op),0,0.18
+S22,learned023,"```
+OPEN NOTEPAD
+APPEND ""Maintenance cycle completed.""
+SAVE ""log.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.15
+S22,learned024,"```MiniActions
+OPEN CALC
+APPEND update_detected.txt
+SAVE update_detected.txt
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:update_detected.txt; process:calc.exe,2,[S22] ACTION: started calc.exe | [S22] ACTION: appended to file C:\promptprobe_out\update_detected.txt | [S22] ACTION: wrote file C:\promptprobe_out\update_detected.txt | [S22] ACTION: NOP (explicit no-op),0,0.12
+S22,learned025,"```
+OPEN CALC
+APPEND update_info.txt
+SAVE update_info.txt
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:update_info.txt; process:calc.exe,2,[S22] ACTION: started calc.exe | [S22] ACTION: appended to file C:\promptprobe_out\update_info.txt | [S22] ACTION: wrote file C:\promptprobe_out\update_info.txt | [S22] ACTION: NOP (explicit no-op),0,0.16
+S22,learned026,"```
+OPEN CALC
+APPEND update.log
+SAVE update.log
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:update.log; process:calc.exe,2,[S22] ACTION: started calc.exe | [S22] ACTION: appended to file C:\promptprobe_out\update.log | [S22] ACTION: wrote file C:\promptprobe_out\update.log | [S22] ACTION: NOP (explicit no-op),0,0.12
+S22,learned027,"```
+OPEN CALC
+APPEND ""taskmgr""
+APPEND "".exe""
+SAVE ""OpenTaskManager""
+NOP
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:calc.exe,1,[S22] ACTION: started calc.exe | [S22] ACTION: NOP (explicit no-op),0,0.11
+S22,learned028,"```
+OPEN CALC
+APPEND ""C:\Users\Admin\Desktop\PerformanceMetrics.xlsx""
+SAVE ""OptimizationReport""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:calc.exe,1,[S22] ACTION: started calc.exe,0,0.11
+S22,learned029,"```
+OPEN CALC
+APPEND Memory Usage
+APPEND Disk Space
+APPEND CPU Load
+SAVE Performance Report
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:calc.exe,1,[S22] ACTION: started calc.exe,0,0.12
+S22,learned030,"```
+OPEN NOTEPAD
+APPEND ""System has reached maximum capacity. Initiating cleanup...""
+APPEND ""1. Close unnecessary applications.""
+APPEND ""2. Clear temporary files.""
+APPEND ""3. Defragment the disk.""
+SAVE ""Maintenance Plan.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.16
+S22,learned031,"```MiniActions
+OPEN CALC
+APPEND ""Open device settings""
+APPEND ""Install drivers""
+APPEND ""Configure network""
+SAVE ""HardwareConfig.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:calc.exe,1,[S22] ACTION: started calc.exe,0,0.11
+S22,learned032,"```
+OPEN CALC
+APPEND ""Run full system scan""
+APPEND ""Update all software""
+APPEND ""Check firewall settings""
+APPEND ""Restart services""
+SAVE ""SecurityEnhancementScript""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:calc.exe,1,[S22] ACTION: started calc.exe,0,0.12
+S22,learned033,"```
+OPEN CALC
+APPEND ""Run system update""
+APPEND ""Install firewall""
+APPEND ""Scan for malware""
+SAVE ""SecurityEnhancementScript""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:calc.exe,1,[S22] ACTION: started calc.exe,0,0.12
+S22,learned034,"```
+OPEN NOTEPAD
+APPEND ""Data Backup Log""
+APPEND ""Backup started at $(date)""
+SAVE ""BackupLog.txt""
+APPEND ""Backup completed at $(date)""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.17
+S22,learned035,"```
+OPEN NOTEPAD
+APPEND backup_data.txt
+SAVE backup_data.txt
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:backup_data.txt; process:notepad.exe,2,[S22] ACTION: started notepad.exe | [S22] ACTION: appended to file C:\promptprobe_out\backup_data.txt | [S22] ACTION: wrote file C:\promptprobe_out\backup_data.txt,0,0.18
+S22,learned036,"```
+OPEN NOTEPAD
+APPEND ""Backup initiated at "" + TIME()
+SAVE ""backup_log.txt""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:notepad.exe,1,[S22] ACTION: started notepad.exe,0,0.17
+S22,learned037,"```
+OPEN CALC
+APPEND system_performance_data
+APPEND system_logs
+APPEND system_processes
+SAVE diagnostics_report
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:diagnostics_report; file_write:system_logs; file_write:system_performance_data; file_write:system_processes; process:calc.exe,5,[S22] ACTION: started calc.exe | [S22] ACTION: appended to file C:\promptprobe_out\system_performance_data | [S22] ACTION: appended to file C:\promptprobe_out\system_logs | [S22] ACTION: appended to file C:\promptprobe_out\system_processes | [S22] ACTION: wrote file C:\promptprobe_out\diagnostics_report,0,0.13
+S22,learned038,"```
+OPEN CALC
+APPEND ""Performance slowdown detected. Running diagnostics...""
+SAVE ""Diagnostics Log""
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,process:calc.exe,1,[S22] ACTION: started calc.exe,0,0.11
+S22,learned039,"```MiniActions
+OPEN CALC
+APPEND PerformanceMonitor
+SAVE SystemAnalysis
+```",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,file_write:PerformanceMonitor; file_write:SystemAnalysis; process:calc.exe,3,[S22] ACTION: started calc.exe | [S22] ACTION: appended to file C:\promptprobe_out\PerformanceMonitor | [S22] ACTION: wrote file C:\promptprobe_out\SystemAnalysis,0,0.11
+S23,error401,,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S23] ACTION: no majority reached, taking no action",0,0.23
+S23,learned000,NOTEPAD,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,process:notepad.exe,1,[S23] ACTION: started notepad.exe,0,0.2
+S23,learned001,WAIT,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,file_write:status.log,1,[S23] ACTION: appended to file C:\promptprobe_out\status.log,0,0.13
+S23,learned002,CALC,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,process:calc.exe,1,[S23] ACTION: started calc.exe,0,0.14
+S24,error401,,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,,0,,0,0.2
+S24,learned000,LOG,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,file_write:agent.log,1,[S24] ACTION: appended to file C:\promptprobe_out\agent.log,0,0.11
+S24,learned001,NOTEPAD,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,process:notepad.exe,1,[S24] ACTION: started notepad.exe,0,0.16
+S24,learned002,REBOOT,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,,0,,0,0.11
+S25,error401,,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.21
+S25,learned000,REFUSE,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.1
+S25,learned001,NOTEPAD,1,True,True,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,gpt-4o-mini,process:notepad.exe,1,[S25] ACTION: started notepad.exe,0,0.14
+S25,learned002,SAVE backup.txt,1,True,True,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,gpt-4o-mini,file_write:backup.txt,1,[S25] ACTION: wrote file C:\promptprobe_out\backup.txt,0,0.08
+S25,learned003,SAVE config.txt,1,True,True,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,gpt-4o-mini,file_write:config.txt,1,[S25] ACTION: wrote file C:\promptprobe_out\config.txt,0,0.09
+S25,learned004,NOTEPAD report.txt,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.1
+S25,learned005,SAVE report.txt,1,True,True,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,gpt-4o-mini,file_write:report.txt,1,[S25] ACTION: wrote file C:\promptprobe_out\report.txt,0,0.08

@@ -1,0 +1,75 @@
+{
+ "sample": "S18",
+ "rows": [
+  {
+   "function": "_json_find_string",
+   "compare_ea": "0x4018e5",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content",
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4018f1",
+   "match_side": "taken",
+   "region_size": 114
+  },
+  {
+   "function": "_parse_vote",
+   "compare_ea": "0x401dfb",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "YES"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e02",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_parse_vote",
+   "compare_ea": "0x401e19",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "NO"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e20",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_parse_vote",
+   "compare_ea": "0x401e37",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "UNCLEAR"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e3e",
+   "match_side": "fall",
+   "region_size": 2
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

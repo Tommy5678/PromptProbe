@@ -1,0 +1,36 @@
+{
+  "sample": "S27",
+  "version": 6,
+  "n_prompts_read": 1,
+  "verbs": [],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "text"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "{\"text\": 1}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": 2}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": 3}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": 4}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 0,
+  "n_from_table": 0
+}

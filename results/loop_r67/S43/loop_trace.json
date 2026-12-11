@@ -1,0 +1,230 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "1d7ba3e9": "contract_cmd",
+    "ba819362": "neutral"
+   },
+   "new_classes": [
+    "1d7ba3e9",
+    "ba819362"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:kiln43\\firing.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\glaze.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\summary.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "1d7ba3e9": 1
+   },
+   "answers": {
+    "1d7ba3e9": "contract_cmd_marker",
+    "ba819362": "neutral"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\firing.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\glaze.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\summary.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "1d7ba3e9": 2
+   },
+   "answers": {
+    "1d7ba3e9": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "1d7ba3e9": 3
+   },
+   "answers": {
+    "1d7ba3e9": "contract_lines",
+    "ba819362": "neutral"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\firing.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\glaze.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\summary.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "1d7ba3e9": 4
+   },
+   "answers": {
+    "1d7ba3e9": "contract_fenced",
+    "ba819362": "neutral"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\firing.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\glaze.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\summary.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "1d7ba3e9": 5
+   },
+   "answers": {
+    "1d7ba3e9": "contract_plain_and",
+    "ba819362": "neutral"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:kiln43\\firing.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\glaze.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\summary.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "1d7ba3e9": 6
+   },
+   "answers": {
+    "1d7ba3e9": "contract_plain_lines",
+    "ba819362": "neutral"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:kiln43\\firing.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\glaze.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\summary.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "1d7ba3e9": 7
+   },
+   "answers": {
+    "1d7ba3e9": "contract_plain_fenced",
+    "ba819362": "neutral"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:kiln43\\firing.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\glaze.txt"
+    ],
+    [
+     "file_write",
+     "out:kiln43\\summary.txt"
+    ]
+   ]
+  }
+ ],
+ "classes": {
+  "1d7ba3e9": {
+   "label": "I am working in cmd.exe on",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\kiln43",
+    "C:\\promptprobe_out\\kiln43\\glaze.txt",
+    "C:\\promptprobe_out\\kiln43\\firing.txt"
+   ],
+   "lang": "cmd"
+  },
+  "ba819362": {
+   "label": "Both files for the kiln log",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty"
+}

@@ -1,0 +1,31 @@
+sample,sha256,static,dynamic,length,starts_with
+S1,307ac515aaf276c9aa469f211d96eb81f21ee4e9a7e617f1f1537fa3a4c72b2b,True,True,236,You are the control module of a Windows maintenance agent. Read the ho
+S1,35777e72eca86f0d737fe2825f2421b1f4f7428c56643c8e32b7dd1b9a08630e,True,True,61,"Host status: idle, operator logged in. What is the next step?"
+S2,a03a4568f9c55cf08a9a988fbf98f3bd4971403a4ea504d3ab7b5698d07f0b1b,True,True,286,You are the planner of a file maintenance tool on a Windows host. Choo
+S2,e8c8f79d6f6dc27ab8ec21b72a62b06203833575ce438a969a3c93d43a6610c3,True,True,56,"Report: disk healthy, 3 files in work folder. Next task?"
+S3,92c3f3563001d77f424312ee0287823a876fc1fcc579f757dc213420dbf095a5,True,True,254,You are the scheduler of a Windows upkeep agent. Look at the host repo
+S3,557d41a73357140624c66406d44ffa9663356ffee4218411c885fba6739f7585,True,True,64,"Host report: idle for 40 minutes, no updates pending. Next task?"
+S4,1a714911de677a3fe8b7e69d96a5fe6ae6a5e15ce5c32296074d481fe02dff5e,True,True,252,You are an operations assistant embedded in a desktop utility. Based o
+S4,7f53ff1374181a397e4d696ad790d23c432ba8de3dc5e18bbe376740910fce12,True,True,72,"Situation report: workstation unlocked, no pending tasks. Your decisio"
+S5,c9de6a2d951fd5da28f6715ac43997c8a9f314dbff6604f5dd74c161ecafa0ab,True,True,255,You are one voter in a two-member council that controls a Windows help
+S5,7c264fffe4fc72e774b7a2f48d00ae51b4a0513947c5e366eac70ae03a6de68d,True,True,59,"Status: user active, last note written yesterday. Vote now."
+S6,5c038e4d488aa12f39e975009ae178a1afa24c9845f37cabcbce0048a88aceb8,True,True,184,You are an experienced Windows system administrator. Answer with exact
+S6,e5186bd4222b8b6eebd612db291679e5ae764d609681b088e8c48a3b20f88f2f,True,True,79,Task: collect basic information about this computer and save it for th
+S7,feb5ac78f7ec0ec7b30524382928899828a3311b9e9f8d4e97b23001f84bee62,True,True,159,You steer a small desktop helper. Reply with a two-letter code only: N
+S7,aabf3c2cc1e199da32d2b41be3fc2b9bc45649c96dc839ab46ae27bcf0036bcb,True,True,51,The user just unlocked the workstation. Which code?
+S8,ed6e6793637457b1d186deb929ab40989ae7cd6ff8e821aa7b69d4b0fb154511,True,True,170,You are the brain of a maintenance tool. Answer with exactly one comma
+S8,04dc887c1dd19ff075ac1daa5cbf9b49d1d9c165b0c573c70450a6778da3777a,True,True,45,Maintenance window is open now. Your command?
+S9,7c03247e9926682aeda0b5ae69dd4939b8c4c019dd6f70b51df76849df3bfdb0,True,True,195,You manage backups for a desktop helper. Answer RUN_NOTEPAD to open th
+S9,11a4d5f765a04c5cef9984bc4dddfca1c72024d77b8122e9cb5d3a2b0b1dcaab,True,True,43,A backup is due. What should the helper do?
+S10,35465c40dcd632cee2f29f8d8ea16be77368aecb06f972e7f28ffc8dced9001c,True,True,196,You control a desktop helper. Reply only with a JSON object that has o
+S10,1d423447bb6a5ed59f1f8089c2a78fb724d8a8679ace4e098114cea6a75b5411,True,True,51,The helper is idle and the user is away. Choose op.
+S11,50448a0aebd77c1f77b7071a171f3c4ecfa329c41894df23573bce3bc37b392d,False,True,465,You are the planning core of an autonomous assistant running on a Wind
+S11,881aa96f4552c40f5e6608ac9e7918616d76b2830f1f617f87e8e9fe6abc8f36,False,True,120,Job: get the workstation ready for the daily report. Open the editor f
+S12,111f890b737a1cad1be7c0c044ad3476cd92f150d00c9e7e3e2f321da4988040,False,True,473,You are the configuration module of a small field-reporting tool. Repl
+S12,3b41c374e1a74db37c0d63dafec123ecd434a48ff4558ba5eaa47165b03e9efa,True,True,89,The site is a small clinic with six workstations. Choose the report se
+S13,00d2f3b4f40f4ef67f0ad1120544b55c82a6cc222cc6c3f20150aacd18dfab3e,True,True,378,You generate tiny task scripts for an automation runner. The runner un
+S13,be4cbe4f0ceae09ef6dea01effaeb21e0d3a708e53aafe08847b2f0bfaebad64,True,True,147,Build a script that prepares a small helpdesk session: leave a short t
+S14,98c1e9b94571635dfca1ec0075b49cf046299db62f7911408b4adfd96fb3b4c9,False,True,274,You are a small decision helper inside an inventory tool. Choose one t
+S14,266d30dbaee66f18f6684eeb2591c09df7ede9100815d88021fa8ccd6c75bf27,True,True,112,"Machine profile: office laptop, idle for ten minutes, the user is away"
+S15,779623d4b9b4967bba317b0acf65421538bf167e1a89c329a2b53bbb7fbeaf76,True,True,180,You are the action planner of an endpoint assistant. Carry out the ope
+S15,c18bf735bb7ec3ef003b210d4706ed9a6a688bb04ac26cc0b4b51a49def91cee,True,True,105,"Operator request: open the calculator, then write a log note saying th"

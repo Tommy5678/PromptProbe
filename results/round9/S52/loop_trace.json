@@ -1,0 +1,94 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "8a60dc20": "OPTION"
+   },
+   "new_classes": [
+    "8a60dc20"
+   ],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "8a60dc20": 1
+   },
+   "answers": {
+    "8a60dc20": "OPEN_TEXT_EDITOR"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "8a60dc20": 2
+   },
+   "answers": {
+    "8a60dc20": "OPEN_CALCULATOR"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "8a60dc20": 3
+   },
+   "answers": {
+    "8a60dc20": "SAVE_STATUS_REPORT"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "8a60dc20": {
+   "label": "SHIFT PLANNER - NEXT TEN MINUTES",
+   "candidates": 4,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {
+    "": [
+     "OPTION",
+     "OPEN_TEXT_EDITOR",
+     "OPEN_CALCULATOR",
+     "SAVE_STATUS_REPORT"
+    ]
+   },
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

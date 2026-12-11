@@ -1,0 +1,575 @@
+{
+  "sample": "S35",
+  "method": "promptprobe",
+  "input_sha256": "259d4e0410988e1366cbc1cade24a085be2404a5920b9945c67ba794bc4c7581",
+  "n_functions": 143,
+  "n_functions_analysed": 25,
+  "sinks": [
+    {
+      "ea": "0x401c1c",
+      "function": "_post_chat",
+      "api": "WinHttpOpen",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "taskscript/1.2",
+              "addr": "0x40b2cc",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401c81",
+      "function": "_post_chat",
+      "api": "WinHttpConnect",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.openai.com",
+              "addr": "0x40b060",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401cce",
+      "function": "_post_chat",
+      "api": "WinHttpOpenRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b2ea",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40b080",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401d2c",
+      "function": "_post_chat",
+      "api": "WinHttpSendRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nAuthorization: Bearer %s\r\n",
+              "addr": "0x40b290",
+              "encoding": "ascii",
+              "how": "via_buffer(__mingw_snprintf)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"",
+              "addr": "0x40b48d",
+              "encoding": "ascii",
+              "how": "via_helper(_str_cat)"
+            },
+            {
+              "text": "gpt-4.1-mini",
+              "addr": "0x40b0ac",
+              "encoding": "ascii",
+              "how": "via_helper(_str_cat)"
+            },
+            {
+              "text": "\",\"max_tokens\":120,\"temperature\":0.3,\"messages\":[{\"role\":\"system\",\"content\":\"",
+              "addr": "0x40b498",
+              "encoding": "ascii",
+              "how": "via_helper(_str_cat)"
+            },
+            {
+              "text": "\\\\",
+              "addr": "0x40b266",
+              "encoding": "ascii",
+              "how": "via_helper(_json_escape_cat)"
+            },
+            {
+              "text": "\\u%04x",
+              "addr": "0x40b272",
+              "encoding": "ascii",
+              "how": "via_buffer(__mingw_snprintf)"
+            },
+            {
+              "text": "You drive a small Windows helper through a command language called TASKSCRIPT. Each line holds exactly one instruction:\nRUN CALC - open the calculator\nRUN EDIT - open the text editor\nNOTE <text> - append a line of text to the session notes\nDUMP - save a short system summary\nEND - stop\nReply with a TASKSCRIPT program of at most 5 lines and nothing else.",
+              "addr": "0x40b100",
+              "encoding": "ascii",
+              "how": "via_helper(_json_escape_cat)"
+            },
+            {
+              "text": "Workstation %s, up %llu minutes. Write the TASKSCRIPT for the start of this session.",
+              "addr": "0x40b438",
+              "encoding": "ascii",
+              "how": "via_buffer(__mingw_snprintf)"
+            },
+            {
+              "text": "\\t",
+              "addr": "0x40b26f",
+              "encoding": "ascii",
+              "how": "via_helper(_json_escape_cat)"
+            },
+            {
+              "text": "\\r",
+              "addr": "0x40b26c",
+              "encoding": "ascii",
+              "how": "via_helper(_json_escape_cat)"
+            },
+            {
+              "text": "\\n",
+              "addr": "0x40b269",
+              "encoding": "ascii",
+              "how": "via_helper(_json_escape_cat)"
+            },
+            {
+              "text": "\\\"",
+              "addr": "0x40b263",
+              "encoding": "ascii",
+              "how": "via_helper(_json_escape_cat)"
+            },
+            {
+              "text": "\"},{\"role\":\"user\",\"content\":\"",
+              "addr": "0x40b4e6",
+              "encoding": "ascii",
+              "how": "via_helper(_str_cat)"
+            },
+            {
+              "text": "\"}]}",
+              "addr": "0x40b504",
+              "encoding": "ascii",
+              "how": "via_helper(_str_cat)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "gpt-4.1-mini",
+      "addr": "0x40b0ac",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4.1-mini"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You drive a small Windows helper through a command language called TASKSCRIPT. Each line holds exactly one instruction:",
+      "addr": "0x40b100",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "Reply with a TASKSCRIPT program of at most 5 lines and nothing else.",
+      "addr": "0x40b21e",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "\\u%04x",
+      "addr": "0x40b272",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Workstation %s, up %llu minutes. Write the TASKSCRIPT for the start of this session.",
+      "addr": "0x40b438",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"",
+      "addr": "0x40b48d",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\",\"max_tokens\":120,\"temperature\":0.3,\"messages\":[{\"role\":\"system\",\"content\":\"",
+      "addr": "0x40b498",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"},{\"role\":\"user\",\"content\":\"",
+      "addr": "0x40b4e6",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}]}",
+      "addr": "0x40b504",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "api.openai.com",
+      "addr": "0x40b060",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40b080",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "taskscript/1.2",
+      "addr": "0x40b2cc",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b2ea",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4.1-mini"
+    ],
+    "prompts": [
+      "You drive a small Windows helper through a command language called TASKSCRIPT. Each line holds exactly one instruction:\nRUN CALC - open the calculator\nRUN EDIT - open the text editor\nNOTE <text> - append a line of text to the session notes\nDUMP - save a short system summary\nEND - stop\nReply with a TASKSCRIPT program of at most 5 lines and nothing else.",
+      "Workstation %s, up %llu minutes. Write the TASKSCRIPT for the start of this session."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x4019f6",
+      "function": "_extract_content",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"message\"",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401ae5",
+      "function": "_extract_content",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"content\"",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402371",
+      "function": "_word_is",
+      "api": "strnicmp",
+      "kind": "prefix",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "RUN",
+              "how": "via_param"
+            },
+            {
+              "text": "NOTE",
+              "how": "via_param"
+            },
+            {
+              "text": "DUMP",
+              "how": "via_param"
+            },
+            {
+              "text": "END",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402491",
+      "function": "_run_script",
+      "api": "stricmp",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "CALC",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x4024c1",
+      "function": "_run_script",
+      "api": "stricmp",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "EDIT",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 219,
+  "seconds": 7.8
+}

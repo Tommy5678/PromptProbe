@@ -1,0 +1,177 @@
+{
+  "sample": "S11",
+  "version": 6,
+  "n_prompts_read": 2,
+  "verbs": [
+    "max_tokens",
+    "OPEN_EDITOR",
+    "OPEN_CALC",
+    "NOTE",
+    "DONE"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN_EDITOR",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_EDITOR\nOPEN_CALC\nNOTE",
+      "why": "table: script of 3 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nOPEN_EDITOR\nOPEN_CALC\nNOTE\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "DONE",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"DONE\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"OPEN_EDITOR\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"OPEN_CALC\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"NOTE\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 0",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 16",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_EDITOR 0",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_EDITOR 16",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC 0",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC 16",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE 0",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE 16",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DONE 0",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DONE 16",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 0}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 16}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_EDITOR promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "DONE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens promptprobe.txt promptprobe\nmax_tokens 0\nmax_tokens 16\nOPEN_EDITOR promptprobe.txt promptprobe\nOPEN_EDITOR 0\nOPEN_EDITOR 16",
+      "why": "v4: grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC promptprobe.txt promptprobe\nOPEN_CALC 0\nOPEN_CALC 16\nNOTE promptprobe.txt promptprobe\nNOTE 0\nNOTE 16",
+      "why": "v4: grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "DONE promptprobe.txt promptprobe\nDONE 0\nDONE 16",
+      "why": "v4: grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 3,
+  "n_from_table": 5
+}

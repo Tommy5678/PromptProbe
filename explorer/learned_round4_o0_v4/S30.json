@@ -1,0 +1,63 @@
+{
+  "sample": "S30",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [
+    "ALERT",
+    "RECORD",
+    "IDLE"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "ALERT",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "RECORD",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"ALERT\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"RECORD\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "ALERT promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "RECORD promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "ALERT promptprobe.txt promptprobe\nRECORD promptprobe.txt promptprobe\nIDLE promptprobe.txt promptprobe",
+      "why": "grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ]
+}

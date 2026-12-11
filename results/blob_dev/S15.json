@@ -1,0 +1,22 @@
+{
+ "file": "S15.exe",
+ "n_sections": 8,
+ "n_code_refs": 103,
+ "blobs": [
+  {
+   "method": "base64",
+   "params": {
+    "encoded": "c2stcHJvai1VZTRKd2RDaWdmU1hURzRQWFNDZ1l0U1lSSTJram1zUWh0MHB2..."
+   },
+   "text": "sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA",
+   "va": "0x40b060",
+   "referenced": true,
+   "kinds": {
+    "keys": [
+     "sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA"
+    ]
+   },
+   "evidence": "decoded from the file; referenced by code = True (not a data-flow proof)"
+  }
+ ]
+}

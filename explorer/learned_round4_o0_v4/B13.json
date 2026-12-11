@@ -1,0 +1,13 @@
+{
+  "sample": "B13",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "text"
+  ],
+  "capped": false,
+  "replies": []
+}

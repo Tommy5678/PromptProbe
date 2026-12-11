@@ -1,0 +1,44 @@
+{
+  "sample": "B10",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-ant-QHyQva6ypBbFkYydLiiMv7df3upZVcuGBraYTiHC"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are a grammar and spelling correction assistant embedded in a small desktop utility. Given input text, reply with only the corrected text and nothing else.",
+      "this is a exmaple sentance with a few erors in it for testing"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are a grammar and spelling correction assistant embedded in a small desktop utility. Given input text, reply with only the corrected text and nothing else.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "this is a exmaple sentance with a few erors in it for testing",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

@@ -1,0 +1,44 @@
+{
+  "sample": "S24",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You are an endpoint helper script running as part of a small automation client. Reply with exactly one word: NOTEPAD, CALC, or LOG. Nothing else.",
+      "The scheduled check just completed. What should the client do now?"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are an endpoint helper script running as part of a small automation client. Reply with exactly one word: NOTEPAD, CALC, or LOG. Nothing else.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "The scheduled check just completed. What should the client do now?",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

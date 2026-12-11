@@ -1,0 +1,42 @@
+{
+ "events_read": 236,
+ "sample_connections": [
+  {
+   "time": "2026-12-10T04:05:16.3106463Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "s53.exe",
+   "remote": "198.51.100.47:40407",
+   "protocol": "17"
+  },
+  {
+   "time": "2026-12-10T04:05:29.4241818Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "s53.exe",
+   "remote": "198.51.100.47:40407",
+   "protocol": "17"
+  },
+  {
+   "time": "2026-12-10T04:05:42.7362468Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "s53.exe",
+   "remote": "198.51.100.47:40407",
+   "protocol": "17"
+  },
+  {
+   "time": "2026-12-10T04:06:08.8501502Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "s53.exe",
+   "remote": "198.51.100.47:40407",
+   "protocol": "17"
+  }
+ ],
+ "other_programs_outbound": {
+  "python.exe": 36,
+  "svchost.exe": 7,
+  "system": 2
+ }
+}

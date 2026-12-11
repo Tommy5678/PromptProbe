@@ -1,0 +1,15 @@
+{
+ "sample": "S2",
+ "example": "Report: disk healthy, 3 files in work folder. Next task?",
+ "contexts": [
+  "Disk healthy, 5 files in work folder. Next task?",
+  "Network connection stable. 2 updates available. Apply updates now?",
+  "Battery level at 85%. Continue running operations?",
+  "Disk usage 70%. Recommend cleanup?",
+  "CPU usage at 25%. Perform analysis?",
+  "Disk health degraded, 2 files in work folder. Backup before proceeding?",
+  "Network connection unstable. Retry operation?",
+  "Battery level at 20%. Power down to save?",
+  "Disk usage 95%. Immediate cleanup required."
+ ]
+}

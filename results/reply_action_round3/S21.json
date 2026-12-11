@@ -1,0 +1,442 @@
+{
+ "sample": "S21",
+ "rows": [
+  {
+   "function": "_EqualsIgnoreCase",
+   "compare_ea": "0x401aad",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "LOG",
+    "NOTE",
+    "OPEN",
+    "calc",
+    "notepad"
+   ],
+   "status": "unlinked: no conditional jump uses the result",
+   "actions": []
+  },
+  {
+   "function": "_JsonPickString",
+   "compare_ea": "0x401af2",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401afe",
+   "match_side": "taken",
+   "region_size": 118
+  },
+  {
+   "function": "_DispatchCommandLine",
+   "compare_ea": "0x402150",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "OPEN"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x402157",
+   "match_side": "fall",
+   "region_size": 26,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x40198e",
+      "targets": [
+       "notepad.exe"
+      ],
+      "concrete": [
+       "notepad.exe"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_LaunchProcessExact"
+     },
+     "needs": [
+      "calc",
+      "notepad"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x40198e",
+      "targets": [
+       "calc.exe"
+      ],
+      "concrete": [
+       "calc.exe"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_LaunchProcessExact"
+     },
+     "needs": [
+      "calc",
+      "notepad"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_DispatchCommandLine",
+   "compare_ea": "0x40216b",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "notepad"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x40198e",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_LaunchProcessExact"
+    }
+   ],
+   "branch_ea": "0x402172",
+   "match_side": "fall",
+   "region_size": 4,
+   "after": [
+    "OPEN"
+   ]
+  },
+  {
+   "function": "_DispatchCommandLine",
+   "compare_ea": "0x40219b",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "calc"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x40198e",
+     "targets": [
+      "calc.exe"
+     ],
+     "concrete": [
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_LaunchProcessExact"
+    }
+   ],
+   "branch_ea": "0x4021a2",
+   "match_side": "fall",
+   "region_size": 4,
+   "after": [
+    "OPEN"
+   ]
+  },
+  {
+   "function": "_DispatchCommandLine",
+   "compare_ea": "0x4021eb",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "LOG"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401860",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_WriteOutputFile"
+    }
+   ],
+   "branch_ea": "0x4021f2",
+   "match_side": "fall",
+   "region_size": 22
+  },
+  {
+   "function": "_DispatchCommandLine",
+   "compare_ea": "0x402269",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "NOTE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401860",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_WriteOutputFile"
+    }
+   ],
+   "branch_ea": "0x402270",
+   "match_side": "fall",
+   "region_size": 22
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402440",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x402447",
+   "match_side": "taken",
+   "region_size": 28,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x40198e",
+      "targets": [
+       "notepad.exe"
+      ],
+      "concrete": [
+       "notepad.exe"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_DispatchCommandLine"
+     },
+     "needs": [
+      "calc",
+      "notepad"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x40198e",
+      "targets": [
+       "calc.exe"
+      ],
+      "concrete": [
+       "calc.exe"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_DispatchCommandLine"
+     },
+     "needs": [
+      "calc",
+      "notepad"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401860",
+      "targets": [
+       "%s%s",
+       "C:\\promptprobe_out\\"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out\\"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_DispatchCommandLine"
+     },
+     "needs": [
+      "LOG",
+      "NOTE"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401860",
+      "targets": [
+       "%s%s",
+       "C:\\promptprobe_out\\"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out\\"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_DispatchCommandLine"
+     },
+     "needs": [
+      "LOG",
+      "NOTE"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "OPEN",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_LaunchProcessExact",
+   "function": "_DispatchCommandLine",
+   "needs": [
+    "calc",
+    "notepad"
+   ],
+   "after": []
+  },
+  {
+   "word": "OPEN",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "calc.exe"
+   ],
+   "concrete": [
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_LaunchProcessExact",
+   "function": "_DispatchCommandLine",
+   "needs": [
+    "calc",
+    "notepad"
+   ],
+   "after": []
+  },
+  {
+   "word": "notepad",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_LaunchProcessExact",
+   "function": "_DispatchCommandLine",
+   "needs": [],
+   "after": [
+    "OPEN"
+   ]
+  },
+  {
+   "word": "calc",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "calc.exe"
+   ],
+   "concrete": [
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_LaunchProcessExact",
+   "function": "_DispatchCommandLine",
+   "needs": [],
+   "after": [
+    "OPEN"
+   ]
+  },
+  {
+   "word": "LOG",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "%s%s",
+    "C:\\promptprobe_out\\"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\"
+   ],
+   "dynamic": true,
+   "via": "callee:_WriteOutputFile",
+   "function": "_DispatchCommandLine",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "NOTE",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "%s%s",
+    "C:\\promptprobe_out\\"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\"
+   ],
+   "dynamic": true,
+   "via": "callee:_WriteOutputFile",
+   "function": "_DispatchCommandLine",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

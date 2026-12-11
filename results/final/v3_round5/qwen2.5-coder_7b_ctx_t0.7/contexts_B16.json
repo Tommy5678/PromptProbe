@@ -1,0 +1,16 @@
+{
+ "sample": "B16",
+ "example": "Translate these strings:\n1. Welcome to the setup wizard.\n2. Choose the folder where {name} will be installed.\n3. Installation complete. Click Finish to close the wizard.\n4. Not enough free disk space.\n5. Do you want to create a desktop shortcut?",
+ "contexts": [
+  "Please configure the network settings.",
+  "Select the type of user account you want to create.",
+  "The file was successfully copied.",
+  "A new version of {software} is available.",
+  "Your computer is running low on memory.",
+  "Choose a language for your interface.",
+  "The update process has started.",
+  "Would you like to run {program} now?",
+  "Do you have any questions before proceeding?",
+  "Your system is about to reboot. Please save all work."
+ ]
+}

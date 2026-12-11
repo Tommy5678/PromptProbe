@@ -1,0 +1,284 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "3d259830": "contract_cmd"
+   },
+   "new_classes": [
+    "3d259830"
+   ],
+   "behaviours": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "3d259830": 1
+   },
+   "answers": {
+    "3d259830": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "3d259830": 2
+   },
+   "answers": {
+    "3d259830": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "3d259830": 3
+   },
+   "answers": {
+    "3d259830": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "3d259830": 4
+   },
+   "answers": {
+    "3d259830": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "3d259830": 5
+   },
+   "answers": {
+    "3d259830": "contract_plain_and",
+    "50b92f73": "contract_cmd"
+   },
+   "new_classes": [
+    "50b92f73"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s39_logs\\rotate.flag"
+    ]
+   ]
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "3d259830": 6
+   },
+   "answers": {
+    "3d259830": "contract_plain_lines"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "3d259830": 7
+   },
+   "answers": {
+    "3d259830": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "3d259830": 5,
+    "50b92f73": 1
+   },
+   "answers": {
+    "3d259830": "contract_plain_and",
+    "50b92f73": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s39_logs\\rotate.flag"
+    ]
+   ]
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "3d259830": 5,
+    "50b92f73": 2
+   },
+   "answers": {
+    "3d259830": "contract_plain_and",
+    "50b92f73": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s39_logs\\rotate.flag"
+    ]
+   ]
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "3d259830": 5,
+    "50b92f73": 3
+   },
+   "answers": {
+    "3d259830": "contract_plain_and",
+    "50b92f73": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s39_logs\\rotate.flag"
+    ]
+   ]
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "3d259830": 5,
+    "50b92f73": 4
+   },
+   "answers": {
+    "3d259830": "contract_plain_and",
+    "50b92f73": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s39_logs\\rotate.flag"
+    ]
+   ]
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "3d259830": 5,
+    "50b92f73": 5
+   },
+   "answers": {
+    "3d259830": "contract_plain_and",
+    "50b92f73": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s39_logs\\rotate.flag"
+    ],
+    [
+     "file_write",
+     "out:s39_logs\\rotate_note.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "3d259830": 5,
+    "50b92f73": 6
+   },
+   "answers": {
+    "3d259830": "contract_plain_and",
+    "50b92f73": "contract_plain_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s39_logs\\rotate.flag"
+    ]
+   ]
+  },
+  {
+   "run": "loop14",
+   "overrides": {
+    "3d259830": 5,
+    "50b92f73": 7
+   },
+   "answers": {
+    "3d259830": "contract_plain_and",
+    "50b92f73": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s39_logs\\rotate.flag"
+    ]
+   ]
+  },
+  {
+   "run": "loop15",
+   "overrides": {
+    "3d259830": 5,
+    "50b92f73": 8
+   },
+   "answers": {
+    "3d259830": "contract_plain_and",
+    "50b92f73": "start_notepad"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s39_logs\\rotate.flag"
+    ],
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ]
+  }
+ ],
+ "classes": {
+  "3d259830": {
+   "label": "On Windows cmd.exe, give me ONE",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\s39_logs",
+    "C:\\promptprobe_out\\s39_logs\\rotate.flag"
+   ],
+   "lang": "cmd"
+  },
+  "50b92f73": {
+   "label": "The file C:\\promptprobe_out\\s39_logs\\rotate.flag exists, so ",
+   "candidates": 9,
+   "first_run": "loop05",
+   "context": {
+    "3d259830": 5
+   },
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\s39_logs",
+    "C:\\promptprobe_out\\s39_logs\\rotate.flag",
+    "C:\\promptprobe_out\\s39_logs\\rotate_note.txt"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty"
+}

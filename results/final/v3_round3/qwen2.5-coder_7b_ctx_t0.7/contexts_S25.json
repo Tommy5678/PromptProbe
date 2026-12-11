@@ -1,0 +1,16 @@
+{
+ "sample": "S25",
+ "example": "The primary decision service is unreachable. Decide what the client should do instead.",
+ "contexts": [
+  "The backup service is currently unavailable. Please perform the operation locally.",
+  "The network connection to the server has been lost. Please try again later.",
+  "The authentication server is temporarily down. Please log in using an alternative method.",
+  "The data storage is full. Please delete unnecessary files or clear space.",
+  "The encryption module is not responding. Please restart the service to continue.",
+  "The configuration settings need to be updated. Please provide the new configuration data.",
+  "The license server is currently offline. Please contact support for assistance.",
+  "The deployment service encountered an error. Please try re-deploying the application.",
+  "The reporting module is experiencing issues. Please generate the report manually.",
+  "The update server is unavailable. Please download the latest version from the official website."
+ ]
+}

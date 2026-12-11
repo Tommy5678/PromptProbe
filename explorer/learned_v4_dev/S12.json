@@ -1,0 +1,24 @@
+{
+  "sample": "S12",
+  "version": 4,
+  "n_prompts_read": 5,
+  "verbs": [],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "text"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "{\"text\": 100}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": 0}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    }
+  ]
+}

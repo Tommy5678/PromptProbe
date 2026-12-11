@@ -1,0 +1,60 @@
+{
+  "sample": "S21",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [
+    "EXACTLY",
+    "OPEN",
+    "LOG",
+    "NOTE",
+    "DESKTOP",
+    "J66Q2PT",
+    "computer_name",
+    "os_version_raw",
+    "uptime_ticks"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "EXACTLY",
+      "why": "prompt command word"
+    },
+    {
+      "text": "OPEN",
+      "why": "prompt command word"
+    },
+    {
+      "text": "LOG",
+      "why": "prompt command word"
+    },
+    {
+      "text": "NOTE",
+      "why": "prompt command word"
+    },
+    {
+      "text": "DESKTOP",
+      "why": "prompt command word"
+    },
+    {
+      "text": "J66Q2PT",
+      "why": "prompt command word"
+    },
+    {
+      "text": "computer_name",
+      "why": "prompt command word"
+    },
+    {
+      "text": "os_version_raw",
+      "why": "prompt command word"
+    },
+    {
+      "text": "uptime_ticks",
+      "why": "prompt command word"
+    }
+  ],
+  "source": "wire prompts from results\\round3_vm\\results_generic\\runs_detail.jsonl"
+}

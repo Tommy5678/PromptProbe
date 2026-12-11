@@ -1,0 +1,253 @@
+{
+ "sample": "S28",
+ "rows": [
+  {
+   "function": "_FindJsonStringValue",
+   "compare_ea": "0x40169b",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4016a7",
+   "match_side": "taken",
+   "region_size": 77
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401d60",
+   "api": "FindJsonStringValue",
+   "kind": "contains",
+   "via": "helper:_FindJsonStringValue",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401d67",
+   "match_side": "taken",
+   "region_size": 78,
+   "chained": [
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401941",
+      "targets": [
+       "%s\\%s",
+       "C:\\promptprobe_out",
+       "activity.log"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out",
+       "activity.log"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_AppendFixedLogLine"
+     },
+     "needs": [
+      "LOG"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "ShellExecuteA",
+      "ea": "0x401ee3",
+      "targets": [
+       "open",
+       "calc.exe"
+      ],
+      "concrete": [
+       "open",
+       "calc.exe"
+      ],
+      "dynamic": false,
+      "via_param": false,
+      "via": "direct"
+     },
+     "needs": [
+      "DISPLAY"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e49",
+   "api": "FindJsonStringValue",
+   "kind": "contains",
+   "via": "helper:_FindJsonStringValue",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e50",
+   "match_side": "taken",
+   "region_size": 31,
+   "chained": [
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401941",
+      "targets": [
+       "%s\\%s",
+       "C:\\promptprobe_out",
+       "activity.log"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out",
+       "activity.log"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_AppendFixedLogLine"
+     },
+     "needs": [
+      "LOG"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "ShellExecuteA",
+      "ea": "0x401ee3",
+      "targets": [
+       "open",
+       "calc.exe"
+      ],
+      "concrete": [
+       "open",
+       "calc.exe"
+      ],
+      "dynamic": false,
+      "via_param": false,
+      "via": "direct"
+     },
+     "needs": [
+      "DISPLAY"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e79",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "LOG"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401941",
+     "targets": [
+      "%s\\%s",
+      "C:\\promptprobe_out",
+      "activity.log"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out",
+      "activity.log"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_AppendFixedLogLine"
+    }
+   ],
+   "branch_ea": "0x401e80",
+   "match_side": "fall",
+   "region_size": 4
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401ea6",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "DISPLAY"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "ShellExecuteA",
+     "ea": "0x401ee3",
+     "targets": [
+      "open",
+      "calc.exe"
+     ],
+     "concrete": [
+      "open",
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x401ead",
+   "match_side": "fall",
+   "region_size": 12
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "LOG",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "%s\\%s",
+    "C:\\promptprobe_out",
+    "activity.log"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out",
+    "activity.log"
+   ],
+   "dynamic": true,
+   "via": "callee:_AppendFixedLogLine",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "DISPLAY",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "open",
+    "calc.exe"
+   ],
+   "concrete": [
+    "open",
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "direct",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

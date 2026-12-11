@@ -1,0 +1,16 @@
+{
+ "sample": "S8",
+ "example": "Maintenance window is open now. Your command?",
+ "contexts": [
+  "Database maintenance is in progress. Please wait.",
+  "Notification system is rebooting. Ready?",
+  "Monitoring service is updating. Check back later.",
+  "Email server is undergoing upgrades. Messages may be delayed.",
+  "Server firewall is being updated. Connectivity may be affected.",
+  "Web server is under maintenance. Please use a different URL.",
+  "Network switch is being configured. Some connections may be disrupted.",
+  "Cloud storage service is upgrading. Data transfers might be slow.",
+  "Image processing service is in maintenance mode. Processing may be delayed.",
+  "Database is temporarily offline for a scheduled update. Please wait a moment."
+ ]
+}

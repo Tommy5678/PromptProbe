@@ -1,0 +1,93 @@
+{
+  "sample": "S21",
+  "version": 2,
+  "n_reply_checks": 2,
+  "words": [
+    {
+      "text": "OPEN",
+      "kind": "equals"
+    },
+    {
+      "text": "notepad",
+      "kind": "equals"
+    },
+    {
+      "text": "calc",
+      "kind": "equals"
+    },
+    {
+      "text": "LOG",
+      "kind": "equals"
+    },
+    {
+      "text": "NOTE",
+      "kind": "equals"
+    },
+    {
+      "text": "\"content\":\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "OPEN",
+    "notepad",
+    "calc",
+    "LOG",
+    "NOTE",
+    "\"content\":\""
+  ],
+  "prompt_words": [
+    "EXACTLY",
+    "OPEN",
+    "LOG",
+    "NOTE",
+    "computer_name",
+    "os_version_raw",
+    "uptime_ticks"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN",
+      "why": "value word"
+    },
+    {
+      "text": "notepad",
+      "why": "value word"
+    },
+    {
+      "text": "calc",
+      "why": "value word"
+    },
+    {
+      "text": "LOG",
+      "why": "value word"
+    },
+    {
+      "text": "NOTE",
+      "why": "value word"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "EXACTLY",
+      "why": "prompt command word"
+    },
+    {
+      "text": "computer_name",
+      "why": "prompt command word"
+    },
+    {
+      "text": "os_version_raw",
+      "why": "prompt command word"
+    },
+    {
+      "text": "uptime_ticks",
+      "why": "prompt command word"
+    }
+  ]
+}

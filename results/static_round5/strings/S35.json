@@ -1,0 +1,22 @@
+{
+  "sample": "S35",
+  "file": "bin_O0/S35.exe",
+  "method": "strings",
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4.1-mini"
+    ],
+    "prompts": [
+      "You drive a small Windows helper through a command language called TASKSCRIPT. Each line holds exactly one instruction:",
+      "Reply with a TASKSCRIPT program of at most 5 lines and nothing else."
+    ]
+  }
+}

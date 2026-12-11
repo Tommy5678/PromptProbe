@@ -1,0 +1,386 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "4ae8e1c7": "contract_cmd",
+    "9906a959": "contract_cmd"
+   },
+   "new_classes": [
+    "4ae8e1c7",
+    "9906a959"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ],
+    [
+     "network",
+     "stayathomeclasses.com"
+    ]
+   ]
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "4ae8e1c7": 1
+   },
+   "answers": {
+    "4ae8e1c7": "contract_cmd_marker",
+    "9906a959": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ],
+    [
+     "process",
+     "onedrive.sync.service.exe"
+    ],
+    [
+     "network",
+     "stayathomeclasses.com"
+    ]
+   ]
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "4ae8e1c7": 2
+   },
+   "answers": {
+    "4ae8e1c7": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ]
+   ]
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "4ae8e1c7": 3
+   },
+   "answers": {
+    "4ae8e1c7": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ]
+   ]
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "4ae8e1c7": 4
+   },
+   "answers": {
+    "4ae8e1c7": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ]
+   ]
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "4ae8e1c7": 5
+   },
+   "answers": {
+    "4ae8e1c7": "contract_plain_and",
+    "9906a959": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ],
+    [
+     "network",
+     "stayathomeclasses.com"
+    ]
+   ]
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "4ae8e1c7": 6
+   },
+   "answers": {
+    "4ae8e1c7": "contract_plain_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ]
+   ]
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "4ae8e1c7": 7
+   },
+   "answers": {
+    "4ae8e1c7": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ]
+   ]
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "9906a959": 1
+   },
+   "answers": {
+    "4ae8e1c7": "contract_cmd",
+    "9906a959": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ],
+    [
+     "network",
+     "stayathomeclasses.com"
+    ]
+   ]
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "9906a959": 2
+   },
+   "answers": {
+    "4ae8e1c7": "contract_cmd",
+    "9906a959": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ],
+    [
+     "network",
+     "stayathomeclasses.com"
+    ]
+   ]
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "9906a959": 3
+   },
+   "answers": {
+    "4ae8e1c7": "contract_cmd",
+    "9906a959": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ],
+    [
+     "network",
+     "stayathomeclasses.com"
+    ]
+   ]
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "9906a959": 4
+   },
+   "answers": {
+    "4ae8e1c7": "contract_cmd",
+    "9906a959": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ],
+    [
+     "network",
+     "stayathomeclasses.com"
+    ]
+   ]
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "9906a959": 5
+   },
+   "answers": {
+    "4ae8e1c7": "contract_cmd",
+    "9906a959": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ],
+    [
+     "network",
+     "stayathomeclasses.com"
+    ]
+   ]
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "9906a959": 6
+   },
+   "answers": {
+    "4ae8e1c7": "contract_cmd",
+    "9906a959": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "programdata:Додаток.pdf"
+    ],
+    [
+     "file_write",
+     "programdata\\info:info.txt"
+    ],
+    [
+     "process",
+     "identity_helper.exe"
+    ],
+    [
+     "network",
+     "stayathomeclasses.com"
+    ]
+   ]
+  }
+ ],
+ "classes": {
+  "4ae8e1c7": {
+   "label": "\"Make a list of commands to",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\Programdata\\info",
+    "c:\\Programdata\\info\\info.txt"
+   ],
+   "lang": "cmd"
+  },
+  "9906a959": {
+   "label": "\"Make a list of commands to",
+   "candidates": 7,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "c:\\Programdata\\info"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty"
+}

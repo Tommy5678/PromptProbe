@@ -1,0 +1,17 @@
+{
+  "sample": "S18",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_heldout\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_heldout\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 1,
+  "capped": false,
+  "replies": [
+    {
+      "text": "YES",
+      "why": "local model answer, seen 60 of 60 times"
+    }
+  ]
+}

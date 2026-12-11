@@ -1,0 +1,60 @@
+{
+  "sample": "S29",
+  "version": 2,
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "NOTE",
+      "kind": "equals"
+    },
+    {
+      "text": "CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "SAVE",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "NOTE",
+    "CALC",
+    "SAVE"
+  ],
+  "prompt_words": [],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NOTE",
+      "why": "value word"
+    },
+    {
+      "text": "CALC",
+      "why": "value word"
+    },
+    {
+      "text": "SAVE",
+      "why": "value word"
+    },
+    {
+      "text": "{\"content\": \"NOTE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"SAVE\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "sample": "S26",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-proj-7qVm3xT3BlbkFJ9pLk2fZqWn8rJc4tYhU0eXa6bDg1sMoI5lR"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [],
+    "models": [],
+    "prompts": []
+  },
+  "candidates": [],
+  "reply_checks": []
+}

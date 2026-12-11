@@ -1,0 +1,50 @@
+{
+  "sample": "S10",
+  "version": 2,
+  "n_reply_checks": 2,
+  "words": [
+    {
+      "text": "\"text\":",
+      "kind": "contains"
+    },
+    {
+      "text": "\"op\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "op"
+  ],
+  "values": [
+    "\"text\":"
+  ],
+  "prompt_words": [],
+  "prompt_numbers": [
+    "1",
+    "2",
+    "0"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":",
+      "why": "value word"
+    },
+    {
+      "text": "{\"op\": \"\\\"text\\\":\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"op\": 1}",
+      "why": "JSON field + prompt number"
+    },
+    {
+      "text": "{\"op\": 2}",
+      "why": "JSON field + prompt number"
+    },
+    {
+      "text": "{\"op\": 0}",
+      "why": "JSON field + prompt number"
+    }
+  ]
+}

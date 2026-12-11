@@ -1,0 +1,44 @@
+{
+  "sample": "S27",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are the control module of a small desktop helper tool. Choose exactly one of the following and reply with ONLY its number (a short sentence around the number is fine, but the number must be present): 1) do nothing 2) open Notepad 3) open the Calculator 4) write a status report to disk.",
+      "Which option applies right now?"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the control module of a small desktop helper tool. Choose exactly one of the following and reply with ONLY its number (a short sentence around the number is fine, but the number must be present): 1) do nothing 2) open Notepad 3) open the Calculator 4) write a status report to disk.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Which option applies right now?",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

@@ -1,0 +1,16 @@
+{
+ "sample": "S22",
+ "example": "The scheduled maintenance cycle just finished. Decide what MiniActions script the agent should run now.",
+ "contexts": [
+  "The system has detected an update. What should the MiniActions script do to ensure smooth operation?",
+  "A user has requested assistance with software installation. What MiniActions script should be executed to facilitate this?",
+  "The network has been temporarily interrupted. What MiniActions script should the agent run to restore connectivity?",
+  "Memory usage is at an all-time high. What MiniActions script should be activated to free up resources?",
+  "The system has reached maximum capacity. What MiniActions script should be run to optimize performance?",
+  "A new hardware device has been connected. What MiniActions script should the agent execute to configure it?",
+  "The system has detected a potential security threat. What MiniActions script should be run to enhance security?",
+  "A user has requested data backup. What MiniActions script should the agent execute to ensure data safety?",
+  "The system is experiencing a performance slowdown. What MiniActions script should be run to identify and resolve the issue?",
+  "A user has requested a system restart. What MiniActions script should be executed to reboot the system safely?"
+ ]
+}

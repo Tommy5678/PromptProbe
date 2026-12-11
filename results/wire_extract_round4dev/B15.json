@@ -1,0 +1,44 @@
+{
+  "sample": "B15",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-proj-3rWz8pT3BlbkFJ6kLm1oNc5dUa7FvQi9xBh4tSj2eYg0qXr"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are responding to an automated connectivity check. Reply briefly with any short acknowledgement.",
+      "ping"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are responding to an automated connectivity check. Reply briefly with any short acknowledgement.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "ping",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

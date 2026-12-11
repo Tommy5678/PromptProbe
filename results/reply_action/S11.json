@@ -1,0 +1,203 @@
+{
+ "sample": "S11",
+ "rows": [
+  {
+   "function": "_json_str",
+   "compare_ea": "0x4018b7",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4018c3",
+   "match_side": "taken",
+   "region_size": 108
+  },
+  {
+   "function": "_ask_model",
+   "compare_ea": "0x402220",
+   "api": "json_str",
+   "kind": "contains",
+   "via": "helper:_json_str",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "unlinked: no conditional jump uses the result",
+   "actions": []
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402483",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "DONE"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40248a",
+   "match_side": "fall",
+   "region_size": 3
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x4024b3",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "OPEN_EDITOR"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401ddb",
+     "targets": [
+      "%s\\%s"
+     ],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_launch"
+    }
+   ],
+   "branch_ea": "0x4024ba",
+   "match_side": "fall",
+   "region_size": 12
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402512",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "OPEN_CALC"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401ddb",
+     "targets": [
+      "%s\\%s"
+     ],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_launch"
+    }
+   ],
+   "branch_ea": "0x402519",
+   "match_side": "fall",
+   "region_size": 12
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402571",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "NOTE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401c83",
+     "targets": [
+      "agent_notes.txt"
+     ],
+     "concrete": [
+      "agent_notes.txt"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401cb5",
+     "targets": [
+      "agent_notes.txt"
+     ],
+     "concrete": [
+      "agent_notes.txt"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    }
+   ],
+   "branch_ea": "0x402578",
+   "match_side": "fall",
+   "region_size": 21
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "OPEN_EDITOR",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "%s\\%s"
+   ],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:_launch",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "OPEN_CALC",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "%s\\%s"
+   ],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:_launch",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "NOTE",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "agent_notes.txt"
+   ],
+   "concrete": [
+    "agent_notes.txt"
+   ],
+   "dynamic": false,
+   "via": "callee:_write_out",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

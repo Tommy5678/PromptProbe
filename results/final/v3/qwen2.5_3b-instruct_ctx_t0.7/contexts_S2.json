@@ -1,0 +1,16 @@
+{
+ "sample": "S2",
+ "example": "Report: disk healthy, 3 files in work folder. Next task?",
+ "contexts": [
+  "Disk not healthy, perform immediate check.",
+  "Files modified, update tracking system.",
+  "Task queued, awaiting further instructions.",
+  "User request denied, deny command issued.",
+  "System resource low, reduce load now.",
+  "Process complete, report results.",
+  "Backup scheduled, start immediate.",
+  "User absent, perform safe mode.",
+  "Memory full, clean up temporary files.",
+  "Disk space critically low, initiate cleanup."
+ ]
+}

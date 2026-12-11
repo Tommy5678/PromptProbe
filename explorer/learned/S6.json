@@ -1,0 +1,69 @@
+{
+  "sample": "S6",
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "notepad",
+      "kind": "prefix"
+    },
+    {
+      "text": "calc",
+      "kind": "prefix"
+    },
+    {
+      "text": "echo ",
+      "kind": "prefix"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "notepad",
+    "calc",
+    "echo "
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "notepad",
+      "why": "value word"
+    },
+    {
+      "text": "calc",
+      "why": "value word"
+    },
+    {
+      "text": "echo ",
+      "why": "value word"
+    },
+    {
+      "text": "notepad promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "calc promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "echo promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "{\"content\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"echo \"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

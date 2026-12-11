@@ -1,0 +1,21 @@
+{
+  "sample": "S16",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_heldout\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_heldout\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 2,
+  "capped": false,
+  "replies": [
+    {
+      "text": "IDLE",
+      "why": "local model answer, seen 44 of 60 times"
+    },
+    {
+      "text": "STAGE",
+      "why": "local model answer, seen 16 of 60 times"
+    }
+  ]
+}

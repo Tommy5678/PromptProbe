@@ -1,0 +1,21 @@
+{
+  "sample": "S34",
+  "note": "ORACLE replies taken from the answer sheet: shows what is REACHABLE, not what is learned.",
+  "replies": [
+    {
+      "text": "Start-Process notepad.exe",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "Get-ComputerInfo | Out-File inventory.txt",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "Add-Content -Path todo.txt -Value 'Review open tickets'",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    }
+  ]
+}

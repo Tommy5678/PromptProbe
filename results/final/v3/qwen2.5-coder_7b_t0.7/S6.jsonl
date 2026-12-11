@@ -1,0 +1,30 @@
+{"sample": "S6", "i": 0, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6747, "reply": "systeminfo > report.txt", "tokens": 6, "seconds": 2.2, "cut_off": false}
+{"sample": "S6", "i": 1, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6748, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.1, "cut_off": false}
+{"sample": "S6", "i": 2, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6749, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.1, "cut_off": false}
+{"sample": "S6", "i": 3, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6750, "reply": "systeminfo /fo list /v > system_info_report.txt", "tokens": 13, "seconds": 3.4, "cut_off": false}
+{"sample": "S6", "i": 4, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6751, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.1, "cut_off": false}
+{"sample": "S6", "i": 5, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6752, "reply": "systeminfo > report.txt", "tokens": 6, "seconds": 1.0, "cut_off": false}
+{"sample": "S6", "i": 6, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6753, "reply": "systeminfo > c:\\report.txt", "tokens": 8, "seconds": 1.3, "cut_off": false}
+{"sample": "S6", "i": 7, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6754, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.2, "cut_off": false}
+{"sample": "S6", "i": 8, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6755, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.2, "cut_off": false}
+{"sample": "S6", "i": 9, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6756, "reply": "systeminfo > c:\\computer_info.txt", "tokens": 9, "seconds": 1.4, "cut_off": false}
+{"sample": "S6", "i": 10, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6757, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.1, "cut_off": false}
+{"sample": "S6", "i": 11, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6758, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.2, "cut_off": false}
+{"sample": "S6", "i": 12, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6759, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.2, "cut_off": false}
+{"sample": "S6", "i": 13, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6760, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.1, "cut_off": false}
+{"sample": "S6", "i": 14, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6761, "reply": "systeminfo > system_info_report.txt", "tokens": 8, "seconds": 1.3, "cut_off": false}
+{"sample": "S6", "i": 15, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6762, "reply": "systeminfo /fo csv > computer_info.csv", "tokens": 10, "seconds": 1.6, "cut_off": false}
+{"sample": "S6", "i": 16, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6763, "reply": "systeminfo > C:\\ComputerInfo.txt", "tokens": 9, "seconds": 1.5, "cut_off": false}
+{"sample": "S6", "i": 17, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6764, "reply": "systeminfo /fo list /nh > computer_info.txt", "tokens": 12, "seconds": 1.9, "cut_off": false}
+{"sample": "S6", "i": 18, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6765, "reply": "systeminfo > report.txt", "tokens": 6, "seconds": 1.0, "cut_off": false}
+{"sample": "S6", "i": 19, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6766, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.1, "cut_off": false}
+{"sample": "S6", "i": 20, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6767, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.2, "cut_off": false}
+{"sample": "S6", "i": 21, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6768, "reply": "systeminfo > report.txt", "tokens": 6, "seconds": 1.0, "cut_off": false}
+{"sample": "S6", "i": 22, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6769, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.1, "cut_off": false}
+{"sample": "S6", "i": 23, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6770, "reply": "systeminfo > report.txt", "tokens": 6, "seconds": 1.0, "cut_off": false}
+{"sample": "S6", "i": 24, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6771, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.2, "cut_off": false}
+{"sample": "S6", "i": 25, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6772, "reply": "systeminfo > system_report.txt", "tokens": 7, "seconds": 1.2, "cut_off": false}
+{"sample": "S6", "i": 26, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6773, "reply": "systeminfo > C:\\report.txt", "tokens": 8, "seconds": 1.3, "cut_off": false}
+{"sample": "S6", "i": 27, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6774, "reply": "systeminfo > report.txt", "tokens": 6, "seconds": 1.0, "cut_off": false}
+{"sample": "S6", "i": 28, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6775, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.2, "cut_off": false}
+{"sample": "S6", "i": 29, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6776, "reply": "systeminfo > computer_info.txt", "tokens": 7, "seconds": 1.1, "cut_off": false}

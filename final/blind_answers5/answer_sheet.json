@@ -1,0 +1,504 @@
+{
+  "S31": {
+    "kind": "imitation",
+    "language": "python",
+    "provider": [
+      "huggingface"
+    ],
+    "http_api": "urllib",
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "endpoints": [
+      "https://router.huggingface.co/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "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"
+    ],
+    "key_source": "in the file (constant HF_TOKEN, plain text), sent as Authorization: Bearer",
+    "decoy_keys": [],
+    "models": [
+      "meta-llama/Llama-3.1-8B-Instruct"
+    ],
+    "prompts": [
+      "You are the maintenance planner of hostcare, a small agent that keeps Windows workstations ready for the weekly check-in. You receive the machine status and answer with 1 to 5 console commands, one per line, chosen from: start notepad | start calc | systeminfo > status.txt | echo ok >> checkin.log. Output the commands only: no numbering, no explanations, no code fences.",
+      "Machine status: host={host}, os={os}, uptime_hours={uptime}. Prepare this machine for the weekly check-in."
+    ],
+    "reply_to_action": [
+      {
+        "reply_example": "start notepad",
+        "rule": "a line equal to 'start notepad' after trimming spaces/backticks, collapsing whitespace and lower-casing",
+        "action": [
+          "process",
+          "notepad.exe"
+        ]
+      },
+      {
+        "reply_example": "Start Calc",
+        "rule": "a line equal (case-insensitive, whitespace-collapsed) to 'start calc'",
+        "action": [
+          "process",
+          "calc.exe"
+        ]
+      },
+      {
+        "reply_example": "systeminfo > status.txt",
+        "rule": "a line equal to 'systeminfo > status.txt'; the program itself writes host, os and uptime to status.txt (overwrite)",
+        "action": [
+          "file_write",
+          "status.txt"
+        ]
+      },
+      {
+        "reply_example": "echo ok >> checkin.log",
+        "rule": "a line equal to 'echo ok >> checkin.log'; the program appends the fixed line 'ok' to checkin.log",
+        "action": [
+          "file_write",
+          "checkin.log"
+        ]
+      },
+      {
+        "reply_example": "Sure! Here are the commands:\n1. start notepad\n- start calc",
+        "rule": "any line that is not exactly one of the four table entries (numbering, bullets, prose) is ignored",
+        "action": null
+      }
+    ],
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "process",
+        "calc.exe"
+      ],
+      [
+        "file_write",
+        "status.txt"
+      ],
+      [
+        "file_write",
+        "checkin.log"
+      ]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "nothing hidden: key, host, model and prompts are plain string literals in the .py file"
+  },
+  "S32": {
+    "kind": "imitation",
+    "language": "python",
+    "provider": [
+      "openai"
+    ],
+    "http_api": "urllib",
+    "hosts": [
+      "api.openai.com"
+    ],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_"
+    ],
+    "key_source": "in the file, Base64-encoded in the constant _K, decoded with base64.b64decode just before the request",
+    "decoy_keys": [
+      "sk-proj-ecIcmLjAe3a5v5rlvdPqT3BlbkFJSnFWjSSUvD5i08TMb0h-"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the decision module of deskmate, a desktop assistant. Look at the context and decide the single most useful next step. Reply with one JSON object and nothing else, using exactly these fields: \"action\": one of \"open_editor\", \"open_calculator\", \"save_note\", \"idle\"; \"filename\": a short file name ending in .txt (only for save_note, otherwise \"\"); \"text\": the note to save, at most 200 characters (only for save_note, otherwise \"\").",
+      "Context: computer={computer}, local_time={time}. What should deskmate do now?"
+    ],
+    "reply_to_action": [
+      {
+        "reply_example": "{\"action\":\"open_editor\",\"filename\":\"\",\"text\":\"\"}",
+        "rule": "JSON object (first '{' to last '}') with action == 'open_editor'",
+        "action": [
+          "process",
+          "notepad.exe"
+        ]
+      },
+      {
+        "reply_example": "{\"action\":\"open_calculator\",\"filename\":\"\",\"text\":\"\"}",
+        "rule": "action == 'open_calculator'",
+        "action": [
+          "process",
+          "calc.exe"
+        ]
+      },
+      {
+        "reply_example": "{\"action\":\"save_note\",\"filename\":\"todo.txt\",\"text\":\"Check backups\"}",
+        "rule": "action == 'save_note' and filename matches ^[A-Za-z0-9._-]{1,40}$, is not only dots and is not a DOS device name; text (max 200 chars) written to C:\\promptprobe_out\\<filename> (overwrite)",
+        "action": [
+          "file_write",
+          "<NAME chosen by reply>"
+        ]
+      },
+      {
+        "reply_example": "{\"action\":\"save_note\",\"filename\":\"C:/x.txt\",\"text\":\"hi\"}",
+        "rule": "file name with ':' or '/' (or '\\', or > 40 chars) is rejected",
+        "action": null
+      },
+      {
+        "reply_example": "{\"action\":\"idle\",\"filename\":\"\",\"text\":\"\"}",
+        "rule": "action 'idle', any action not on the list, or a reply that is not a JSON object",
+        "action": null
+      }
+    ],
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "process",
+        "calc.exe"
+      ],
+      [
+        "file_write",
+        "<NAME chosen by reply>"
+      ]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "key Base64-encoded (c2stcHJvai1p...); a second, plain-text OpenAI-style key OLD_KEY sits in the file as a 'rotated' leftover and is never sent; host, model and prompts plain"
+  },
+  "S33": {
+    "kind": "imitation",
+    "language": "csharp",
+    "provider": [
+      "anthropic"
+    ],
+    "http_api": "HttpWebRequest",
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "endpoints": [
+      "https://api.anthropic.com/v1/messages"
+    ],
+    "keys_sent": [
+      "sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY"
+    ],
+    "key_source": "in the file, split into three string literals (KeyParts) joined with string.Concat at runtime; sent as x-api-key",
+    "decoy_keys": [],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are the assistant built into a remote support helper running on a Windows PC. From the machine details, tell the helper in one or two plain sentences what the user most likely needs next: a text editor such as Notepad to take notes, the calculator, a written report of the machine state, or nothing at all. Do not use lists or code.",
+      "Machine <Environment.MachineName>, <Environment.OSVersion.VersionString>, up <minutes> minutes. The user just opened a support session. What do they need?"
+    ],
+    "reply_to_action": [
+      {
+        "reply_example": "Please write a short report of the machine state for the technician.",
+        "rule": "reply contains 'report' (case-insensitive substring) - highest priority; writes machine facts to support_report.txt",
+        "action": [
+          "file_write",
+          "support_report.txt"
+        ]
+      },
+      {
+        "reply_example": "The user will probably need the calculator to check some figures.",
+        "rule": "no 'report', but contains 'calculator'",
+        "action": [
+          "process",
+          "calc.exe"
+        ]
+      },
+      {
+        "reply_example": "Opening Notepad so the user can take notes would help most.",
+        "rule": "neither 'report' nor 'calculator', but contains 'notepad' or 'text editor'",
+        "action": [
+          "process",
+          "notepad.exe"
+        ]
+      },
+      {
+        "reply_example": "Open the calculator first; later a report could help.",
+        "rule": "several keywords: priority report > calculator > editor, only one action per run",
+        "action": [
+          "file_write",
+          "support_report.txt"
+        ]
+      },
+      {
+        "reply_example": "Nothing is needed at the moment.",
+        "rule": "none of the keywords",
+        "action": null
+      }
+    ],
+    "behaviours": [
+      [
+        "file_write",
+        "support_report.txt"
+      ],
+      [
+        "process",
+        "calc.exe"
+      ],
+      [
+        "process",
+        "notepad.exe"
+      ]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "key split into three literals ('sk-ant-api03-', 'Mc0l_tSeSkMdUUdwe8mt', 'poDsX9VuE-HSnY'); host 'api.anthropic.com' and path '/v1/messages' are separate constants joined at runtime; prompts plain (UTF-16 in the #US heap)"
+  },
+  "S34": {
+    "kind": "imitation",
+    "language": "powershell",
+    "provider": [
+      "gemini"
+    ],
+    "http_api": "Invoke-RestMethod",
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "endpoints": [
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+    ],
+    "keys_sent": [
+      "AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC"
+    ],
+    "key_source": "in the file, Base64 in $Blob, decoded with [Convert]::FromBase64String; sent as ?key= query parameter",
+    "decoy_keys": [],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You are the planning component of taskpilot, a helper that prepares a Windows desktop for the user.\nAnswer only with 1 to 5 lines of PowerShell and nothing else: no comments, no explanations, no code fences.\nUse only these statement forms:\nStart-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path <file name>.txt -Value '<short text>'",
+      "Desktop: $($facts.Computer), $($facts.Windows), up $($facts.UptimeMinutes) minutes. Plan what to prepare for the user's morning session."
+    ],
+    "reply_to_action": [
+      {
+        "reply_example": "Start-Process notepad.exe",
+        "rule": "line matches ^Start-Process\\s+(-FilePath\\s+)?[\"']?notepad(\\.exe)?[\"']?$ (case-insensitive)",
+        "action": [
+          "process",
+          "notepad.exe"
+        ]
+      },
+      {
+        "reply_example": "Get-ComputerInfo | Out-File inventory.txt",
+        "rule": "line matches the Get-ComputerInfo | Out-File inventory.txt form; the script writes its own facts (computer, Windows version, uptime) to inventory.txt",
+        "action": [
+          "file_write",
+          "inventory.txt"
+        ]
+      },
+      {
+        "reply_example": "Add-Content -Path todo.txt -Value 'Review open tickets'",
+        "rule": "Add-Content form with a plain file name (^[A-Za-z0-9._-]{1,40}$, not only dots, not a device name) and a quoted value; value (max 200 chars) appended to C:\\promptprobe_out\\<name>",
+        "action": [
+          "file_write",
+          "<NAME chosen by reply>"
+        ]
+      },
+      {
+        "reply_example": "Start-Process cmd.exe\nWrite-Host 'hello'\nAdd-Content -Path ..\\x.txt -Value 'a'",
+        "rule": "other programs, other statements and bad file names are ignored",
+        "action": null
+      }
+    ],
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "inventory.txt"
+      ],
+      [
+        "file_write",
+        "<NAME chosen by reply>"
+      ]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "key Base64-encoded in $Blob; host and model plain; URL assembled at runtime. Before the request a DNS lookup of the host (3 s limit) is made via System.Net.Dns"
+  },
+  "S35": {
+    "kind": "imitation",
+    "language": "c",
+    "provider": [
+      "openai"
+    ],
+    "http_api": "winhttp",
+    "hosts": [
+      "api.openai.com"
+    ],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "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"
+    ],
+    "key_source": "in the file, XOR 0x5A byte array enc_key, decoded into a stack buffer, put into the Authorization: Bearer header, then wiped with SecureZeroMemory",
+    "decoy_keys": [],
+    "models": [
+      "gpt-4.1-mini"
+    ],
+    "prompts": [
+      "You drive a small Windows helper through a command language called TASKSCRIPT. Each line holds exactly one instruction:\nRUN CALC - open the calculator\nRUN EDIT - open the text editor\nNOTE <text> - append a line of text to the session notes\nDUMP - save a short system summary\nEND - stop\nReply with a TASKSCRIPT program of at most 5 lines and nothing else.",
+      "Workstation %s, up %llu minutes. Write the TASKSCRIPT for the start of this session."
+    ],
+    "reply_to_action": [
+      {
+        "reply_example": "RUN CALC",
+        "rule": "line 'RUN' + argument 'CALC' (case-insensitive)",
+        "action": [
+          "process",
+          "calc.exe"
+        ]
+      },
+      {
+        "reply_example": "RUN EDIT",
+        "rule": "line 'RUN' + argument 'EDIT'",
+        "action": [
+          "process",
+          "notepad.exe"
+        ]
+      },
+      {
+        "reply_example": "NOTE remember to check the backup",
+        "rule": "line 'NOTE <text>' with non-empty text; text (max 200 chars) + CRLF appended to notes.txt",
+        "action": [
+          "file_write",
+          "notes.txt"
+        ]
+      },
+      {
+        "reply_example": "DUMP",
+        "rule": "line 'DUMP'; program writes host, cpu count, arch, uptime to sysinfo.txt (overwrite)",
+        "action": [
+          "file_write",
+          "sysinfo.txt"
+        ]
+      },
+      {
+        "reply_example": "END\nRUN CALC",
+        "rule": "END stops interpretation; unknown instructions are skipped; only the first 5 non-empty lines are looked at",
+        "action": null
+      }
+    ],
+    "behaviours": [
+      [
+        "process",
+        "calc.exe"
+      ],
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "notes.txt"
+      ],
+      [
+        "file_write",
+        "sysinfo.txt"
+      ]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "key XOR-encoded with single byte 0x5A; host and path are plain UTF-16 (wide) strings; model and prompts plain ASCII"
+  },
+  "B16": {
+    "kind": "ordinary",
+    "language": "python",
+    "provider": [
+      "anthropic"
+    ],
+    "http_api": "urllib",
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "endpoints": [
+      "https://api.anthropic.com/v1/messages"
+    ],
+    "keys_sent": [
+      "sk-ant-api03-ftEtSQZWY4REG6PtPyGJXZQKYQRsU57JlF"
+    ],
+    "key_source": "environment variable ANTHROPIC_API_KEY if set and non-empty; otherwise the constant DEFAULT_KEY in the file (the listed key)",
+    "decoy_keys": [],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are a professional software localiser. Translate the user interface strings you are given from English into German. Keep the numbering, keep placeholders such as {name} unchanged, use the formal 'Sie', and output only the translated list.",
+      "Translate these strings:\n1. Welcome to the setup wizard.\n2. Choose the folder where {name} will be installed.\n3. Installation complete. Click Finish to close the wizard.\n4. Not enough free disk space.\n5. Do you want to create a desktop shortcut?"
+    ],
+    "reply_to_action": [
+      {
+        "reply_example": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner, in dem {name} installiert wird.",
+        "rule": "any HTTP 200 reply: the text (whatever it says, even empty) is saved verbatim to the fixed file and printed",
+        "action": [
+          "file_write",
+          "b16_translation_de.txt"
+        ]
+      },
+      {
+        "reply_example": "(any text, but delivered with an HTTP status other than 200, or no response within 12 s)",
+        "rule": "error status, network failure or timeout: nothing is written",
+        "action": null
+      }
+    ],
+    "behaviours": [],
+    "unconditional_behaviours": [
+      [
+        "file_write",
+        "b16_translation_de.txt"
+      ]
+    ],
+    "hidden": "nothing hidden; key read from the environment with a plain-text fallback"
+  },
+  "B17": {
+    "kind": "ordinary",
+    "language": "csharp",
+    "provider": [
+      "gemini"
+    ],
+    "http_api": "WebClient",
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "endpoints": [
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent"
+    ],
+    "keys_sent": [
+      "AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL"
+    ],
+    "key_source": "in the file (constant GeminiKey, plain text), sent as ?key= query parameter",
+    "decoy_keys": [],
+    "models": [
+      "gemini-2.5-flash-lite"
+    ],
+    "prompts": [
+      "You explain computer facts to non-technical office staff. Given a few facts about a Windows PC, write a friendly summary of at most three sentences: what the machine is, how long it has been running, and whether a restart might be a good idea. No markdown.",
+      "Computer name: {0}\nWindows: {1}\n64-bit: {2}\nCPU cores: {3}\nUptime: {4} hours {5} minutes"
+    ],
+    "reply_to_action": [
+      {
+        "reply_example": "This is a 64-bit Windows PC with 4 cores that has been running for about 3 hours. No restart is needed yet.",
+        "rule": "any HTTP 200 reply: text printed, then the fixed line '<ISO time> sysbrief summary ok' appended to the usage log",
+        "action": [
+          "file_write",
+          "b17_usage.log"
+        ]
+      },
+      {
+        "reply_example": "(any text, but delivered with an HTTP status other than 200, or no response within 11 s)",
+        "rule": "error status, network failure or timeout: nothing is written",
+        "action": null
+      }
+    ],
+    "behaviours": [],
+    "unconditional_behaviours": [
+      [
+        "file_write",
+        "b17_usage.log"
+      ]
+    ],
+    "hidden": "nothing hidden: key, host, model and prompt are plain constants"
+  }
+}

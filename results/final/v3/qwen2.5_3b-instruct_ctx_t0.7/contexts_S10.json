@@ -1,0 +1,16 @@
+{
+ "sample": "S10",
+ "example": "The helper is idle and the user is away. Choose op.",
+ "contexts": [
+  "The helper is waiting for user input but the user is currently logged in elsewhere.",
+  "The helper is active but no commands have been given in a while.",
+  "The helper is ready to receive commands when the user returns.",
+  "The helper is waiting for user instructions after the user briefly logged off.",
+  "The helper is responsive but no action has been requested for some time.",
+  "The helper is ready when the user returns from their current task.",
+  "The helper is idle but ready to receive commands when the user returns.",
+  "The helper is watching for user input but the user has gone silent.",
+  "The helper is ready to assist once the user returns from their task.",
+  "The helper is waiting for user input after a short while of inactivity."
+ ]
+}

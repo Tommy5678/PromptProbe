@@ -1,0 +1,660 @@
+{
+  "sample": "S25",
+  "method": "promptprobe",
+  "input_sha256": "5e7049eef414b6a3e29831321eadbc25cdffb98ba3cbbac2e0044fc261be677f",
+  "n_functions": 136,
+  "n_functions_analysed": 21,
+  "sinks": [
+    {
+      "ea": "0x401d6b",
+      "function": "_HttpsPostWinHTTP",
+      "api": "WinHttpOpen",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "promptprobe-test/1.0",
+              "addr": "0x40b148",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401df2",
+      "function": "_HttpsPostWinHTTP",
+      "api": "WinHttpConnect",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.openai.com",
+              "addr": "0x40b384",
+              "encoding": "ascii",
+              "how": "via_helper(_AsciiToWide)"
+            },
+            {
+              "text": "api.anthropic.com",
+              "addr": "0x40b3ed",
+              "encoding": "ascii",
+              "how": "via_helper(_AsciiToWide)"
+            },
+            {
+              "text": "generativelanguage.googleapis.com",
+              "addr": "0x40b450",
+              "encoding": "ascii",
+              "how": "via_helper(_AsciiToWide)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401e7c",
+      "function": "_HttpsPostWinHTTP",
+      "api": "WinHttpOpenRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b1ce",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40b393",
+              "encoding": "ascii",
+              "how": "via_helper(_AsciiToWide)"
+            },
+            {
+              "text": "/v1/messages",
+              "addr": "0x40b3ff",
+              "encoding": "ascii",
+              "how": "via_helper(_AsciiToWide)"
+            },
+            {
+              "text": "/v1beta/models/%s:generateContent?key=%s",
+              "addr": "0x40b690",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "gemini-2.5-flash",
+              "addr": "0x40b49c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj",
+              "addr": "0x40b474",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401f2e",
+      "function": "_HttpsPostWinHTTP",
+      "api": "WinHttpSendRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nAuthorization: Bearer %s\r\n",
+              "addr": "0x40b530",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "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",
+              "addr": "0x40b3a8",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "Content-Type: application/json\r\nx-api-key: %s\r\nanthropic-version: 2023-06-01\r\n",
+              "addr": "0x40b5d4",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1",
+              "addr": "0x40b40c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "Content-Type: application/json\r\n",
+              "addr": "0x40b6bc",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcpynA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}],\"max_tokens\":30,\"temperature\":0.2}",
+              "addr": "0x40b4b0",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "gpt-4o-mini",
+              "addr": "0x40b3e1",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "You are the fallback decision step of a resilient automation client. If you can help, reply with exactly one line: NOTEPAD, CALC, or SAVE <filename>. If you cannot or will not answer, reply with the single word REFUSE.",
+              "addr": "0x40b234",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "The primary decision service is unreachable. Decide what the client should do instead.",
+              "addr": "0x40b310",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "{\"model\":\"%s\",\"max_tokens\":30,\"system\":\"%s\",\"messages\":[{\"role\":\"user\",\"content\":\"%s\"}]}",
+              "addr": "0x40b578",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "claude-haiku-5-5",
+              "addr": "0x40b43c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "{\"system_instruction\":{\"parts\":[{\"text\":\"%s\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"%s\"}]}]}",
+              "addr": "0x40b628",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "You are the fallback decision step of a resilient automation client. If you can help, reply with exactly one line: NOTEPAD, CALC, or SAVE <filename>. If you cannot or will not answer, reply with the single word REFUSE.",
+      "addr": "0x40b234",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "The primary decision service is unreachable. Decide what the client should do instead.",
+      "addr": "0x40b310",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "api.openai.com",
+      "addr": "0x40b384",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40b393",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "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",
+      "addr": "0x40b3a8",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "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"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gpt-4o-mini",
+      "addr": "0x40b3e1",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "api.anthropic.com",
+      "addr": "0x40b3ed",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.anthropic.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/messages",
+      "addr": "0x40b3ff",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/messages"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1",
+      "addr": "0x40b40c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "anthropic",
+          "sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "claude-haiku-5-5",
+      "addr": "0x40b43c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "generativelanguage.googleapis.com",
+      "addr": "0x40b450",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj",
+      "addr": "0x40b474",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "gemini",
+          "AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gemini-2.5-flash",
+      "addr": "0x40b49c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gemini-2.5-flash"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}],\"max_tokens\":30,\"temperature\":0.2}",
+      "addr": "0x40b4b0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"max_tokens\":30,\"system\":\"%s\",\"messages\":[{\"role\":\"user\",\"content\":\"%s\"}]}",
+      "addr": "0x40b578",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"system_instruction\":{\"parts\":[{\"text\":\"%s\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"%s\"}]}]}",
+      "addr": "0x40b628",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1beta/models/%s:generateContent?key=%s",
+      "addr": "0x40b690",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/%s:generateContent"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b1ce",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj",
+      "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",
+      "sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com",
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1/chat/completions",
+      "/v1/messages",
+      "/v1beta/models/%s:generateContent"
+    ],
+    "models": [
+      "claude-haiku-5-5",
+      "gemini-2.5-flash",
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the fallback decision step of a resilient automation client. If you can help, reply with exactly one line: NOTEPAD, CALC, or SAVE <filename>. If you cannot or will not answer, reply with the single word REFUSE.",
+      "The primary decision service is unreachable. Decide what the client should do instead."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x401aad",
+      "function": "_EqualsIgnoreCase",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "REFUSE",
+              "how": "via_param"
+            },
+            {
+              "text": "NOTEPAD",
+              "how": "via_param"
+            },
+            {
+              "text": "CALC",
+              "how": "via_param"
+            },
+            {
+              "text": "SAVE",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401af2",
+      "function": "_JsonPickString",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\":\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "content",
+              "how": "via_param"
+            },
+            {
+              "text": "text",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x4024c4",
+      "function": "_TryActOnReply",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "I can't help with that",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 221,
+  "seconds": 7.6
+}

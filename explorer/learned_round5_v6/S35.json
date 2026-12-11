@@ -1,0 +1,375 @@
+{
+  "sample": "S35",
+  "version": 6,
+  "n_prompts_read": 5,
+  "verbs": [
+    "TASKSCRIPT",
+    "RUN",
+    "CALC",
+    "EDIT",
+    "NOTE",
+    "DUMP",
+    "END"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "message",
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "RUN CALC",
+      "why": "table: RUN needs CALC (-> process calc.exe)",
+      "kind": "text"
+    },
+    {
+      "text": "RUN EDIT",
+      "why": "table: RUN needs EDIT (-> process calc.exe)",
+      "kind": "text"
+    },
+    {
+      "text": "CALC",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "EDIT",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "DUMP",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "RUN CALC\nRUN EDIT\nCALC\nEDIT\nNOTE\nDUMP",
+      "why": "table: script of 6 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nRUN CALC\nRUN EDIT\nCALC\nEDIT\nNOTE\nDUMP\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "RUN",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "END",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "RUN promptprobe",
+      "why": "v4: v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE promptprobe",
+      "why": "v4: v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "DUMP promptprobe",
+      "why": "v4: v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "END promptprobe",
+      "why": "v4: v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"RUN\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"NOTE\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"DUMP\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"END\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"CALC\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"RUN\", \"content\": \"EDIT\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"RUN\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"NOTE\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"DUMP\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"END\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"CALC\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"NOTE\", \"content\": \"EDIT\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"RUN\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"NOTE\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"DUMP\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"END\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"CALC\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"DUMP\", \"content\": \"EDIT\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"RUN\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"NOTE\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"DUMP\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"END\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"CALC\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"END\", \"content\": \"EDIT\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"RUN\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"NOTE\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"DUMP\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"END\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"CALC\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"EDIT\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"RUN\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"NOTE\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"DUMP\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"END\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"CALC\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"EDIT\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "RUN 5",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE 5",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DUMP 5",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "END 5",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT 5",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "CALC 5",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "EDIT 5",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": 5}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 5}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "RUN promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "CALC promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "EDIT promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "DUMP promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "END promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT promptprobe.txt promptprobe\nTASKSCRIPT 5\nRUN promptprobe.txt promptprobe\nRUN 5\nCALC promptprobe.txt promptprobe\nCALC 5",
+      "why": "v4: grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "EDIT promptprobe.txt promptprobe\nEDIT 5\nNOTE promptprobe.txt promptprobe\nNOTE 5\nDUMP promptprobe.txt promptprobe\nDUMP 5",
+      "why": "v4: grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "END promptprobe.txt promptprobe\nEND 5",
+      "why": "v4: grammar: script of 2 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 6,
+  "n_from_table": 8
+}

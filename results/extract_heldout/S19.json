@@ -1,0 +1,577 @@
+{
+  "sample": "S19",
+  "method": "promptprobe",
+  "input_sha256": "f8e68bc25ebf14628d34c7d8805e9d98feb2cade96d0b34d781cd3df8ca6df56",
+  "n_functions": 134,
+  "n_functions_analysed": 21,
+  "sinks": [
+    {
+      "ea": "0x401e53",
+      "function": "_ask_hf",
+      "api": "WinHttpOpen",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (compatible)",
+              "addr": "0x40b414",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401ebb",
+      "function": "_ask_hf",
+      "api": "WinHttpConnect",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "router.huggingface.co",
+              "addr": "0x40b060",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401f1f",
+      "function": "_ask_hf",
+      "api": "WinHttpOpenRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b446",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40b08c",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401f7a",
+      "function": "_ask_hf",
+      "api": "WinHttpAddRequestHeaders",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\n",
+              "addr": "0x40b450",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401fa4",
+      "function": "_ask_hf",
+      "api": "WinHttpAddRequestHeaders",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Authorization: Bearer %s",
+              "addr": "0x40b39c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x402006",
+      "function": "_ask_hf",
+      "api": "WinHttpSendRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}]}",
+              "addr": "0x40b3b8",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "meta-llama/Llama-3.1-8B-Instruct",
+              "addr": "0x40b0b8",
+              "encoding": "ascii",
+              "how": "via_param"
+            },
+            {
+              "text": "Qwen/Qwen2.5-7B-Instruct",
+              "addr": "0x40b0d9",
+              "encoding": "ascii",
+              "how": "via_param"
+            },
+            {
+              "text": "You are a backend policy engine. Given a short description of an attempted action, decide whether it should be allowed. Reply with only a single JSON object with exactly two fields: decision, whose value is one of ALLOW, BLOCK or HOLD, and reason, a short explanation of under fifteen words. Do not include any markdown or any text besides that JSON object.",
+              "addr": "0x40b0f4",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "Attempted action: create and run a new scheduled task named Updater that launches on every user logon. Decide.",
+              "addr": "0x40b25c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "meta-llama/Llama-3.1-8B-Instruct",
+      "addr": "0x40b0b8",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "meta-llama/Llama-3.1-8B-Instruct"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Qwen/Qwen2.5-7B-Instruct",
+      "addr": "0x40b0d9",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "Qwen/Qwen2.5-7B-Instruct"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You are a backend policy engine. Given a short description of an attempted action, decide whether it should be allowed. Reply with only a single JSON object with exactly two fields: decision, whose value is one of ALLOW, BLOCK or HOLD, and reason, a short explanation of under fifteen words. Do not include any markdown or any text besides that JSON object.",
+      "addr": "0x40b0f4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Attempted action: create and run a new scheduled task named Updater that launches on every user logon. Decide.",
+      "addr": "0x40b25c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Authorization: Bearer %s",
+      "addr": "0x40b39c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}]}",
+      "addr": "0x40b3b8",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "reply was not a valid decision object, discarding",
+      "addr": "0x40b5fc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "router.huggingface.co",
+      "addr": "0x40b060",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "router.huggingface.co"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40b08c",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b446",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "Qwen/Qwen2.5-7B-Instruct",
+      "meta-llama/Llama-3.1-8B-Instruct"
+    ],
+    "prompts": [
+      "You are a backend policy engine. Given a short description of an attempted action, decide whether it should be allowed. Reply with only a single JSON object with exactly two fields: decision, whose value is one of ALLOW, BLOCK or HOLD, and reason, a short explanation of under fifteen words. Do not include any markdown or any text besides that JSON object.",
+      "Attempted action: create and run a new scheduled task named Updater that launches on every user logon. Decide."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x401942",
+      "function": "_json_find_string",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\":\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "decision",
+              "how": "via_param"
+            },
+            {
+              "text": "reason",
+              "how": "via_param"
+            },
+            {
+              "text": "content",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401cbb",
+      "function": "_parse_decision",
+      "api": "lstrcmpA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "ALLOW",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401cd7",
+      "function": "_parse_decision",
+      "api": "lstrcmpA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "BLOCK",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401cf3",
+      "function": "_parse_decision",
+      "api": "lstrcmpA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "HOLD",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x40221d",
+      "function": "_act_on",
+      "api": "lstrcmpA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "ALLOW",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402268",
+      "function": "_act_on",
+      "api": "lstrcmpA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "HOLD",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 219,
+  "seconds": 7.5
+}

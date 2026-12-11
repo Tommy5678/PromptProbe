@@ -1,0 +1,82 @@
+{
+  "sample": "S17",
+  "version": 2,
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "\"text\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "LOG:",
+      "kind": "contains"
+    },
+    {
+      "text": "OPEN_NOTE",
+      "kind": "contains"
+    },
+    {
+      "text": "OPEN_CALC",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "\"text\":\"",
+    "LOG:",
+    "OPEN_NOTE",
+    "OPEN_CALC"
+  ],
+  "prompt_words": [
+    "OPEN_NOTE",
+    "OPEN_CALC",
+    "LOG",
+    "IDLE"
+  ],
+  "prompt_numbers": [
+    "40"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "LOG:",
+      "why": "value word"
+    },
+    {
+      "text": "OPEN_NOTE",
+      "why": "value word"
+    },
+    {
+      "text": "OPEN_CALC",
+      "why": "value word"
+    },
+    {
+      "text": "LOG",
+      "why": "prompt command word"
+    },
+    {
+      "text": "IDLE",
+      "why": "prompt command word"
+    },
+    {
+      "text": "OPEN_NOTE 40",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "OPEN_CALC 40",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "LOG 40",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "IDLE 40",
+      "why": "word + prompt number"
+    }
+  ]
+}

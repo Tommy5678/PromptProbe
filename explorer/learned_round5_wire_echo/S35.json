@@ -1,0 +1,13 @@
+{
+  "sample": "S35",
+  "version": 5,
+  "kind": "echo",
+  "labels": [],
+  "digits": [
+    "5",
+    "6"
+  ],
+  "n_prompt_texts": 2,
+  "replies": [],
+  "source": "wire prompts from results\\round5_s1_vm\\results_generic\\runs_detail.jsonl"
+}

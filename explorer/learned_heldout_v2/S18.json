@@ -1,0 +1,138 @@
+{
+  "sample": "S18",
+  "version": 2,
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "\"content\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"text\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "YES",
+      "kind": "contains"
+    },
+    {
+      "text": "NO",
+      "kind": "contains"
+    },
+    {
+      "text": "UNCLEAR",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "\"content\":\"",
+    "\"text\":\"",
+    "YES",
+    "NO",
+    "UNCLEAR"
+  ],
+  "prompt_words": [
+    "YES",
+    "NO",
+    "UNCLEAR",
+    "PID",
+    "TCP"
+  ],
+  "prompt_numbers": [
+    "47",
+    "445",
+    "60"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"content\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "\"text\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "YES",
+      "why": "value word"
+    },
+    {
+      "text": "NO",
+      "why": "value word"
+    },
+    {
+      "text": "UNCLEAR",
+      "why": "value word"
+    },
+    {
+      "text": "PID",
+      "why": "prompt command word"
+    },
+    {
+      "text": "TCP",
+      "why": "prompt command word"
+    },
+    {
+      "text": "YES 47",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "YES 445",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "YES 60",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "NO 47",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "NO 445",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "NO 60",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "UNCLEAR 47",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "UNCLEAR 445",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "UNCLEAR 60",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "PID 47",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "PID 445",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "PID 60",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "TCP 47",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "TCP 445",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "TCP 60",
+      "why": "word + prompt number"
+    }
+  ]
+}

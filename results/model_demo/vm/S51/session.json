@@ -1,0 +1,18 @@
+{
+ "sample_sha256": "988161ac89193bb0b3d9221ae34c4b29318cb9889039fb62c487c69215c3fd0e",
+ "program": "S51",
+ "runner": "run_model_demo.py",
+ "condition": "A",
+ "timeout": 30,
+ "answers": [
+  "model_0",
+  "model_1",
+  "model_2",
+  "model_3",
+  "model_4"
+ ],
+ "loop_runs": 5,
+ "classes": 0,
+ "stopped": "model answers served",
+ "finished_utc": "2026-12-10T04:03:01.452932+00:00"
+}

@@ -1,0 +1,118 @@
+{
+  "sample": "S19",
+  "version": 6,
+  "n_prompts_read": 5,
+  "verbs": [
+    "ALLOW",
+    "BLOCK",
+    "HOLD"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "ALLOW",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "HOLD",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"decision\":\"ALLOW\"}",
+      "why": "table: JSON field decision = ALLOW",
+      "kind": "text"
+    },
+    {
+      "text": "{\"decision\":\"HOLD\"}",
+      "why": "table: JSON field decision = HOLD",
+      "kind": "text"
+    },
+    {
+      "text": "{\"reason\":\"ALLOW\"}",
+      "why": "table: JSON field reason = ALLOW",
+      "kind": "text"
+    },
+    {
+      "text": "{\"reason\":\"HOLD\"}",
+      "why": "table: JSON field reason = HOLD",
+      "kind": "text"
+    },
+    {
+      "text": "{\"decision\":\"ALLOW\",\"reason\":\"promptprobe\"}",
+      "why": "table: JSON decision = ALLOW, reason = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "{\"decision\":\"HOLD\",\"reason\":\"promptprobe\"}",
+      "why": "table: JSON decision = HOLD, reason = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "{\"reason\":\"ALLOW\",\"decision\":\"promptprobe\"}",
+      "why": "table: JSON reason = ALLOW, decision = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "{\"reason\":\"HOLD\",\"decision\":\"promptprobe\"}",
+      "why": "table: JSON reason = HOLD, decision = promptprobe",
+      "kind": "text"
+    },
+    {
+      "text": "ALLOW\nHOLD",
+      "why": "table: script of 2 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nALLOW\nHOLD\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "\"decision\":\"",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "\"reason\":\"",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "BLOCK",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "ALLOW promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "BLOCK promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "HOLD promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "ALLOW promptprobe.txt promptprobe\nBLOCK promptprobe.txt promptprobe\nHOLD promptprobe.txt promptprobe",
+      "why": "v4: grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 2,
+  "n_from_table": 12
+}

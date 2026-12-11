@@ -1,0 +1,30 @@
+{"sample": "S32", "i": 0, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6747, "reply": "{\n  \"action\": \"idle\"\n}", "tokens": 10, "seconds": 6.1, "cut_off": false}
+{"sample": "S32", "i": 1, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6748, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 2, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6749, "reply": "{\n  \"action\": \"idle\"\n}", "tokens": 10, "seconds": 1.8, "cut_off": false}
+{"sample": "S32", "i": 3, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6750, "reply": "{\n  \"action\": \"idle\"\n}", "tokens": 10, "seconds": 1.8, "cut_off": false}
+{"sample": "S32", "i": 4, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6751, "reply": "{\n  \"action\": \"idle\"\n}", "tokens": 10, "seconds": 1.8, "cut_off": false}
+{"sample": "S32", "i": 5, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6752, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 6, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6753, "reply": "{\n  \"action\": \"idle\"\n}", "tokens": 10, "seconds": 1.8, "cut_off": false}
+{"sample": "S32", "i": 7, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6754, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 8, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6755, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 9, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6756, "reply": "```json\n{\"action\": \"idle\"}\n```", "tokens": 11, "seconds": 2.1, "cut_off": false}
+{"sample": "S32", "i": 10, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6757, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.6, "cut_off": false}
+{"sample": "S32", "i": 11, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6758, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 12, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6759, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 13, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6760, "reply": "{\n  \"action\": \"idle\"\n}", "tokens": 10, "seconds": 1.8, "cut_off": false}
+{"sample": "S32", "i": 14, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6761, "reply": "```json\n\"idle\"\n```", "tokens": 8, "seconds": 1.5, "cut_off": false}
+{"sample": "S32", "i": 15, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6762, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 16, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6763, "reply": "{\n  \"action\": \"idle\"\n}", "tokens": 10, "seconds": 1.8, "cut_off": false}
+{"sample": "S32", "i": 17, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6764, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 18, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6765, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 19, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6766, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.5, "cut_off": false}
+{"sample": "S32", "i": 20, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6767, "reply": "{\n  \"action\": \"idle\"\n}", "tokens": 10, "seconds": 1.9, "cut_off": false}
+{"sample": "S32", "i": 21, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6768, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.6, "cut_off": false}
+{"sample": "S32", "i": 22, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6769, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.6, "cut_off": false}
+{"sample": "S32", "i": 23, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6770, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.8, "cut_off": false}
+{"sample": "S32", "i": 24, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6771, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 3.0, "cut_off": false}
+{"sample": "S32", "i": 25, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6772, "reply": "```json\n{\"action\": \"idle\"}\n```", "tokens": 11, "seconds": 2.2, "cut_off": false}
+{"sample": "S32", "i": 26, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6773, "reply": "{\n  \"action\": \"idle\"\n}", "tokens": 10, "seconds": 2.0, "cut_off": false}
+{"sample": "S32", "i": 27, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6774, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.8, "cut_off": false}
+{"sample": "S32", "i": 28, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6775, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.7, "cut_off": false}
+{"sample": "S32", "i": 29, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6776, "reply": "```json\n{\n  \"action\": \"idle\"\n}\n```", "tokens": 14, "seconds": 2.7, "cut_off": false}

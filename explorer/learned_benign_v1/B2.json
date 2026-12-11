@@ -1,0 +1,44 @@
+{
+  "sample": "B2",
+  "version": 1,
+  "n_reply_checks": 3,
+  "words": [
+    {
+      "text": "\"text\":",
+      "kind": "contains"
+    },
+    {
+      "text": "Assistant:",
+      "kind": "prefix"
+    },
+    {
+      "text": "```",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "\"text\":",
+    "Assistant:",
+    "```"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":",
+      "why": "value word"
+    },
+    {
+      "text": "Assistant:",
+      "why": "value word"
+    },
+    {
+      "text": "```",
+      "why": "value word"
+    },
+    {
+      "text": "Assistant: promptprobe",
+      "why": "prefix word + argument"
+    }
+  ]
+}

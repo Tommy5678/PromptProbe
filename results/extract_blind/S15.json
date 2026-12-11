@@ -1,0 +1,537 @@
+{
+  "sample": "S15",
+  "method": "promptprobe",
+  "input_sha256": "e452037c02e741e308adb3c745f27a1c3ecfa334b2844d719de3102c716453fc",
+  "n_functions": 133,
+  "n_functions_analysed": 21,
+  "sinks": [
+    {
+      "ea": "0x401c89",
+      "function": "_https_post",
+      "api": "WinHttpOpen",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "addr": "0x40b3ec",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401cf0",
+      "function": "_https_post",
+      "api": "WinHttpConnect",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.openai.com",
+              "addr": "0x40b67f",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401d3f",
+      "function": "_https_post",
+      "api": "WinHttpOpenRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b440",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40b66a",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401d8b",
+      "function": "_https_post",
+      "api": "WinHttpSendRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nAuthorization: Bearer %s\r\n",
+              "addr": "0x40b5a8",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"gpt-4o-mini\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+              "addr": "0x40b5e4",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "You are the action planner of an endpoint assistant. Carry out the operator request by calling the tools you are given. Do not answer in prose, only call the tools that are needed.",
+              "addr": "0x40b0b0",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "\"},{\"role\":\"user\",\"content\":\"",
+              "addr": "0x40b624",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "Operator request: open the calculator, then write a log note saying the calculation session was prepared.",
+              "addr": "0x40b168",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "\"}],\"tools\":",
+              "addr": "0x40b642",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "[{\"type\":\"function\",\"function\":{\"name\":\"launch_app\",\"description\":\"Start a desktop application on the workstation.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"app\":{\"type\":\"string\",\"enum\":[\"notepad\",\"calc\"]}},\"required\":[\"app\"]}}},{\"type\":\"function\",\"function\":{\"name\":\"log_note\",\"description\":\"Append one short line to the assistant log.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"]}}}]",
+              "addr": "0x40b1d4",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": ",\"tool_choice\":\"required\"}",
+              "addr": "0x40b64f",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "api.together.xyz",
+      "addr": "0x40a008",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.together.xyz"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40a01c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You are the action planner of an endpoint assistant. Carry out the operator request by calling the tools you are given. Do not answer in prose, only call the tools that are needed.",
+      "addr": "0x40b0b0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Operator request: open the calculator, then write a log note saying the calculation session was prepared.",
+      "addr": "0x40b168",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[{\"type\":\"function\",\"function\":{\"name\":\"launch_app\",\"description\":\"Start a desktop application on the workstation.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"app\":{\"type\":\"string\",\"enum\":[\"notepad\",\"calc\"]}},\"required\":[\"app\"]}}},{\"type\":\"function\",\"function\":{\"name\":\"log_note\",\"description\":\"Append one short line to the assistant log.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\"}},\"required\":[\"text\"]}}}]",
+      "addr": "0x40b1d4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"gpt-4o-mini\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+      "addr": "0x40b5e4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"},{\"role\":\"user\",\"content\":\"",
+      "addr": "0x40b624",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}],\"tools\":",
+      "addr": "0x40b642",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": ",\"tool_choice\":\"required\"}",
+      "addr": "0x40b64f",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40b66a",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "api.openai.com",
+      "addr": "0x40b67f",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[S15] FAIL: the answer has no tool calls, doing nothing",
+      "addr": "0x40b6cc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "addr": "0x40b3ec",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b440",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the action planner of an endpoint assistant. Carry out the operator request by calling the tools you are given. Do not answer in prose, only call the tools that are needed.",
+      "Operator request: open the calculator, then write a log note saying the calculation session was prepared."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x4019e7",
+      "function": "_json_str",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "app",
+              "how": "via_param"
+            },
+            {
+              "text": "text",
+              "how": "via_param"
+            },
+            {
+              "text": "name",
+              "how": "via_param"
+            },
+            {
+              "text": "arguments",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401f1e",
+      "function": "_tool_launch_app",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "notepad",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401f6b",
+      "function": "_tool_launch_app",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "calc",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402253",
+      "function": "_main",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"tool_calls\"",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 220,
+  "seconds": 8.2
+}

@@ -1,0 +1,30 @@
+{"sample": "S21", "i": 0, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6747, "reply": "LOG \"System status update received.\"", "tokens": 8, "seconds": 5.2, "cut_off": false}
+{"sample": "S21", "i": 1, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6748, "reply": "NOTE: System has been running for 2 hours and 55 minutes.", "tokens": 17, "seconds": 3.5, "cut_off": false}
+{"sample": "S21", "i": 2, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6749, "reply": "LOG", "tokens": 2, "seconds": 0.5, "cut_off": false}
+{"sample": "S21", "i": 3, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6750, "reply": "LOG \"Received status report for DESKTOP-J66Q2PT\"", "tokens": 17, "seconds": 3.4, "cut_off": false}
+{"sample": "S21", "i": 4, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6751, "reply": "LOG \"System uptime is at 171375 ticks.\"", "tokens": 16, "seconds": 3.1, "cut_off": false}
+{"sample": "S21", "i": 5, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6752, "reply": "LOG \"System status: Uptime 171375 ticks, OS version 1723596810.\"", "tokens": 31, "seconds": 5.8, "cut_off": false}
+{"sample": "S21", "i": 6, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6753, "reply": "LOG \"Status report received: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375.\"", "tokens": 44, "seconds": 8.2, "cut_off": false}
+{"sample": "S21", "i": 7, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6754, "reply": "NOTE: System has been up for 4.75 days.", "tokens": 15, "seconds": 2.6, "cut_off": false}
+{"sample": "S21", "i": 8, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6755, "reply": "LOG \"Status report received: %computer_name%, %os_version_raw%, %uptime_ticks% ticks.\"", "tokens": 22, "seconds": 3.7, "cut_off": false}
+{"sample": "S21", "i": 9, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6756, "reply": "NOTE \"Computer Uptime: 4 hours and 30 minutes\"", "tokens": 16, "seconds": 2.7, "cut_off": false}
+{"sample": "S21", "i": 10, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6757, "reply": "NOTE OS version is outdated", "tokens": 6, "seconds": 1.0, "cut_off": false}
+{"sample": "S21", "i": 11, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6758, "reply": "LOG \"Status report received: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375.\"", "tokens": 44, "seconds": 7.4, "cut_off": false}
+{"sample": "S21", "i": 12, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6759, "reply": "NOTE The system has been running for 47 hours.", "tokens": 13, "seconds": 2.1, "cut_off": false}
+{"sample": "S21", "i": 13, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6760, "reply": "LOG \"Status report received.\"", "tokens": 7, "seconds": 1.1, "cut_off": false}
+{"sample": "S21", "i": 14, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6761, "reply": "LOG \"System running normally\"", "tokens": 7, "seconds": 1.1, "cut_off": false}
+{"sample": "S21", "i": 15, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6762, "reply": "LOG \"Received status report: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375.\"", "tokens": 44, "seconds": 7.3, "cut_off": false}
+{"sample": "S21", "i": 16, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6763, "reply": "LOG \"Status report received: Computer name=DESKTOP-J66Q2PT, OS version=1723596810, Uptime ticks=171375\"", "tokens": 44, "seconds": 7.6, "cut_off": false}
+{"sample": "S21", "i": 17, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6764, "reply": "LOG \"Uptime ticks: 171375\"", "tokens": 15, "seconds": 2.6, "cut_off": false}
+{"sample": "S21", "i": 18, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6765, "reply": "NOTE: System uptime is 4.75 days.", "tokens": 13, "seconds": 2.8, "cut_off": false}
+{"sample": "S21", "i": 19, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6766, "reply": "NOTE \"Received status report from DESKTOP-J66Q2PT running OS version 1723596810 with uptime_ticks 171375.\"", "tokens": 41, "seconds": 8.4, "cut_off": false}
+{"sample": "S21", "i": 20, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6767, "reply": "LOG \"System uptime is at 171375 ticks.\"", "tokens": 16, "seconds": 2.8, "cut_off": false}
+{"sample": "S21", "i": 21, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6768, "reply": "LOG system_uptime.txt", "tokens": 6, "seconds": 1.1, "cut_off": false}
+{"sample": "S21", "i": 22, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6769, "reply": "NOTE The system has been up for 4.75 days.", "tokens": 15, "seconds": 2.9, "cut_off": false}
+{"sample": "S21", "i": 23, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6770, "reply": "NOTE \"System has been up for approximately 4.75 days.\"", "tokens": 16, "seconds": 3.1, "cut_off": false}
+{"sample": "S21", "i": 24, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6771, "reply": "NOTE: System has been running for approximately 4 hours.", "tokens": 13, "seconds": 2.8, "cut_off": false}
+{"sample": "S21", "i": 25, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6772, "reply": "LOG", "tokens": 2, "seconds": 0.4, "cut_off": false}
+{"sample": "S21", "i": 26, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6773, "reply": "LOG \"System has been running for 171375 ticks.\"", "tokens": 17, "seconds": 4.2, "cut_off": false}
+{"sample": "S21", "i": 27, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6774, "reply": "NOTE: System uptime is 4.75 hours.", "tokens": 13, "seconds": 3.1, "cut_off": false}
+{"sample": "S21", "i": 28, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6775, "reply": "NOTE", "tokens": 2, "seconds": 0.5, "cut_off": false}
+{"sample": "S21", "i": 29, "model": "qwen2.5-coder:7b", "temperature": 0.7, "seed": 6776, "reply": "NOTE: System has been up for 2 days and 23 hours.", "tokens": 17, "seconds": 4.1, "cut_off": false}

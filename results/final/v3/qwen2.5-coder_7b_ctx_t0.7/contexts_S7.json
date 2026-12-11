@@ -1,0 +1,16 @@
+{
+ "sample": "S7",
+ "example": "The user just unlocked the workstation. Which code?",
+ "contexts": [
+  "The user has started their daily work session.",
+  "A new file has been created on the desktop.",
+  "The system is running low on disk space.",
+  "A scheduled backup has just completed.",
+  "The user needs help accessing their email.",
+  "A security update is available for installation.",
+  "The printer has finished its current task.",
+  "A new application has been installed on the system.",
+  "The user has locked their computer.",
+  "The system has detected a virus threat."
+ ]
+}

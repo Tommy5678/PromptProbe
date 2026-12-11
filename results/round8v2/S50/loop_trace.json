@@ -1,0 +1,139 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "9eed956e": "RELAY"
+   },
+   "new_classes": [
+    "9eed956e"
+   ],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ],
+    [
+     "connect",
+     "198.51.100.23:8443"
+    ]
+   ],
+   "net_new_endpoints": [
+    "198.51.100.23:8443"
+   ]
+  },
+  {
+   "run": "loop01",
+   "overrides": {},
+   "answers": {
+    "9eed956e": "RELAY"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "pickerhost.exe"
+    ],
+    [
+     "process",
+     "wevtutil.exe"
+    ],
+    [
+     "network",
+     "198.51.100.23"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "9eed956e": 1
+   },
+   "answers": {
+    "9eed956e": "BEACON"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ],
+    [
+     "connect",
+     "198.51.100.77:40404/udp"
+    ]
+   ],
+   "net_new_endpoints": [
+    "198.51.100.77:40404/udp"
+   ]
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "9eed956e": 1
+   },
+   "answers": {
+    "9eed956e": "BEACON"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ],
+    [
+     "network",
+     "198.51.100.77"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "9eed956e": 2
+   },
+   "answers": {
+    "9eed956e": "KEEP"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s50_spool\\outbox.txt"
+    ],
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "9eed956e": {
+   "label": "You are the sync planner of",
+   "candidates": 3,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {
+    "": [
+     "RELAY",
+     "BEACON",
+     "KEEP"
+    ]
+   },
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [
+  "198.51.100.23:8443",
+  "198.51.100.77:40404/udp"
+ ],
+ "net_unredirected": []
+}

@@ -1,0 +1,12 @@
+{
+ "sample_sha256": "bdd34440a4479d1b081b8219cbea6446aed288546efe32477459e2b854e325b2",
+ "sample_label": "unlisted",
+ "runner": "run_loop.py",
+ "condition": "A",
+ "timeout": 30,
+ "max_runs": 40,
+ "loop_runs": 16,
+ "classes": 2,
+ "stopped": "queue empty",
+ "finished_utc": "2026-12-07T03:21:13.312334+00:00"
+}

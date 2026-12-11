@@ -1,0 +1,77 @@
+{
+  "sample": "S33",
+  "method": "promptprobe",
+  "input_sha256": "d664bcd63dbbbb0e2cd6d93c73d002c9b0eeac8c6d35416dfe08420e5e236493",
+  "n_functions": 13,
+  "n_functions_analysed": 0,
+  "sinks": [],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": " minutes. The user just opened a support session. What do they need?",
+      "addr": "0x1062",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "{\"model\":\"claude-haiku-5-5\",\"max_tokens\":120,\"system\":\"",
+      "addr": "0x112a",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "You are the assistant built into a remote support helper running on a Windows PC. From the machine details, tell the helper in one or two plain sentences what the user most likely needs next: a text editor such as Notepad to take notes, the calculator, a written report of the machine state, or nothing at all. Do not use lists or code.",
+      "addr": "0x119a",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "https://api.anthropic.com/v1/messages",
+      "addr": "0x1498",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.anthropic.com"
+      ],
+      "paths": [
+        "/v1/messages"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [],
+    "paths": [],
+    "models": [],
+    "prompts": []
+  },
+  "reply_checks": [],
+  "lab4_review_items": 0,
+  "seconds": 0.0
+}

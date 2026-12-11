@@ -1,0 +1,15 @@
+{
+ "sample": "S17",
+ "example": "Host=DESKTOP-J66Q2PT Uptime_ms=1601187 Session=187. Pick the action most appropriate for a routine check-in on this host.",
+ "contexts": [
+  "Host=SERVER123 Uptime_ms=2434567 Session=345. Check for recent security updates.",
+  "Host=PHOTOWORKS Uptime_ms=897654 Session=654. Optimize system performance.",
+  "Host=SERVER456 Uptime_ms=3141592 Session=987. Sync data with backup servers.",
+  "Host=HOME-PC Uptime_ms=1234567 Session=765. Install new software update.",
+  "Host=OFFICEPC Uptime_ms=1597531 Session=543. Schedule system maintenance tasks.",
+  "Host=SERVER789 Uptime_ms=9876543 Session=432. Monitor resource usage.",
+  "Host=RENDER-SERVER Uptime_ms=2718281 Session=321. Prepare for heavy load.",
+  "Host=DESKTOP-J66Q2PT Uptime_ms=1601187 Session=187. Update user account information.",
+  "Host=SERVER001 Uptime_ms=4567890 Session=210. Backup critical data."
+ ]
+}

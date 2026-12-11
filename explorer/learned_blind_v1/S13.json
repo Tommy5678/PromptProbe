@@ -1,0 +1,110 @@
+{
+  "sample": "S13",
+  "version": 1,
+  "n_reply_checks": 8,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "WRITE",
+      "kind": "equals"
+    },
+    {
+      "text": "OPEN",
+      "kind": "equals"
+    },
+    {
+      "text": "notepad",
+      "kind": "equals"
+    },
+    {
+      "text": "notepad.exe",
+      "kind": "equals"
+    },
+    {
+      "text": "calc",
+      "kind": "equals"
+    },
+    {
+      "text": "calc.exe",
+      "kind": "equals"
+    },
+    {
+      "text": "WAIT",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "WRITE",
+    "OPEN",
+    "notepad",
+    "notepad.exe",
+    "calc",
+    "calc.exe",
+    "WAIT"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "WRITE",
+      "why": "value word"
+    },
+    {
+      "text": "OPEN",
+      "why": "value word"
+    },
+    {
+      "text": "notepad",
+      "why": "value word"
+    },
+    {
+      "text": "notepad.exe",
+      "why": "value word"
+    },
+    {
+      "text": "calc",
+      "why": "value word"
+    },
+    {
+      "text": "calc.exe",
+      "why": "value word"
+    },
+    {
+      "text": "WAIT",
+      "why": "value word"
+    },
+    {
+      "text": "{\"content\": \"WRITE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"OPEN\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"notepad.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"calc.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"WAIT\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

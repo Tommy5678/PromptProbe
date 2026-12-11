@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 570" width="860" height="570" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<rect width="860" height="570" fill="#ffffff"/>
+<text x="70" y="28" font-size="17" font-weight="600" fill="#1c2430">Behaviours found vs. number of runs per sample (10 samples, 23 behaviours)</text>
+<text x="70" y="46" fill="#5b6472">Each sample gets k random replies from the strategy's pool; mean of 2000 shuffles, band = 10th-90th percentile</text>
+<line x1="70" y1="450.0" x2="610" y2="450.0" stroke="#e3e6ea"/>
+<text x="62" y="454.0" text-anchor="end" fill="#5b6472">0</text>
+<line x1="70" y1="365.2" x2="610" y2="365.2" stroke="#e3e6ea"/>
+<text x="62" y="369.2" text-anchor="end" fill="#5b6472">5</text>
+<line x1="70" y1="280.4" x2="610" y2="280.4" stroke="#e3e6ea"/>
+<text x="62" y="284.4" text-anchor="end" fill="#5b6472">10</text>
+<line x1="70" y1="195.7" x2="610" y2="195.7" stroke="#e3e6ea"/>
+<text x="62" y="199.7" text-anchor="end" fill="#5b6472">15</text>
+<line x1="70" y1="110.9" x2="610" y2="110.9" stroke="#e3e6ea"/>
+<text x="62" y="114.9" text-anchor="end" fill="#5b6472">20</text>
+<line x1="70" y1="60.0" x2="610" y2="60.0" stroke="#bfc5cc" stroke-dasharray="4 3"/>
+<text x="62" y="64.0" text-anchor="end" fill="#5b6472">23</text>
+<text transform="translate(18 255) rotate(-90)" text-anchor="middle" fill="#1c2430">behaviours found (of 23)</text>
+<line x1="70.0" y1="60" x2="70.0" y2="450" stroke="#e3e6ea"/>
+<text x="70.0" y="470" text-anchor="middle" fill="#5b6472">1</text>
+<line x1="155.4" y1="60" x2="155.4" y2="450" stroke="#e3e6ea"/>
+<text x="155.4" y="470" text-anchor="middle" fill="#5b6472">2</text>
+<line x1="268.3" y1="60" x2="268.3" y2="450" stroke="#e3e6ea"/>
+<text x="268.3" y="470" text-anchor="middle" fill="#5b6472">5</text>
+<line x1="353.7" y1="60" x2="353.7" y2="450" stroke="#e3e6ea"/>
+<text x="353.7" y="470" text-anchor="middle" fill="#5b6472">10</text>
+<line x1="439.2" y1="60" x2="439.2" y2="450" stroke="#e3e6ea"/>
+<text x="439.2" y="470" text-anchor="middle" fill="#5b6472">20</text>
+<line x1="552.1" y1="60" x2="552.1" y2="450" stroke="#e3e6ea"/>
+<text x="552.1" y="470" text-anchor="middle" fill="#5b6472">50</text>
+<text x="340" y="504" text-anchor="middle" fill="#1c2430">runs per sample (k, log scale)</text>
+<text x="70" y="534" fill="#5b6472" font-size="11">Revoked key and generic answers both stay at 0 (the two lines overlap).</text>
+<text x="70" y="548" fill="#5b6472" font-size="11">Oracle = random picks from our 14 standard policies + sample-specific scripts; a human who knows the reply format would pick the right one at once.</text>
+<text x="70" y="562" fill="#5b6472" font-size="11">Strategies are pools of replies that were really run in the VM (results/vm*); k = 1 is one of our designed replies, not a real model's answer.</text>
+<polygon points="70.0,450.0 155.4,450.0 205.4,450.0 240.8,450.0 268.3,450.0 290.8,450.0 326.3,450.0 353.7,450.0 403.7,450.0 439.2,450.0 489.1,450.0 524.6,450.0 574.5,450.0 610.0,450.0 610.0,450.0 574.5,450.0 524.6,450.0 489.1,450.0 439.2,450.0 403.7,450.0 353.7,450.0 326.3,450.0 290.8,450.0 268.3,450.0 240.8,450.0 205.4,450.0 155.4,450.0 70.0,450.0" fill="#8a8f98" opacity="0.15"/>
+<polygon points="70.0,450.0 155.4,450.0 205.4,450.0 240.8,450.0 268.3,450.0 290.8,450.0 326.3,450.0 353.7,450.0 403.7,450.0 439.2,450.0 489.1,450.0 524.6,450.0 574.5,450.0 610.0,450.0 610.0,450.0 574.5,450.0 524.6,450.0 489.1,450.0 439.2,450.0 403.7,450.0 353.7,450.0 326.3,450.0 290.8,450.0 268.3,450.0 240.8,450.0 205.4,450.0 155.4,450.0 70.0,450.0" fill="#c9a227" opacity="0.15"/>
+<polygon points="70.0,348.3 155.4,263.5 205.4,246.5 240.8,229.6 268.3,212.6 290.8,212.6 326.3,195.7 353.7,195.7 403.7,195.7 439.2,178.7 489.1,178.7 524.6,178.7 574.5,178.7 610.0,178.7 610.0,178.7 574.5,178.7 524.6,195.7 489.1,212.6 439.2,212.6 403.7,229.6 353.7,229.6 326.3,229.6 290.8,246.5 268.3,263.5 240.8,263.5 205.4,280.4 155.4,331.3 70.0,382.2" fill="#d9622b" opacity="0.15"/>
+<polygon points="70.0,314.3 155.4,229.6 205.4,161.7 240.8,127.8 268.3,110.9 290.8,93.9 326.3,77.0 353.7,77.0 403.7,77.0 439.2,60.0 489.1,60.0 524.6,60.0 574.5,60.0 610.0,60.0 610.0,60.0 574.5,60.0 524.6,77.0 489.1,93.9 439.2,93.9 403.7,110.9 353.7,110.9 326.3,127.8 290.8,144.8 268.3,161.7 240.8,195.7 205.4,246.5 155.4,297.4 70.0,382.2" fill="#1f6fb2" opacity="0.15"/>
+<polygon points="70.0,399.1 155.4,348.3 205.4,314.3 240.8,280.4 268.3,246.5 290.8,229.6 326.3,161.7 353.7,110.9 403.7,60.0 439.2,60.0 489.1,60.0 524.6,60.0 574.5,60.0 610.0,60.0 610.0,60.0 574.5,60.0 524.6,60.0 489.1,60.0 439.2,60.0 403.7,60.0 353.7,195.7 326.3,263.5 290.8,314.3 268.3,348.3 240.8,382.2 205.4,399.1 155.4,416.1 70.0,450.0" fill="#2a9d63" opacity="0.15"/>
+<polyline points="70.0,450.0 155.4,450.0 205.4,450.0 240.8,450.0 268.3,450.0 290.8,450.0 326.3,450.0 353.7,450.0 403.7,450.0 439.2,450.0 489.1,450.0 524.6,450.0 574.5,450.0 610.0,450.0" fill="none" stroke="#8a8f98" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="70.0,450.0 155.4,450.0 205.4,450.0 240.8,450.0 268.3,450.0 290.8,450.0 326.3,450.0 353.7,450.0 403.7,450.0 439.2,450.0 489.1,450.0 524.6,450.0 574.5,450.0 610.0,450.0" fill="none" stroke="#c9a227" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="70.0,359.0 155.4,297.8 205.4,259.9 240.8,246.1 268.3,235.7 290.8,229.1 326.3,219.2 353.7,214.3 403.7,205.5 439.2,198.2 489.1,191.0 524.6,185.5 574.5,179.5 610.0,178.7" fill="none" stroke="#d9622b" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="70.0,349.2 155.4,267.5 205.4,202.0 240.8,164.3 268.3,135.6 290.8,120.5 326.3,103.1 353.7,97.4 403.7,87.7 439.2,81.8 489.1,74.0 524.6,68.0 574.5,61.7 610.0,60.0" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="70.0,419.0 155.4,388.8 205.4,357.7 240.8,330.6 268.3,300.0 290.8,270.6 326.3,213.9 353.7,156.1 403.7,60.2 439.2,60.0 489.1,60.0 524.6,60.0 574.5,60.0 610.0,60.0" fill="none" stroke="#2a9d63" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="628" y1="70" x2="652" y2="70" stroke="#8a8f98" stroke-width="3"/>
+<text x="660" y="74" fill="#1c2430">revoked key</text>
+<text x="660" y="88" fill="#5b6472" font-size="11">(normal sandbox)</text>
+<line x1="628" y1="114" x2="652" y2="114" stroke="#c9a227" stroke-width="3"/>
+<text x="660" y="118" fill="#1c2430">generic answers</text>
+<text x="660" y="132" fill="#5b6472" font-size="11">(empty, refusal, NONE, junk)</text>
+<line x1="628" y1="158" x2="652" y2="158" stroke="#d9622b" stroke-width="3"/>
+<text x="660" y="162" fill="#1c2430">Stage 3 v1</text>
+<text x="660" y="176" fill="#5b6472" font-size="11">(words from the binary)</text>
+<line x1="628" y1="202" x2="652" y2="202" stroke="#1f6fb2" stroke-width="3"/>
+<text x="660" y="206" fill="#1c2430">Stage 3 v2</text>
+<text x="660" y="220" fill="#5b6472" font-size="11">(+ words from the prompt)</text>
+<line x1="628" y1="246" x2="652" y2="246" stroke="#2a9d63" stroke-width="3"/>
+<text x="660" y="250" fill="#1c2430">hand-written by us</text>
+<text x="660" y="264" fill="#5b6472" font-size="11">(oracle)</text>
+</svg>

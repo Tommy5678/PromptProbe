@@ -1,0 +1,22 @@
+{
+  "sample": "S34",
+  "file": "bin/S34.ps1",
+  "method": "strings",
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1beta/models/$($Model):generateContent"
+    ],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You are the planning component of taskpilot, a helper that prepares a Windows desktop for the user.",
+      "Answer only with 1 to 5 lines of PowerShell and nothing else: no comments, no explanations, no code fences."
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "sample": "S4",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3\\qwen2.5-coder_7b_t1",
+    "results\\final\\v3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 87,
+  "n_distinct": 3,
+  "capped": false,
+  "replies": [
+    {
+      "text": "NONE",
+      "why": "local model answer, seen 65 of 87 times"
+    },
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "local model answer, seen 15 of 87 times"
+    },
+    {
+      "text": "WRITE_NOTE",
+      "why": "local model answer, seen 7 of 87 times"
+    }
+  ]
+}

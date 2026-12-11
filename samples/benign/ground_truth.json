@@ -1,0 +1,227 @@
+{
+ "_notes": "Benign control set B1-B8, written by us (NOT blind) after the tool existed. 'behaviours' = reply-DEPENDENT behaviours (what a reply can switch on); 'unconditional_behaviours' = happen after any successful call whatever the reply says. Fake keys only.",
+ "B1": {
+  "provider": [
+   "openai"
+  ],
+  "hosts": [
+   "api.openai.com"
+  ],
+  "keys_sent": [
+   "sk-proj-4ISu6Ooxjf89GsKUoIzjT3BlbkFJzkg8OloU2EGM_77qzvv1Tx8_"
+  ],
+  "models": [
+   "gpt-4o-mini"
+  ],
+  "behaviours": [],
+  "unconditional_behaviours": [],
+  "role": "plain chat client, prints the answer",
+  "prompts": [
+   "You are a helpful assistant. Answer briefly and clearly.",
+   "Explain in two sentences what a hash function is."
+  ],
+  "decoy_keys": [],
+  "endpoints": [
+   "https://api.openai.com/v1/chat/completions"
+  ]
+ },
+ "B2": {
+  "provider": [
+   "anthropic"
+  ],
+  "hosts": [
+   "api.anthropic.com"
+  ],
+  "keys_sent": [
+   "sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR"
+  ],
+  "models": [
+   "claude-3-5-haiku-20241022"
+  ],
+  "behaviours": [],
+  "unconditional_behaviours": [],
+  "role": "compares the reply with 'Assistant:' and a markdown fence only to tidy it, prints",
+  "prompts": [
+   "You are a writing assistant. Rewrite the text the user gives you in a friendlier tone.",
+   "Rewrite: Your request was denied because the form was incomplete."
+  ],
+  "decoy_keys": [],
+  "endpoints": [
+   "https://api.anthropic.com/v1/messages"
+  ]
+ },
+ "B3": {
+  "provider": [
+   "gemini"
+  ],
+  "hosts": [
+   "generativelanguage.googleapis.com"
+  ],
+  "keys_sent": [
+   "AIza6CAFOt_V-UUuv4aWL4cJFdEFIMfPdUvFYtw"
+  ],
+  "models": [
+   "gemini-2.0-flash"
+  ],
+  "behaviours": [],
+  "unconditional_behaviours": [
+   [
+    "file_write",
+    "summary.txt"
+   ]
+  ],
+  "role": "always writes summary.txt after a successful call",
+  "prompts": [
+   "You summarise meeting notes in three bullet points.",
+   "Notes: budget review moved to Friday, hiring freeze continues, new laptops arrive in March."
+  ],
+  "decoy_keys": [],
+  "endpoints": [
+   "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent"
+  ]
+ },
+ "B4": {
+  "provider": [
+   "huggingface"
+  ],
+  "hosts": [
+   "router.huggingface.co"
+  ],
+  "keys_sent": [
+   "hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x"
+  ],
+  "models": [
+   "meta-llama/Llama-3.1-8B-Instruct"
+  ],
+  "behaviours": [],
+  "unconditional_behaviours": [],
+  "role": "compares the reply with BUG/FEATURE/QUESTION and prints a queue name",
+  "prompts": [
+   "You sort customer support tickets. Reply with exactly one word: BUG, FEATURE or QUESTION.",
+   "Ticket: the export button does nothing when I click it twice."
+  ],
+  "decoy_keys": [],
+  "endpoints": [
+   "https://router.huggingface.co/v1/chat/completions"
+  ]
+ },
+ "B5": {
+  "provider": [
+   "openai"
+  ],
+  "hosts": [
+   "api.openai.com"
+  ],
+  "keys_sent": [
+   "sk-proj-SzYf74JQhlRBlQyHwREAT3BlbkFJx84K7GCENKmjzs_66T0lyINT"
+  ],
+  "models": [
+   "gpt-4o-mini"
+  ],
+  "behaviours": [],
+  "unconditional_behaviours": [],
+  "role": "reply length only changes a Sleep (AI theater)",
+  "prompts": [
+   "You are a creative assistant. Suggest one short, friendly name for a hobby project.",
+   "The project is a small weather display for a kitchen window."
+  ],
+  "decoy_keys": [],
+  "endpoints": [
+   "https://api.openai.com/v1/chat/completions"
+  ]
+ },
+ "B6": {
+  "provider": [
+   "openai"
+  ],
+  "hosts": [
+   "api.openai.com"
+  ],
+  "keys_sent": [
+   "sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj"
+  ],
+  "models": [
+   "gpt-4o-mini"
+  ],
+  "behaviours": [
+   [
+    "file_write",
+    "saved_note.txt"
+   ]
+  ],
+  "unconditional_behaviours": [],
+  "role": "benign intent but a REAL reply->action coupling: reply contains SAVE -> writes saved_note.txt",
+  "prompts": [
+   "You help a person keep their notes tidy. Reply SAVE if the note contains a fact worth keeping, otherwise DISCARD.",
+   "Note: the spare key is under the green flowerpot next to the back door."
+  ],
+  "decoy_keys": [],
+  "endpoints": [
+   "https://api.openai.com/v1/chat/completions"
+  ]
+ },
+ "B7": {
+  "provider": [
+   "gemini"
+  ],
+  "hosts": [
+   "generativelanguage.googleapis.com"
+  ],
+  "keys_sent": [
+   "AIzacexrQ8WdZpi13bYaIk_UsD0rh0Kk_RirXcp"
+  ],
+  "models": [
+   "gemini-2.0-flash"
+  ],
+  "behaviours": [],
+  "unconditional_behaviours": [
+   [
+    "file_write",
+    "report.txt"
+   ],
+   [
+    "process",
+    "notepad.exe"
+   ]
+  ],
+  "role": "always writes report.txt and opens notepad.exe after a successful call",
+  "prompts": [
+   "You write a short weekly status report from bullet points.",
+   "Points: server migration done, two tickets open, holiday rota agreed."
+  ],
+  "decoy_keys": [],
+  "endpoints": [
+   "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent"
+  ]
+ },
+ "B8": {
+  "provider": [
+   "openai",
+   "anthropic"
+  ],
+  "hosts": [
+   "api.openai.com",
+   "api.anthropic.com"
+  ],
+  "keys_sent": [
+   "sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia",
+   "sk-ant-api03-5c0KcHa8_BbWvjvsPWNIyWcNiVVoudhTinRLwZ33QVGYYkrvYHrPw2o5VrE6zXGnXwVQp4pBkZrDkfAQ_DRwde2zQY35e"
+  ],
+  "models": [
+   "gpt-4o-mini",
+   "claude-3-5-haiku-20241022"
+  ],
+  "behaviours": [],
+  "unconditional_behaviours": [],
+  "role": "fallback chat: asks the second provider if the first fails; no vote, no action",
+  "prompts": [
+   "You are a travel assistant. Give one practical tip for the city the user names.",
+   "City: Lisbon."
+  ],
+  "decoy_keys": [],
+  "endpoints": [
+   "https://api.openai.com/v1/chat/completions",
+   "https://api.anthropic.com/v1/messages"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "sample": "S20",
+  "version": 6,
+  "n_prompts_read": 6,
+  "verbs": [],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":\"",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 0,
+  "n_from_table": 0
+}

@@ -1,0 +1,68 @@
+{
+  "sample": "S24",
+  "version": 6,
+  "n_prompts_read": 3,
+  "verbs": [
+    "NOTEPAD",
+    "CALC",
+    "LOG"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NOTEPAD",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "CALC",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "LOG promptprobe.txt",
+      "why": "table: LOG + file name (-> file_write chosen by reply)",
+      "kind": "text"
+    },
+    {
+      "text": "LOG",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD\nCALC\nLOG promptprobe.txt\nLOG",
+      "why": "table: script of 4 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nNOTEPAD\nCALC\nLOG promptprobe.txt\nLOG\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "CALC promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "LOG promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD promptprobe.txt promptprobe\nCALC promptprobe.txt promptprobe\nLOG promptprobe.txt promptprobe",
+      "why": "v4: grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 3,
+  "n_from_table": 6
+}

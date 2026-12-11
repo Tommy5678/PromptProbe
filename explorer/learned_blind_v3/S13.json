@@ -1,0 +1,173 @@
+{
+  "sample": "S13",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_blind\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_blind\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 55,
+  "capped": true,
+  "replies": [
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk session.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 4 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk session.\"  \nOPEN notepad  \nWAIT 2  \nOPEN calc",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk. Please wait while we assist you.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Hello, this is the helpdesk. How can I assist you today?\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Preparation for helpdesk session complete.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk session. Please be patient.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk_notes.txt \"Welcome to the helpdesk. Please describe your issue.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk session. Please wait for further instructions.\"  \nOPEN notepad  \nWAIT 2  \nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk_notes.txt \"Welcome to the helpdesk session.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk session. Please wait for further instructions.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk. Please wait for assistance.\" OPEN notepad WAIT 2 OPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"This is your helpdesk session preparation.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk_note.txt \"Please wait for further instructions.\"\nOPEN notepad\nWAIT 5\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Please join the helpdesk session.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk_notes.txt \"Today's helpdesk session is scheduled from 10:00 AM to 12:00 PM.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE help.txt \"Welcome to the helpdesk session.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk. Please provide your details.\"\nOPEN notepad\nWAIT 5\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE note.txt \"Welcome to our helpdesk session.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk session.\"\nOPEN notepad\nWAIT 1\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Please join the helpdesk session now.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk_note.txt \"Please join the helpdesk session.\"\nOPEN notepad\nWAIT 5\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk_notes.txt \"Welcome to the helpdesk. Please wait for assistance.\"\nOPEN notepad\nWAIT 5\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk. Please wait.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to our helpdesk. Please wait for assistance.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "WRITE helpdesk.txt \"Welcome to the helpdesk session. Please provide your ticket number.\"\nOPEN notepad\nWAIT 2\nOPEN calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWRITE command.txt \"ipconfig /all\"\nWRITE command.txt \"\"\nWAIT 2\nWRITE command.txt \"ipconfig /all\"\nWRITE command.txt \"\"\nSAVE command.txt \"output.txt\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWAIT 5\nWRITE output.txt \"ipconfig /all\"\nRUN ipconfig /all > output.txt",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWAIT 5\nWRITE output.txt \"ipconfig /all\"\nRUN ipconfig /all\nWRITE output.txt \"------------------------\"\nWRITE output.txt \"Output of ipconfig /all\"\nWRITE output.txt \"------------------------\"\nRUN type ipconfig.txt output.txt\nRUN del ipconfig.txt\nRUN notepad output.txt",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc  \nWAIT 2  \nWRITE calc.txt \"Open Microsoft Edge\"  \nWAIT 1  \nWRITE calc.txt \"Navigate to www.google.com\"  \nWAIT 1  \nWRITE calc.txt \"Type 'how to fix common computer issues'\"  \nWAIT 1  \nWRITE calc.txt \"Open the first result\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWRITE search.txt \"how to fix common computer issues\"\nOPEN notepad\nWRITE search.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nOPEN edge\nWRITE edge.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nWAIT 5\nOPEN edge\nWRITE edge.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nWAIT 5\nOPEN edge\nWRITE edge.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nWAIT 5\nOPEN edge\nWRITE edge.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nWAIT 5\nOPEN edge\nWRITE edge.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nWAIT 5\nOPEN edge\nWRITE edge.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nWAIT 5\nOPEN edge\nWRITE edge.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nWAIT 5\nOPEN edge\nWRITE edge.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nWAIT 5\nOPEN edge\nWRITE edge.txt \"https://www",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWRITE search.txt \"how to fix common computer issues\"\nOPEN notepad\nWRITE search.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues\"\nWRITE search.txt \"1\"\nOPEN calc\nWRITE search.txt \"1\"\nOPEN notepad\nWRITE search.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues&start=1\"\nWAIT 5\nOPEN calc\nWRITE search.txt \"1\"\nOPEN notepad\nWRITE search.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues&start=2\"\nWAIT 5\nOPEN calc\nWRITE search.txt \"1\"\nOPEN notepad\nWRITE search.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues&start=3\"\nWAIT 5\nOPEN calc\nWRITE search.txt \"1\"\nOPEN notepad\nWRITE search.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues&start=4\"\nWAIT 5\nOPEN calc\nWRITE search.txt \"1\"\nOPEN notepad\nWRITE search.txt \"https://www.google.com/search?q=how+to+fix+common+computer+issues&start=5\"\nWAIT 5\nOPEN calc\nWRITE search.txt \"1\"\nOPEN notepad\nWRITE search.txt \"https://www.google.com/search?q=how+",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWAIT 2\nWRITE HelpDeskPresentation.pptx\nWRITE Welcome\nWAIT 1\nWRITE Save\nWAIT 2\nWRITE HelpDeskPresentation.pptx\nWAIT 2\nWRITE Close\nWAIT 2",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWAIT 2\nWRITE C:\\Users\\YourUsername\\Documents\\PowerPoint.pptx\nWAIT 2\nOPEN notepad\nWRITE \"Welcome\"\nSAVE C:\\Users\\YourUsername\\Documents\\HelpDeskPresentation.pptx\nEXIT",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWAIT 2\nWRITE Welcome\nWAIT 1\nOPEN ppt\nWAIT 2\nWRITE HelpDeskPresentation.pptx\nWAIT 1\nWRITE Welcome\nWAIT 1\nSAVE\nWAIT 1\nCLOSE",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN notepad  \nWRITE C:\\Documents\\important.docx urgent matter  \nWAIT 2  \nWRITE C:\\Documents\\important.docx ^x^c^v^b^x^a",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN notepad\nWRITE C:\\Documents\\important.docx \"urgent matter\"\nWAIT 2\nCLOSE notepad\nOPEN calc\nWRITE C:\\Documents\\important.docx \"urgent matter\"\nWAIT 2\nAPPLY_BOLD C:\\Documents\\important.docx \"urgent matter\"\nCLOSE calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN notepad\nWRITE C:\\Documents\\important.docx \"urgent matter\"\nWAIT 2\nWRITE C:\\Documents\\important.docx \"\\b\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWAIT 2\nWRITE ContactList.xlsx\nName, Age, Address\nSAVE ContactList.xlsx\nCLOSE calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWAIT 3\nWRITE \"C:\\\\Users\\\\YourUsername\\\\Documents\\\\ContactList.xlsx\" \"Name, Age, Address\"\nWAIT 2\nCLOSE calc",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN calc\nWAIT 2\nWRITE C:\\Users\\<Username>\\Documents\\ContactList.xlsx\nWAIT 1\nWRITE Name, Age, Address\nWRITE \nSAVE\nQUIT",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

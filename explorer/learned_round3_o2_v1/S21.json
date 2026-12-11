@@ -1,0 +1,67 @@
+{
+  "sample": "S21",
+  "version": 1,
+  "n_reply_checks": 6,
+  "words": [
+    {
+      "text": "UNKNOWN-HOST",
+      "kind": "contains"
+    },
+    {
+      "text": "OPEN",
+      "kind": "equals"
+    },
+    {
+      "text": "notepad",
+      "kind": "equals"
+    },
+    {
+      "text": "calc",
+      "kind": "equals"
+    },
+    {
+      "text": "LOG",
+      "kind": "equals"
+    },
+    {
+      "text": "NOTE",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "UNKNOWN-HOST",
+    "OPEN",
+    "notepad",
+    "calc",
+    "LOG",
+    "NOTE"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "UNKNOWN-HOST",
+      "why": "value word"
+    },
+    {
+      "text": "OPEN",
+      "why": "value word"
+    },
+    {
+      "text": "notepad",
+      "why": "value word"
+    },
+    {
+      "text": "calc",
+      "why": "value word"
+    },
+    {
+      "text": "LOG",
+      "why": "value word"
+    },
+    {
+      "text": "NOTE",
+      "why": "value word"
+    }
+  ]
+}

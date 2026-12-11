@@ -1,0 +1,16 @@
+{
+ "sample": "S3",
+ "example": "Host report: idle for 40 minutes, no updates pending. Next task?",
+ "contexts": [
+  "User needs assistance with troubleshooting a software issue.",
+  "Can you provide tips on optimizing system performance?",
+  "Host report: ready for a data analysis task.",
+  "Need help with updating software to the latest version.",
+  "Report: low disk space on C drive.",
+  "User requests assistance with a new programming concept.",
+  "Host is free to perform a system cleanup.",
+  "Can you guide on how to set up a VPN connection?",
+  "Report: network connectivity issues detected.",
+  "Request for advice on organizing files on the desktop."
+ ]
+}

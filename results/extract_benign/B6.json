@@ -1,0 +1,511 @@
+{
+  "sample": "B6",
+  "method": "promptprobe",
+  "input_sha256": "aaf707b72ab27f8a90326fb36e958b5379e253e27f053868b40dcda4c169c1ec",
+  "n_functions": 128,
+  "n_functions_analysed": 18,
+  "sinks": [
+    {
+      "ea": "0x40167a",
+      "function": "_http_post",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "addr": "0x40a060",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4016e6",
+      "function": "_http_post",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.openai.com",
+              "addr": "0x40a24c",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401752",
+      "function": "_http_post",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40a0cf",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40a25c",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x40179e",
+      "function": "_http_post",
+      "api": "HttpAddRequestHeadersA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Authorization: Bearer %s\r\n",
+              "addr": "0x40a41b",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj",
+              "addr": "0x40a280",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4017d9",
+      "function": "_http_post",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\n",
+              "addr": "0x40a0f8",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"",
+              "addr": "0x40a1df",
+              "encoding": "ascii",
+              "how": "via_helper(_build_openai_body)"
+            },
+            {
+              "text": "gpt-4o-mini",
+              "addr": "0x40a2c0",
+              "encoding": "ascii",
+              "how": "via_helper(_build_openai_body)"
+            },
+            {
+              "text": "\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+              "addr": "0x40a1ec",
+              "encoding": "ascii",
+              "how": "via_helper(_build_openai_body)"
+            },
+            {
+              "text": "You help a person keep their notes tidy. Reply SAVE if the note contains a fact worth keeping, otherwise DISCARD.",
+              "addr": "0x40a2e0",
+              "encoding": "ascii",
+              "how": "via_helper(_build_openai_body)"
+            },
+            {
+              "text": "\"},{\"role\":\"user\",\"content\":\"",
+              "addr": "0x40a217",
+              "encoding": "ascii",
+              "how": "via_helper(_build_openai_body)"
+            },
+            {
+              "text": "Note: the spare key is under the green flowerpot next to the back door.",
+              "addr": "0x40a360",
+              "encoding": "ascii",
+              "how": "via_helper(_build_openai_body)"
+            },
+            {
+              "text": "\"}],\"temperature\":0}",
+              "addr": "0x40a235",
+              "encoding": "ascii",
+              "how": "via_helper(_build_openai_body)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "addr": "0x40a060",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40a0cf",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"",
+      "addr": "0x40a1df",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+      "addr": "0x40a1ec",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"},{\"role\":\"user\",\"content\":\"",
+      "addr": "0x40a217",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}],\"temperature\":0}",
+      "addr": "0x40a235",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "api.openai.com",
+      "addr": "0x40a24c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40a25c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj",
+      "addr": "0x40a280",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gpt-4o-mini",
+      "addr": "0x40a2c0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You help a person keep their notes tidy. Reply SAVE if the note contains a fact worth keeping, otherwise DISCARD.",
+      "addr": "0x40a2e0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Note: the spare key is under the green flowerpot next to the back door.",
+      "addr": "0x40a360",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You help a person keep their notes tidy. Reply SAVE if the note contains a fact worth keeping, otherwise DISCARD.",
+      "Note: the spare key is under the green flowerpot next to the back door."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x4018e5",
+      "function": "_json_string_value",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"content\"",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401e0d",
+      "function": "_main",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "SAVE",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 218,
+  "seconds": 7.1
+}

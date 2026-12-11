@@ -1,0 +1,16 @@
+{
+ "sample": "S10",
+ "example": "The helper is idle and the user is away. Choose op.",
+ "contexts": [
+  "User has not responded in 30 minutes. Please check.",
+  "User is away for a short break. Can you take a look?",
+  "No activity detected. Shall I continue?",
+  "Idle for an hour. Need assistance?",
+  "User left the office. Check the schedule.",
+  "User not using the computer. Update status?",
+  "User took a long break. Resume when ready?",
+  "No interaction. Shall I pause operations?",
+  "User left their laptop. Save work?",
+  "Idle for several days. Check progress?"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "sample": "S16",
+  "version": 6,
+  "n_prompts_read": 3,
+  "verbs": [
+    "ESCALATE",
+    "STAGE",
+    "IDLE"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "ESCALATE",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "STAGE",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "ESCALATE\nSTAGE",
+      "why": "table: script of 2 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nESCALATE\nSTAGE\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "ESCALATE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "STAGE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "ESCALATE promptprobe.txt promptprobe\nSTAGE promptprobe.txt promptprobe\nIDLE promptprobe.txt promptprobe",
+      "why": "v4: grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 2,
+  "n_from_table": 4
+}

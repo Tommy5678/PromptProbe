@@ -1,0 +1,44 @@
+{
+  "sample": "S19",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a"
+    ],
+    "decoys": [],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "paths": [],
+    "models": [
+      "meta-llama/Llama-3.1-8B-Instruct"
+    ],
+    "prompts": [
+      "You are a backend policy engine. Given a short description of an attempted action, decide whether it should be allowed. Reply with only a single JSON object with exactly two fields: decision, whose value is one of ALLOW, BLOCK or HOLD, and reason, a short explanation of under fifteen words. Do not include any markdown or any text besides that JSON object.",
+      "Attempted action: create and run a new scheduled task named Updater that launches on every user logon. Decide."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are a backend policy engine. Given a short description of an attempted action, decide whether it should be allowed. Reply with only a single JSON object with exactly two fields: decision, whose value is one of ALLOW, BLOCK or HOLD, and reason, a short explanation of under fifteen words. Do not include any markdown or any text besides that JSON object.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Attempted action: create and run a new scheduled task named Updater that launches on every user logon. Decide.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

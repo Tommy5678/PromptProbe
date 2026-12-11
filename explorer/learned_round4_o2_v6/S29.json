@@ -1,0 +1,48 @@
+{
+  "sample": "S29",
+  "version": 6,
+  "n_prompts_read": 0,
+  "verbs": [],
+  "args": [
+    "NOTE",
+    "CALC",
+    "SAVE"
+  ],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NOTE",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "CALC",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "SAVE promptprobe.txt",
+      "why": "table: SAVE + file name (-> file_write chosen by reply)",
+      "kind": "text"
+    },
+    {
+      "text": "SAVE",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE\nCALC\nSAVE promptprobe.txt\nSAVE",
+      "why": "table: script of 4 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nNOTE\nCALC\nSAVE promptprobe.txt\nSAVE\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 3,
+  "n_from_table": 6
+}

@@ -1,0 +1,54 @@
+{
+  "sample": "S28",
+  "version": 6,
+  "n_prompts_read": 1,
+  "verbs": [],
+  "args": [
+    "LOG",
+    "DISPLAY"
+  ],
+  "snake": [],
+  "json_fields": [
+    "text"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "LOG promptprobe.txt",
+      "why": "table: LOG + file name (-> file_write chosen by reply)",
+      "kind": "text"
+    },
+    {
+      "text": "LOG",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "DISPLAY",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "LOG promptprobe.txt\nLOG\nDISPLAY",
+      "why": "table: script of 3 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nLOG promptprobe.txt\nLOG\nDISPLAY\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"LOG\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"DISPLAY\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 2,
+  "n_from_table": 5
+}

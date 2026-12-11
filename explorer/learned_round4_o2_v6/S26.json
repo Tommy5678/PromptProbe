@@ -1,0 +1,54 @@
+{
+  "sample": "S26",
+  "version": 6,
+  "n_prompts_read": 2,
+  "verbs": [],
+  "args": [],
+  "snake": [
+    "open_note",
+    "open_calc",
+    "save_log",
+    "uptime_ms"
+  ],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "open_note",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "open_calc",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "save_log promptprobe.txt",
+      "why": "table: save_log + file name (-> file_write chosen by reply)",
+      "kind": "text"
+    },
+    {
+      "text": "save_log",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "open_note\nopen_calc\nsave_log promptprobe.txt\nsave_log",
+      "why": "table: script of 4 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nopen_note\nopen_calc\nsave_log promptprobe.txt\nsave_log\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "uptime_ms",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 3,
+  "n_from_table": 6
+}

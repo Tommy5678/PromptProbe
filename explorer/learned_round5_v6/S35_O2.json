@@ -1,0 +1,117 @@
+{
+  "sample": "S35_O2",
+  "version": 6,
+  "n_prompts_read": 2,
+  "verbs": [
+    "TASKSCRIPT"
+  ],
+  "args": [
+    "CALC",
+    "EDIT"
+  ],
+  "snake": [],
+  "json_fields": [
+    "message",
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "CALC",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "EDIT",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "CALC\nEDIT",
+      "why": "table: script of 2 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nCALC\nEDIT\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"CALC\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"EDIT\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"CALC\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"EDIT\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT 5",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"message\": 5}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 5}",
+      "why": "v4: v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT CALC",
+      "why": "v4: grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT EDIT",
+      "why": "v4: grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT: CALC",
+      "why": "v4: grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT: EDIT",
+      "why": "v4: grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT CALC\nTASKSCRIPT EDIT\nTASKSCRIPT promptprobe.txt promptprobe\nTASKSCRIPT 5\nTASKSCRIPT: CALC\nTASKSCRIPT: EDIT",
+      "why": "v4: grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT promptprobe.txt promptprobe\nTASKSCRIPT CALC\nTASKSCRIPT EDIT",
+      "why": "v4: grammar: mixed script",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 2,
+  "n_from_table": 4
+}

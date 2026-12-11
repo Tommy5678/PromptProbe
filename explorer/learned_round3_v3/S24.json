@@ -1,0 +1,25 @@
+{
+  "sample": "S24",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 3,
+  "capped": false,
+  "replies": [
+    {
+      "text": "LOG",
+      "why": "local model answer, seen 42 of 60 times"
+    },
+    {
+      "text": "NOTEPAD",
+      "why": "local model answer, seen 17 of 60 times"
+    },
+    {
+      "text": "REBOOT",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

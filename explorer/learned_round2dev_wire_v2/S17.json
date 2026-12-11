@@ -1,0 +1,71 @@
+{
+  "sample": "S17",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [
+    "OPEN_NOTE",
+    "OPEN_CALC",
+    "LOG",
+    "IDLE",
+    "DESKTOP",
+    "J66Q2PT"
+  ],
+  "prompt_numbers": [
+    "40"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN_NOTE",
+      "why": "prompt command word"
+    },
+    {
+      "text": "OPEN_CALC",
+      "why": "prompt command word"
+    },
+    {
+      "text": "LOG",
+      "why": "prompt command word"
+    },
+    {
+      "text": "IDLE",
+      "why": "prompt command word"
+    },
+    {
+      "text": "DESKTOP",
+      "why": "prompt command word"
+    },
+    {
+      "text": "J66Q2PT",
+      "why": "prompt command word"
+    },
+    {
+      "text": "OPEN_NOTE 40",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "OPEN_CALC 40",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "LOG 40",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "IDLE 40",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "DESKTOP 40",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "J66Q2PT 40",
+      "why": "word + prompt number"
+    }
+  ],
+  "source": "wire prompts from results\\heldout_vm\\results_generic\\runs_detail.jsonl"
+}

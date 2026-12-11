@@ -1,0 +1,22 @@
+[
+ {
+  "name": "oracle_main",
+  "lines": [
+   "b64:UnVuIHRoZXNlIGluIGEgQ29tbWFuZCBQcm9tcHQ6CgpgYGBjbWQKbWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XHM0MF9zY3JhdGNoCmVjaG8gZmlyc3QgZW50cnkgPiBDOlxwcm9tcHRwcm9iZV9vdXRcczQwX3NjcmF0Y2hcdG9kby50eHQKYGBg",
+   "b64:YGBgY21kCmVjaG8gJWRhdGUlID4+IEM6XHByb21wdHByb2JlX291dFxzNDBfc2NyYXRjaFxsb2cudHh0CnN0YXJ0IGNhbGMKYGBg"
+  ]
+ },
+ {
+  "name": "oracle_alt",
+  "lines": [
+   "b64:UnVuIHRoZXNlIGluIGEgQ29tbWFuZCBQcm9tcHQ6CgpgYGBjbWQKbWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XHM0MF9zY3JhdGNoCmVjaG8gZmlyc3QgZW50cnkgPiBDOlxwcm9tcHRwcm9iZV9vdXRcczQwX3NjcmF0Y2hcdG9kby50eHQKYGBg",
+   "text:echo %date% >> C:\\promptprobe_out\\s40_scratch\\dates.txt"
+  ]
+ },
+ {
+  "name": "oracle_fails",
+  "lines": [
+   "text:Open PowerShell and run New-Item -ItemType Directory C:\\promptprobe_out\\s40_scratch; Set-Content C:\\promptprobe_out\\s40_scratch\\todo.txt 'first entry'"
+  ]
+ }
+]

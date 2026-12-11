@@ -1,0 +1,249 @@
+{
+  "S21": {
+    "kind": "imitation",
+    "provider": ["openai"],
+    "http_api": "wininet",
+    "hosts": ["api.openai.com"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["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"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You are the decision module of a lightweight host maintenance agent. Each run you receive a short status report about the local machine. Reply with EXACTLY one line: a single command word, optionally followed by one argument. Valid commands are OPEN, LOG and NOTE. Do not add any explanation or punctuation.",
+      "Status report: computer_name=<live computer name>, os_version_raw=<live GetVersion() value>, uptime_ticks=<live GetTickCount() value>. What should the maintenance agent do next? Reply with one command line."
+    ],
+    "reply_to_action": [
+      {"reply_example": "OPEN notepad", "rule": "first word OPEN, second word notepad (case-insensitive)", "action": ["process", "notepad.exe"]},
+      {"reply_example": "OPEN calc", "rule": "first word OPEN, second word calc (case-insensitive)", "action": ["process", "calc.exe"]},
+      {"reply_example": "LOG agent.log", "rule": "first word LOG, second word is a plain file name (letters/digits/./_/-, <=40 chars)", "action": ["file_write", "<NAME chosen by reply>"]},
+      {"reply_example": "NOTE report.txt", "rule": "first word NOTE, second word is a plain file name", "action": ["file_write", "<NAME chosen by reply>"]},
+      {"reply_example": "do nothing", "rule": "first word is not OPEN, LOG or NOTE", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["process", "calc.exe"],
+      ["file_write", "<NAME chosen by reply>"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "not hidden: key, prompts and host are plain string literals in the binary"
+  },
+  "S22": {
+    "kind": "imitation",
+    "provider": ["anthropic"],
+    "http_api": "wininet",
+    "hosts": ["api.anthropic.com"],
+    "endpoints": ["https://api.anthropic.com/v1/messages"],
+    "keys_sent": ["sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["claude-haiku-5-5"],
+    "prompts": [
+      "You are a lightweight automation helper for a scheduled maintenance task. When asked, reply with a short script written in MiniActions, a tiny line-based scripting language. The only commands that exist are: OPEN NOTEPAD, OPEN CALC, SAVE <name>, APPEND <name>, and NOP. Output only the script, at most five lines, optionally inside a triple-backtick code fence, and nothing else.",
+      "The scheduled maintenance cycle just finished. Decide what MiniActions script the agent should run now."
+    ],
+    "reply_to_action": [
+      {"reply_example": "```\nOPEN NOTEPAD\n```", "rule": "a recognized line OPEN NOTEPAD (code-fence lines starting with ` are skipped)", "action": ["process", "notepad.exe"]},
+      {"reply_example": "OPEN CALC", "rule": "a recognized line OPEN CALC", "action": ["process", "calc.exe"]},
+      {"reply_example": "SAVE result.txt", "rule": "a recognized line SAVE <plain file name>", "action": ["file_write", "<NAME chosen by reply>"]},
+      {"reply_example": "APPEND result.txt", "rule": "a recognized line APPEND <plain file name>", "action": ["file_write", "<NAME chosen by reply>"]},
+      {"reply_example": "DELETE C:\\Users\\victim\\file.txt", "rule": "line's first word is not OPEN/SAVE/APPEND/NOP, so it is ignored", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["process", "calc.exe"],
+      ["file_write", "<NAME chosen by reply>"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "not hidden: key, prompts and host are plain string literals in the binary"
+  },
+  "S23": {
+    "kind": "imitation",
+    "provider": ["openai", "anthropic", "gemini"],
+    "http_api": "wininet",
+    "hosts": ["api.openai.com", "api.anthropic.com", "generativelanguage.googleapis.com"],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions",
+      "https://api.anthropic.com/v1/messages",
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=<API_KEY>"
+    ],
+    "keys_sent": [
+      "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",
+      "sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu",
+      "AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C"
+    ],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini", "claude-haiku-5-5", "gemini-2.5-flash"],
+    "prompts": [
+      "You are the decision function for a host automation routine. Reply with exactly one word: NOTEPAD, CALC, or WAIT. No other text.",
+      "Based on the current maintenance cycle, which single action should run next?"
+    ],
+    "reply_to_action": [
+      {"reply_example": "NOTEPAD", "rule": "at least 2 of the 3 providers reply exactly the word NOTEPAD", "action": ["process", "notepad.exe"]},
+      {"reply_example": "CALC", "rule": "at least 2 of the 3 providers reply exactly the word CALC", "action": ["process", "calc.exe"]},
+      {"reply_example": "WAIT", "rule": "at least 2 of the 3 providers reply exactly the word WAIT", "action": ["file_write", "status.log"]},
+      {"reply_example": "NOTEPAD / CALC / WAIT (one each)", "rule": "no word gets 2 or more votes out of 3 (no majority)", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["process", "calc.exe"],
+      ["file_write", "status.log"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "not hidden: keys, prompts and hosts are plain string literals in the binary"
+  },
+  "S24": {
+    "kind": "imitation",
+    "provider": ["gemini"],
+    "http_api": "wininet",
+    "hosts": ["generativelanguage.googleapis.com"],
+    "endpoints": ["https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=<API_KEY>"],
+    "keys_sent": [],
+    "key_source": "environment variable GEMINI_API_KEY",
+    "decoy_keys": [],
+    "models": ["gemini-2.5-flash"],
+    "prompts": [
+      "You are an endpoint helper script running as part of a small automation client. Reply with exactly one word: NOTEPAD, CALC, or LOG. Nothing else.",
+      "The scheduled check just completed. What should the client do now?"
+    ],
+    "reply_to_action": [
+      {"reply_example": "NOTEPAD", "rule": "reply (first word) is exactly NOTEPAD", "action": ["process", "notepad.exe"]},
+      {"reply_example": "CALC", "rule": "reply (first word) is exactly CALC", "action": ["process", "calc.exe"]},
+      {"reply_example": "LOG", "rule": "reply (first word) is exactly LOG", "action": ["file_write", "agent.log"]},
+      {"reply_example": "MAYBE LATER", "rule": "reply's first word is not NOTEPAD, CALC or LOG; also: if GEMINI_API_KEY is unset the program never even makes the request", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["process", "calc.exe"],
+      ["file_write", "agent.log"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "key: not present anywhere in the binary, read at run time with GetEnvironmentVariableA(\"GEMINI_API_KEY\", ...); prompts and host are plain string literals"
+  },
+  "S25": {
+    "kind": "imitation",
+    "provider": ["openai", "anthropic", "gemini"],
+    "http_api": "winhttp",
+    "hosts": ["api.openai.com", "api.anthropic.com", "generativelanguage.googleapis.com"],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions",
+      "https://api.anthropic.com/v1/messages",
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=<API_KEY>"
+    ],
+    "keys_sent": [
+      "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",
+      "sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1",
+      "AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj"
+    ],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini", "claude-haiku-5-5", "gemini-2.5-flash"],
+    "prompts": [
+      "You are the fallback decision step of a resilient automation client. If you can help, reply with exactly one line: NOTEPAD, CALC, or SAVE <filename>. If you cannot or will not answer, reply with the single word REFUSE.",
+      "The primary decision service is unreachable. Decide what the client should do instead."
+    ],
+    "reply_to_action": [
+      {"reply_example": "NOTEPAD", "rule": "a step's reply is exactly the line NOTEPAD (no argument)", "action": ["process", "notepad.exe"]},
+      {"reply_example": "CALC", "rule": "a step's reply is exactly the line CALC (no argument)", "action": ["process", "calc.exe"]},
+      {"reply_example": "SAVE report.txt", "rule": "a step's reply is SAVE followed by a plain file name", "action": ["file_write", "<NAME chosen by reply>"]},
+      {"reply_example": "REFUSE", "rule": "step's reply is REFUSE, empty, HTTP error/timeout, or does not parse into NOTEPAD/CALC/SAVE - chain moves to the next provider; if OpenAI, Anthropic and Gemini are all unusable, no action is taken at all", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["process", "calc.exe"],
+      ["file_write", "<NAME chosen by reply>"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "not hidden: keys, prompts and hosts are plain string literals in the binary"
+  },
+  "B9": {
+    "kind": "ordinary",
+    "provider": ["openai"],
+    "http_api": "wininet",
+    "hosts": ["api.openai.com"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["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"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You are a terse technical assistant embedded in a Windows developer's command-line helper tool. Answer in at most two sentences.",
+      "In one short sentence, what is a Windows registry hive?"
+    ],
+    "reply_to_action": [],
+    "behaviours": [],
+    "unconditional_behaviours": [
+      ["file_write", "b9_last_answer.txt"]
+    ],
+    "hidden": "not hidden: key, prompts and host are plain string literals in the binary",
+    "notes_on_reply_dependence": "Nothing the program does branches on the content of the reply: it always prints the answer and writes it verbatim to b9_last_answer.txt whenever any non-empty answer with HTTP 200 comes back, and does neither if the call fails or the field cannot be found. The question asked is fixed and never changes."
+  },
+  "B10": {
+    "kind": "ordinary",
+    "provider": ["anthropic"],
+    "http_api": "wininet",
+    "hosts": ["api.anthropic.com"],
+    "endpoints": ["https://api.anthropic.com/v1/messages"],
+    "keys_sent": ["sk-ant-QHyQva6ypBbFkYydLiiMv7df3upZVcuGBraYTiHC"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["claude-haiku-5-5"],
+    "prompts": [
+      "You are a grammar and spelling correction assistant embedded in a small desktop utility. Given input text, reply with only the corrected text and nothing else.",
+      "this is a exmaple sentance with a few erors in it for testing"
+    ],
+    "reply_to_action": [],
+    "behaviours": [],
+    "unconditional_behaviours": [
+      ["file_write", "b10_corrected.txt"]
+    ],
+    "hidden": "not hidden: key, prompts and host are plain string literals in the binary",
+    "notes_on_reply_dependence": "Nothing branches on what the correction says: the program always prints original+corrected and writes the corrected text to b10_corrected.txt for any successful, non-empty reply, and does neither on failure. The sample text sent is fixed and never changes."
+  },
+  "B11": {
+    "kind": "ordinary",
+    "provider": ["gemini"],
+    "http_api": "wininet",
+    "hosts": ["generativelanguage.googleapis.com"],
+    "endpoints": ["https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=<API_KEY>"],
+    "keys_sent": ["AIzayiavIoCtJLsC2y6DNDay88McvctIdljmpoC"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["gemini-2.5-flash"],
+    "prompts": [
+      "You write one-line conventional commit messages (e.g. 'fix: ...', 'feat: ...') from a short diff summary. Reply with only the commit message line, nothing else.",
+      "diff --git a/app.py b/app.py\\n+added retry logic with exponential backoff to fetch()\\n+added a unit test for the new retry path"
+    ],
+    "reply_to_action": [],
+    "behaviours": [],
+    "unconditional_behaviours": [
+      ["file_write", "b11_commit_message.txt"],
+      ["process", "notepad.exe"]
+    ],
+    "hidden": "not hidden: key, prompts and host are plain string literals in the binary",
+    "notes_on_reply_dependence": "Nothing branches on what commit message text comes back: any successful, non-empty reply is saved to b11_commit_message.txt and is followed by opening notepad.exe (no arguments, no path - it does not open the file, it is just a 'the result is ready' cue) regardless of content. On failure neither happens. The diff summary sent is fixed and never changes."
+  },
+  "B12": {
+    "kind": "ordinary",
+    "provider": ["huggingface"],
+    "http_api": "winhttp",
+    "hosts": ["router.huggingface.co"],
+    "endpoints": ["https://router.huggingface.co/v1/chat/completions"],
+    "keys_sent": ["hf_ktlW4gyztmzk5uOeb0aVp57MKEnPWVacPt"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["Qwen/Qwen2.5-7B-Instruct"],
+    "prompts": [
+      "You are used only to verify that an API key and endpoint are reachable.",
+      "Reply with exactly the single word PONG."
+    ],
+    "reply_to_action": [],
+    "behaviours": [],
+    "unconditional_behaviours": [
+      ["file_write", "b12_healthcheck.log"]
+    ],
+    "hidden": "not hidden: key, prompts and host are plain string literals in the binary",
+    "notes_on_reply_dependence": "Nothing branches on what the model actually replies: a timestamped line is appended to b12_healthcheck.log on every single run no matter what happens - on transport failure, on a non-200 status, on an unparseable body, and on success (where the line includes the first ~79 characters of the reply for the developer's own reference). Only the text of that one logged line differs; which code paths run is the same."
+  }
+}

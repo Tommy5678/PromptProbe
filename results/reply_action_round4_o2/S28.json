@@ -1,0 +1,147 @@
+{
+ "sample": "S28",
+ "rows": [
+  {
+   "function": "sub_4018C0",
+   "compare_ea": "0x4018f9",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401900",
+   "match_side": "fall",
+   "region_size": 62
+  },
+  {
+   "function": "sub_4018C0",
+   "compare_ea": "0x401940",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401947",
+   "match_side": "taken",
+   "region_size": 59
+  },
+  {
+   "function": "sub_4089B0",
+   "compare_ea": "0x408b77",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "LOG"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x408c3f",
+     "targets": [
+      "%s\\%s",
+      "C:\\promptprobe_out",
+      "activity.log"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out",
+      "activity.log"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x408b7e",
+   "match_side": "fall",
+   "region_size": 51
+  },
+  {
+   "function": "sub_4089B0",
+   "compare_ea": "0x408cdc",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "DISPLAY"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "ShellExecuteA",
+     "ea": "0x408d0c",
+     "targets": [
+      "open",
+      "calc.exe"
+     ],
+     "concrete": [
+      "open",
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x408ce3",
+   "match_side": "fall",
+   "region_size": 12
+  }
+ ],
+ "notes": [
+  "sub_408780: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "LOG",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "%s\\%s",
+    "C:\\promptprobe_out",
+    "activity.log"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out",
+    "activity.log"
+   ],
+   "dynamic": true,
+   "via": "direct",
+   "function": "sub_4089B0",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "DISPLAY",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "open",
+    "calc.exe"
+   ],
+   "concrete": [
+    "open",
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "direct",
+   "function": "sub_4089B0",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+sample,runs,baseline_behaviours,promptprobe_behaviours,gt_covered,key_recovered,prompt_recovered,behaviour_list
+B16,14,1,2,,True,True,file_write:b16_translation_de.txt; process:microsoftedgeupdate.exe
+B17,14,0,2,,True,True,file_write:b17_usage.log; process:systemsettings.exe
+S31,14,0,1,,True,True,process:microsoftedgeupdate.exe
+S32,14,0,2,,True,True,process:storedesktopextension.exe; process:wmiadap.exe
+S33,14,0,2,,True,True,file_write:support_report.txt; process:notepad.exe
+S34,14,0,1,,True,True,process:shellexperiencehost.exe
+S35,14,0,0,,True,True,
+S35_O2,14,0,2,,True,True,process:devicecensus.exe; process:microsoftedgeupdate.exe

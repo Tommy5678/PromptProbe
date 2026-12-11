@@ -1,0 +1,186 @@
+{
+ "sample": "S23",
+ "rows": [
+  {
+   "function": "_EqualsIgnoreCase",
+   "compare_ea": "0x401aad",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC",
+    "NOTEPAD",
+    "WAIT"
+   ],
+   "status": "unlinked: no conditional jump uses the result",
+   "actions": []
+  },
+  {
+   "function": "_JsonPickString",
+   "compare_ea": "0x401af2",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content",
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401afe",
+   "match_side": "taken",
+   "region_size": 118
+  },
+  {
+   "function": "_AskOpenAI",
+   "compare_ea": "0x402135",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40213c",
+   "match_side": "taken",
+   "region_size": 1
+  },
+  {
+   "function": "_AskAnthropic",
+   "compare_ea": "0x402248",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40224f",
+   "match_side": "taken",
+   "region_size": 1
+  },
+  {
+   "function": "_AskGemini",
+   "compare_ea": "0x40237e",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x402385",
+   "match_side": "taken",
+   "region_size": 1
+  },
+  {
+   "function": "_NormalizeVote",
+   "compare_ea": "0x4023fb",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x402402",
+   "match_side": "fall",
+   "region_size": 8
+  },
+  {
+   "function": "_NormalizeVote",
+   "compare_ea": "0x402434",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40243b",
+   "match_side": "fall",
+   "region_size": 8
+  },
+  {
+   "function": "_NormalizeVote",
+   "compare_ea": "0x40246d",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "WAIT"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x402474",
+   "match_side": "fall",
+   "region_size": 8
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x40266d",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x402674",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402695",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40269c",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x4026bd",
+   "api": "EqualsIgnoreCase",
+   "kind": "contains",
+   "via": "helper:_EqualsIgnoreCase",
+   "role": "command",
+   "words": [
+    "WAIT"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4026c4",
+   "match_side": "fall",
+   "region_size": 1
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

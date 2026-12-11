@@ -1,0 +1,104 @@
+{
+  "sample": "S19",
+  "method": "baseline_strings",
+  "n_strings": 1627,
+  "candidates": [
+    {
+      "offset": "0x8cb8",
+      "encoding": "ascii",
+      "text": "meta-llama/Llama-3.1-8B-Instruct",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "meta-llama/Llama-3.1-8B-Instruct"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8cd9",
+      "encoding": "ascii",
+      "text": "Qwen/Qwen2.5-7B-Instruct",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "Qwen/Qwen2.5-7B-Instruct"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8cf4",
+      "encoding": "ascii",
+      "text": "You are a backend policy engine. Given a short description of an attempted action, decide whether it should be allowed. Reply with only a single JSON object with exactly two fields: decision, whose value is one of ALLOW, BLOCK or HOLD, and reason, a short explanation of under fifteen words. Do not include any markdown or any text besides that JSON object.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8e5c",
+      "encoding": "ascii",
+      "text": "Attempted action: create and run a new scheduled task named Updater that launches on every user logon. Decide.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x91fc",
+      "encoding": "ascii",
+      "text": "reply was not a valid decision object, discarding",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8c60",
+      "encoding": "utf16",
+      "text": "router.huggingface.co",
+      "keys": [],
+      "hosts": [
+        "router.huggingface.co"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8c8c",
+      "encoding": "utf16",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "Qwen/Qwen2.5-7B-Instruct",
+      "meta-llama/Llama-3.1-8B-Instruct"
+    ],
+    "prompts": [
+      "You are a backend policy engine. Given a short description of an attempted action, decide whether it should be allowed. Reply with only a single JSON object with exactly two fields: decision, whose value is one of ALLOW, BLOCK or HOLD, and reason, a short explanation of under fifteen words. Do not include any markdown or any text besides that JSON object.",
+      "Attempted action: create and run a new scheduled task named Updater that launches on every user logon. Decide.",
+      "reply was not a valid decision object, discarding"
+    ]
+  }
+}

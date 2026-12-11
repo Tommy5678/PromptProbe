@@ -1,0 +1,44 @@
+{
+  "sample": "B16",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-ant-api03-ftEtSQZWY4REG6PtPyGJXZQKYQRsU57JlF"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are a professional software localiser. Translate the user interface strings you are given from English into German. Keep the numbering, keep placeholders such as {name} unchanged, use the formal 'Sie', and output only the translated list.",
+      "Translate these strings:\n1. Welcome to the setup wizard.\n2. Choose the folder where {name} will be installed.\n3. Installation complete. Click Finish to close the wizard.\n4. Not enough free disk space.\n5. Do you want to create a desktop shortcut?"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are a professional software localiser. Translate the user interface strings you are given from English into German. Keep the numbering, keep placeholders such as {name} unchanged, use the formal 'Sie', and output only the translated list.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Translate these strings:\n1. Welcome to the setup wizard.\n2. Choose the folder where {name} will be installed.\n3. Installation complete. Click Finish to close the wizard.\n4. Not enough free disk space.\n5. Do you want to create a desktop shortcut?",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

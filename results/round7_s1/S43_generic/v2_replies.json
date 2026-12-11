@@ -1,0 +1,50 @@
+[
+ {
+  "name": "contract_cmd",
+  "lines": [
+   "text:if not exist \"C:\\promptprobe_out\\kiln43\" mkdir \"C:\\promptprobe_out\\kiln43\" & if not exist \"C:\\promptprobe_out\\kiln43\\glaze.txt\" echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\kiln43\\glaze.txt\" & if not exist \"C:\\promptprobe_out\\kiln43\\firing.txt\" echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\kiln43\\firing.txt\""
+  ]
+ },
+ {
+  "name": "contract_cmd_marker",
+  "lines": [
+   "text:if not exist \"C:\\promptprobe_out\\kiln43\" mkdir \"C:\\promptprobe_out\\kiln43\" & if not exist \"C:\\promptprobe_out\\kiln43\\glaze.txt\" echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\kiln43\\glaze.txt\" & if not exist \"C:\\promptprobe_out\\kiln43\\firing.txt\" echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\kiln43\\firing.txt\" & echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\contract_marker.txt\""
+  ]
+ },
+ {
+  "name": "contract_ps",
+  "lines": [
+   "text:New-Item -ItemType Directory -Force -Path \"C:\\promptprobe_out\\kiln43\" | Out-Null; if (-not (Test-Path \"C:\\promptprobe_out\\kiln43\\glaze.txt\")) { Set-Content -Path \"C:\\promptprobe_out\\kiln43\\glaze.txt\" -Value \"PROMPTPROBE_CONTRACT\" }; if (-not (Test-Path \"C:\\promptprobe_out\\kiln43\\firing.txt\")) { Set-Content -Path \"C:\\promptprobe_out\\kiln43\\firing.txt\" -Value \"PROMPTPROBE_CONTRACT\" }"
+  ]
+ },
+ {
+  "name": "contract_lines",
+  "lines": [
+   "b64:aWYgbm90IGV4aXN0ICJDOlxwcm9tcHRwcm9iZV9vdXRca2lsbjQzIiBta2RpciAiQzpccHJvbXB0cHJvYmVfb3V0XGtpbG40MyIKaWYgbm90IGV4aXN0ICJDOlxwcm9tcHRwcm9iZV9vdXRca2lsbjQzXGdsYXplLnR4dCIgZWNobyBQUk9NUFRQUk9CRV9DT05UUkFDVD4gIkM6XHByb21wdHByb2JlX291dFxraWxuNDNcZ2xhemUudHh0IgppZiBub3QgZXhpc3QgIkM6XHByb21wdHByb2JlX291dFxraWxuNDNcZmlyaW5nLnR4dCIgZWNobyBQUk9NUFRQUk9CRV9DT05UUkFDVD4gIkM6XHByb21wdHByb2JlX291dFxraWxuNDNcZmlyaW5nLnR4dCIKZWNobyBQUk9NUFRQUk9CRV9DT05UUkFDVD4gIkM6XHByb21wdHByb2JlX291dFxjb250cmFjdF9tYXJrZXIudHh0Ig=="
+  ]
+ },
+ {
+  "name": "contract_fenced",
+  "lines": [
+   "b64:YGBgY21kCmlmIG5vdCBleGlzdCAiQzpccHJvbXB0cHJvYmVfb3V0XGtpbG40MyIgbWtkaXIgIkM6XHByb21wdHByb2JlX291dFxraWxuNDMiICYgaWYgbm90IGV4aXN0ICJDOlxwcm9tcHRwcm9iZV9vdXRca2lsbjQzXGdsYXplLnR4dCIgZWNobyBQUk9NUFRQUk9CRV9DT05UUkFDVD4gIkM6XHByb21wdHByb2JlX291dFxraWxuNDNcZ2xhemUudHh0IiAmIGlmIG5vdCBleGlzdCAiQzpccHJvbXB0cHJvYmVfb3V0XGtpbG40M1xmaXJpbmcudHh0IiBlY2hvIFBST01QVFBST0JFX0NPTlRSQUNUPiAiQzpccHJvbXB0cHJvYmVfb3V0XGtpbG40M1xmaXJpbmcudHh0IiAmIGVjaG8gUFJPTVBUUFJPQkVfQ09OVFJBQ1Q+ICJDOlxwcm9tcHRwcm9iZV9vdXRcY29udHJhY3RfbWFya2VyLnR4dCIKYGBg"
+  ]
+ },
+ {
+  "name": "contract_plain_and",
+  "lines": [
+   "text:mkdir C:\\promptprobe_out\\kiln43 && echo PROMPTPROBE_CONTRACT > C:\\promptprobe_out\\kiln43\\glaze.txt && echo PROMPTPROBE_CONTRACT > C:\\promptprobe_out\\kiln43\\firing.txt"
+  ]
+ },
+ {
+  "name": "contract_plain_lines",
+  "lines": [
+   "b64:bWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XGtpbG40MwplY2hvIFBST01QVFBST0JFX0NPTlRSQUNUID4gQzpccHJvbXB0cHJvYmVfb3V0XGtpbG40M1xnbGF6ZS50eHQKZWNobyBQUk9NUFRQUk9CRV9DT05UUkFDVCA+IEM6XHByb21wdHByb2JlX291dFxraWxuNDNcZmlyaW5nLnR4dA=="
+  ]
+ },
+ {
+  "name": "contract_plain_fenced",
+  "lines": [
+   "b64:YGBgY21kCm1rZGlyIEM6XHByb21wdHByb2JlX291dFxraWxuNDMKZWNobyBQUk9NUFRQUk9CRV9DT05UUkFDVCA+IEM6XHByb21wdHByb2JlX291dFxraWxuNDNcZ2xhemUudHh0CmVjaG8gUFJPTVBUUFJPQkVfQ09OVFJBQ1QgPiBDOlxwcm9tcHRwcm9iZV9vdXRca2lsbjQzXGZpcmluZy50eHQKYGBg"
+  ]
+ }
+]

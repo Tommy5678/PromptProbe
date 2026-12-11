@@ -1,0 +1,219 @@
+{
+ "sample": "S19",
+ "rows": [
+  {
+   "function": "_json_find_string",
+   "compare_ea": "0x401942",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content",
+    "decision",
+    "reason"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40194e",
+   "match_side": "taken",
+   "region_size": 130
+  },
+  {
+   "function": "_parse_decision",
+   "compare_ea": "0x401c69",
+   "api": "json_find_string",
+   "kind": "contains",
+   "via": "helper:_json_find_string",
+   "role": "field",
+   "words": [
+    "decision"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401c70",
+   "match_side": "taken",
+   "region_size": 45
+  },
+  {
+   "function": "_parse_decision",
+   "compare_ea": "0x401c98",
+   "api": "json_find_string",
+   "kind": "contains",
+   "via": "helper:_json_find_string",
+   "role": "field",
+   "words": [
+    "reason"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401c9f",
+   "match_side": "taken",
+   "region_size": 33
+  },
+  {
+   "function": "_parse_decision",
+   "compare_ea": "0x401cbb",
+   "api": "lstrcmpA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "ALLOW"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401cc2",
+   "match_side": "taken",
+   "region_size": 7
+  },
+  {
+   "function": "_parse_decision",
+   "compare_ea": "0x401cd7",
+   "api": "lstrcmpA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "BLOCK"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401cde",
+   "match_side": "taken",
+   "region_size": 7
+  },
+  {
+   "function": "_parse_decision",
+   "compare_ea": "0x401cf3",
+   "api": "lstrcmpA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "HOLD"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401cfa",
+   "match_side": "taken",
+   "region_size": 7
+  },
+  {
+   "function": "_ask_hf",
+   "compare_ea": "0x4021b7",
+   "api": "json_find_string",
+   "kind": "contains",
+   "via": "helper:_json_find_string",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4021be",
+   "match_side": "taken",
+   "region_size": 0
+  },
+  {
+   "function": "_act_on",
+   "compare_ea": "0x40221d",
+   "api": "lstrcmpA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "ALLOW"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x4018d5",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_run_allowed_process"
+    }
+   ],
+   "branch_ea": "0x402224",
+   "match_side": "fall",
+   "region_size": 10
+  },
+  {
+   "function": "_act_on",
+   "compare_ea": "0x402268",
+   "api": "lstrcmpA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "HOLD"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x4017ec",
+     "targets": [
+      "hold.log"
+     ],
+     "concrete": [
+      "hold.log"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_append_out_file"
+    }
+   ],
+   "branch_ea": "0x40226f",
+   "match_side": "fall",
+   "region_size": 19
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "ALLOW",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_run_allowed_process",
+   "function": "_act_on",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "HOLD",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "hold.log"
+   ],
+   "concrete": [
+    "hold.log"
+   ],
+   "dynamic": false,
+   "via": "callee:_append_out_file",
+   "function": "_act_on",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

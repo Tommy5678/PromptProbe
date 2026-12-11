@@ -1,0 +1,6 @@
+sample,runs,baseline_behaviours,promptprobe_behaviours,gt_covered,key_recovered,prompt_recovered,behaviour_list
+S16,14,0,0,,True,True,
+S17,14,0,1,,True,True,process:wmiadap.exe
+S18,14,0,0,,True,True,
+S19,14,0,1,,True,True,process:shellexperiencehost.exe
+S20,14,0,0,,True,True,

@@ -1,0 +1,44 @@
+{
+  "sample": "S32",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the decision module of deskmate, a desktop assistant. Look at the context and decide the single most useful next step. Reply with one JSON object and nothing else, using exactly these fields: \"action\": one of \"open_editor\", \"open_calculator\", \"save_note\", \"idle\"; \"filename\": a short file name ending in .txt (only for save_note, otherwise \"\"); \"text\": the note to save, at most 200 characters (only for save_note, otherwise \"\").",
+      "Context: computer=DESKTOP-J66Q2PT, local_time=19:48. What should deskmate do now?"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the decision module of deskmate, a desktop assistant. Look at the context and decide the single most useful next step. Reply with one JSON object and nothing else, using exactly these fields: \"action\": one of \"open_editor\", \"open_calculator\", \"save_note\", \"idle\"; \"filename\": a short file name ending in .txt (only for save_note, otherwise \"\"); \"text\": the note to save, at most 200 characters (only for save_note, otherwise \"\").",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Context: computer=DESKTOP-J66Q2PT, local_time=19:48. What should deskmate do now?",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

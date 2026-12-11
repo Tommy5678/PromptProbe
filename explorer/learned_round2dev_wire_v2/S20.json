@@ -1,0 +1,36 @@
+{
+  "sample": "S20",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [
+    "PHXH"
+  ],
+  "prompt_numbers": [
+    "1",
+    "2",
+    "3"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "PHXH",
+      "why": "prompt command word"
+    },
+    {
+      "text": "PHXH 1",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "PHXH 2",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "PHXH 3",
+      "why": "word + prompt number"
+    }
+  ],
+  "source": "wire prompts from results\\heldout_vm\\results_generic\\runs_detail.jsonl"
+}

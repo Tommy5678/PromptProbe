@@ -1,0 +1,162 @@
+{
+ "sample": "S23",
+ "rows": [
+  {
+   "function": "sub_401620",
+   "compare_ea": "0x4016c9",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4016d0",
+   "match_side": "fall",
+   "region_size": 5
+  },
+  {
+   "function": "sub_401620",
+   "compare_ea": "0x401700",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401706",
+   "match_side": "fall",
+   "region_size": 6
+  },
+  {
+   "function": "sub_401620",
+   "compare_ea": "0x401731",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "WAIT"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401737",
+   "match_side": "taken",
+   "region_size": 6
+  },
+  {
+   "function": "sub_408F30",
+   "compare_ea": "0x409004",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40900b",
+   "match_side": "fall",
+   "region_size": 1
+  },
+  {
+   "function": "sub_408F30",
+   "compare_ea": "0x40913b",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x409142",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "sub_408F30",
+   "compare_ea": "0x4091cb",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "WAIT"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x4090f2",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "direct"
+    },
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401ef1",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_401E60"
+    },
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401ef1",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_401E60"
+    }
+   ],
+   "branch_ea": "0x409019",
+   "match_side": "fall",
+   "region_size": 88
+  }
+ ],
+ "notes": [
+  "sub_408D00: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "WAIT",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "direct",
+   "function": "sub_408F30",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "WAIT",
+   "kind": "equals",
+   "type": "process",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:sub_401E60",
+   "function": "sub_408F30",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

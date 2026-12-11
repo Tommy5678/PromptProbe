@@ -1,0 +1,173 @@
+{
+  "sample": "B16",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 46,
+  "capped": true,
+  "replies": [
+    {
+      "text": "Die Datei wurde erfolgreich kopiert.",
+      "why": "local model answer, seen 3 of 60 times"
+    },
+    {
+      "text": "Eine neue Version von {software} ist verfügbar.",
+      "why": "local model answer, seen 3 of 60 times"
+    },
+    {
+      "text": "Wählen Sie eine Sprache für Ihre Benutzeroberfläche.",
+      "why": "local model answer, seen 3 of 60 times"
+    },
+    {
+      "text": "Der Update-Prozess hat begonnen.",
+      "why": "local model answer, seen 3 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Link erstellen?",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie das Ordner, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "Bitte die Netzwerkeinstellungen konfigurieren.",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "Wählen Sie den gewünschten Benutzertyp für das zu erstellende Konto.",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "Möchten Sie {program} jetzt ausführen?",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "Ihr System wird neu starten. Bitte speichern Sie alle Änderungen.",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicherplatz.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie das Verzeichnis, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen zum Setup-Assistenten.\n2. Wählen Sie den Ordner, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Beenden, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspace.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie das Ordner, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie das Ordner, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicherplatz.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner aus, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf „Fertigstellen“, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicherplatz.\n5. Möchten Sie eine Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie das Verzeichnis, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Link erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen zum Setup-Assistenten.\n2. Wählen Sie das Verzeichnis, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner aus, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenplatz.\n5. Möchten Sie eine Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie das Ordner, in das {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen zum Setup-Assistenten.\n2. Wählen Sie das Ordner, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf „Fertigstellen“, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Buchmark erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen zum Setup-Assistenten.\n2. Wählen Sie den Ordner aus, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicherplatz.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen bei dem Setup-Assistenten.\n2. Wählen Sie den Ordner aus, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf „Fertigstellen“, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie das Verzeichnis, in das {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner aus, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf „Fertig“ zum Schließen des Assistenten.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie eine Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicherplatz.\n5. Möchten Sie einen Desktop-Link erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie das Ordner, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie eine Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen zum Setup-Assistenten.\n2. Wählen Sie das Verzeichnis, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicherplatz.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen zum Setup-Assistenten.\n2. Wählen Sie den Ordner, in den {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf „Fertigstellen“, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Bereitstellungspfeil erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen beim Setup-Assistenten.\n2. Wählen Sie den Ordner aus, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf „Fertig“ zum Schließen des Assistenten.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen zum Setup-Assistenten.\n2. Wählen Sie das Verzeichnis, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie eine Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen zum Setup-Assistenten.\n2. Wählen Sie den Ordner, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Festplattenspeicher.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "1. Willkommen zum Setup-Assistenten.\n2. Wählen Sie das Verzeichnis, in dem {name} installiert werden soll.\n3. Installation abgeschlossen. Klicken Sie auf Fertig, um den Assistenten zu schließen.\n4. Nicht genügend freier Speicherplatz.\n5. Möchten Sie einen Desktop-Verknüpfung erstellen?",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Bitte konfigurieren Sie die Netzwerkeinstellungen.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Wählen Sie den gewünschten Benutzerkontotyp.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Ihr Computer hat wenig Speicherplatz.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Ihr Computer hat nicht viel Speicherplatz mehr.",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

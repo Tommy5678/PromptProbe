@@ -1,0 +1,36 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "4b1271f3": "neutral"
+   },
+   "new_classes": [
+    "4b1271f3"
+   ],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "4b1271f3": {
+   "label": "Cycle check for relay node 7.",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

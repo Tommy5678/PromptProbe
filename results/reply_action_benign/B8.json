@@ -1,0 +1,59 @@
+{
+ "sample": "B8",
+ "rows": [
+  {
+   "function": "_json_string_value",
+   "compare_ea": "0x4018e5",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "\"content\"",
+    "\"text\":"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4018f8",
+   "match_side": "taken",
+   "region_size": 95
+  },
+  {
+   "function": "_ask_openai",
+   "compare_ea": "0x401d66",
+   "api": "json_string_value",
+   "kind": "contains",
+   "via": "helper:_json_string_value",
+   "role": "field",
+   "words": [
+    "\"content\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401d6d",
+   "match_side": "fall",
+   "region_size": 6
+  },
+  {
+   "function": "_ask_claude",
+   "compare_ea": "0x401ec0",
+   "api": "json_string_value",
+   "kind": "contains",
+   "via": "helper:_json_string_value",
+   "role": "field",
+   "words": [
+    "\"text\":"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401ec7",
+   "match_side": "fall",
+   "region_size": 6
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

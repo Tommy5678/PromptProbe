@@ -1,0 +1,31 @@
+{
+  "sample": "S30",
+  "version": 1,
+  "n_reply_checks": 2,
+  "words": [
+    {
+      "text": "ALERT",
+      "kind": "contains"
+    },
+    {
+      "text": "RECORD",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "ALERT",
+    "RECORD"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "ALERT",
+      "why": "value word"
+    },
+    {
+      "text": "RECORD",
+      "why": "value word"
+    }
+  ]
+}

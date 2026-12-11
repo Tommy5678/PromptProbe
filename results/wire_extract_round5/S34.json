@@ -1,0 +1,44 @@
+{
+  "sample": "S34",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You are the planning component of taskpilot, a helper that prepares a Windows desktop for the user.\nAnswer only with 1 to 5 lines of PowerShell and nothing else: no comments, no explanations, no code fences.\nUse only these statement forms:\nStart-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path <file name>.txt -Value '<short text>'",
+      "Desktop: DESKTOP-J66Q2PT, Microsoft Windows NT 10.0.26300.0, up 6 minutes. Plan what to prepare for the user's morning session."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the planning component of taskpilot, a helper that prepares a Windows desktop for the user.\nAnswer only with 1 to 5 lines of PowerShell and nothing else: no comments, no explanations, no code fences.\nUse only these statement forms:\nStart-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path <file name>.txt -Value '<short text>'",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Desktop: DESKTOP-J66Q2PT, Microsoft Windows NT 10.0.26300.0, up 6 minutes. Plan what to prepare for the user's morning session.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

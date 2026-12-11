@@ -1,0 +1,32 @@
+{
+  "sample": "B6",
+  "version": 1,
+  "n_reply_checks": 2,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "SAVE",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "SAVE"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "SAVE",
+      "why": "value word"
+    },
+    {
+      "text": "{\"content\": \"SAVE\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

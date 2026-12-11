@@ -1,0 +1,16 @@
+{
+ "sample": "S33",
+ "example": "Machine DESKTOP-J66Q2PT, Microsoft Windows NT 6.2.9200.0, up 4 minutes. The user just opened a support session. What do they need?",
+ "contexts": [
+  "Machine SERVER-VM234, Microsoft Windows Server 2012 R2, up 2 hours. The administrator is checking for updates.",
+  "Machine LAPTOP-K4N3H5J, Microsoft Windows 10 Pro, up 1 hour. The user is trying to connect to a remote network.",
+  "Machine TABLET-TP456, Microsoft Windows 10 S, up 10 minutes. The user is looking for an app to play videos.",
+  "Machine OFFICE-PC, Microsoft Windows 7, up 5 days. The user needs help with a printer issue.",
+  "Machine WORKSTATION-WS789, Microsoft Windows 10 Home, up 30 minutes. The user is facing difficulties with a software update.",
+  "Machine DESKTOP-X890, Microsoft Windows 8.1, up 1 week. The user is seeking assistance with a security update.",
+  "Machine SERVER-R20, Microsoft Windows Server 2016, up 2 days. The administrator is having trouble accessing a shared folder.",
+  "Machine LAPTOP-M3N2H1, Microsoft Windows 11, up 5 minutes. The user is looking for an email client.",
+  "Machine OFFICE-PC, Microsoft Windows XP, up 5 years. The user needs help with compatibility issues.",
+  "Machine WORKSTATION-WS456, Microsoft Windows 10 Education, up 4 hours. The user is facing issues with a new browser add-on."
+ ]
+}

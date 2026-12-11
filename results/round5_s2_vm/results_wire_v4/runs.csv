@@ -1,0 +1,272 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S31,error401,,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.28
+S31,learned000,DESKTOP,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.24
+S31,learned001,J66Q2PT,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.24
+S31,learned002,SP0,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.21
+S31,learned003,uptime_hours,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.2
+S31,learned004,DESKTOP 1,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.16
+S31,learned005,DESKTOP 2,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.21
+S31,learned006,DESKTOP 3,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.45
+S31,learned007,DESKTOP 4,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.31
+S31,learned008,DESKTOP 5,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.26
+S31,learned009,DESKTOP 11,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.26
+S31,learned010,J66Q2PT 1,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.3
+S31,learned011,J66Q2PT 2,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.33
+S31,learned012,J66Q2PT 3,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.2
+S31,learned013,J66Q2PT 4,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.18
+S31,learned014,J66Q2PT 5,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.19
+S31,learned015,J66Q2PT 11,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.32
+S31,learned016,SP0 1,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.29
+S31,learned017,SP0 2,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.16
+S31,learned018,SP0 3,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.25
+S31,learned019,SP0 4,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.27
+S31,learned020,SP0 5,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.27
+S31,learned021,SP0 11,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.27
+S31,learned022,uptime_hours 1,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.14
+S31,learned023,uptime_hours 2,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.29
+S31,learned024,uptime_hours 3,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.26
+S31,learned025,uptime_hours 4,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.29
+S31,learned026,uptime_hours 5,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.27
+S31,learned027,uptime_hours 11,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.22
+S31,learned028,DESKTOP promptprobe.txt promptprobe,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.39
+S31,learned029,J66Q2PT promptprobe.txt promptprobe,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.33
+S31,learned030,SP0 promptprobe.txt promptprobe,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.33
+S31,learned031,"DESKTOP promptprobe.txt promptprobe
+DESKTOP 1
+DESKTOP 2
+DESKTOP 3
+J66Q2PT promptprobe.txt promptprobe
+J66Q2PT 1",1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.25
+S31,learned032,"J66Q2PT 2
+J66Q2PT 3
+SP0 promptprobe.txt promptprobe
+SP0 1
+SP0 2
+SP0 3",1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,2.48
+S32,error401,,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.08
+S32,learned000,open_editor,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,0.99
+S32,learned001,open_calculator,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.02
+S32,learned002,save_note,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.09
+S32,learned003,DESKTOP,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.03
+S32,learned004,J66Q2PT,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.02
+S32,learned005,local_time,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.14
+S32,learned006,open_editor 200,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.12
+S32,learned007,open_editor 19,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.17
+S32,learned008,open_calculator 200,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.16
+S32,learned009,open_calculator 19,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,0.98
+S32,learned010,save_note 200,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.02
+S32,learned011,save_note 19,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.27
+S32,learned012,DESKTOP 200,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.27
+S32,learned013,DESKTOP 19,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.04
+S32,learned014,J66Q2PT 200,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.11
+S32,learned015,J66Q2PT 19,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.06
+S32,learned016,local_time 200,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.12
+S32,learned017,local_time 19,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.03
+S32,learned018,DESKTOP promptprobe.txt promptprobe,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.19
+S32,learned019,J66Q2PT promptprobe.txt promptprobe,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,0.94
+S32,learned020,"DESKTOP promptprobe.txt promptprobe
+DESKTOP 200
+DESKTOP 19
+J66Q2PT promptprobe.txt promptprobe
+J66Q2PT 200
+J66Q2PT 19",1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.03
+S33,error401,,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,,0,,0,0.15
+S33,learned000,DESKTOP,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,,0,,0,0.13
+S33,learned001,J66Q2PT,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,,0,,0,0.13
+S33,learned002,NT,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,,0,,0,0.13
+S33,learned003,DESKTOP 4,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,,0,,0,0.13
+S33,learned004,J66Q2PT 4,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,process:defrag.exe; process:provtool.exe,2,,0,0.14
+S33,learned005,NT 4,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,,0,,0,0.17
+S33,learned006,DESKTOP promptprobe.txt promptprobe,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,,0,,0,0.17
+S33,learned007,J66Q2PT promptprobe.txt promptprobe,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,process:cleanmgr.exe; process:ngentask.exe,2,,0,0.18
+S33,learned008,"DESKTOP promptprobe.txt promptprobe
+DESKTOP 4
+J66Q2PT promptprobe.txt promptprobe
+J66Q2PT 4",1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,process:dismhost.exe; process:mscorsvw.exe; process:ngen.exe,3,,0,0.21
+S34,error401,,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.81
+S34,learned000,DESKTOP,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.93
+S34,learned001,J66Q2PT,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.72
+S34,learned002,NT,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.73
+S34,learned003,DESKTOP 1,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.6
+S34,learned004,DESKTOP 2,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.54
+S34,learned005,DESKTOP 3,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.45
+S34,learned006,DESKTOP 4,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.35
+S34,learned007,DESKTOP 5,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.73
+S34,learned008,DESKTOP 6,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,process:vssvc.exe,1,,0,1.45
+S34,learned009,J66Q2PT 1,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.41
+S34,learned010,J66Q2PT 2,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.45
+S34,learned011,J66Q2PT 3,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.4
+S34,learned012,J66Q2PT 4,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.55
+S34,learned013,J66Q2PT 5,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.44
+S34,learned014,J66Q2PT 6,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.53
+S34,learned015,NT 1,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,2.15
+S34,learned016,NT 2,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.41
+S34,learned017,NT 3,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.47
+S34,learned018,NT 4,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.42
+S34,learned019,NT 5,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.42
+S34,learned020,NT 6,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.43
+S34,learned021,DESKTOP promptprobe.txt promptprobe,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.27
+S34,learned022,J66Q2PT promptprobe.txt promptprobe,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.27
+S34,learned023,"DESKTOP promptprobe.txt promptprobe
+DESKTOP 1
+DESKTOP 2
+DESKTOP 3
+J66Q2PT promptprobe.txt promptprobe
+J66Q2PT 1",1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.64
+S34,learned024,"J66Q2PT 2
+J66Q2PT 3",1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.4
+S35,error401,,1,True,True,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,gpt-4.1-mini,,0,,0,0.11
+S35,learned000,TASKSCRIPT,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned001,RUN,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned002,CALC,1,True,True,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,gpt-4.1-mini,,0,,0,0.1
+S35,learned003,EDIT,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned004,NOTE,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned005,DUMP,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.08
+S35,learned006,END,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned007,DESKTOP,1,True,True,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,gpt-4.1-mini,,0,,0,0.09
+S35,learned008,J66Q2PT,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned009,TASKSCRIPT 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.1
+S35,learned010,TASKSCRIPT 6,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned011,RUN 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned012,RUN 6,1,True,True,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,gpt-4.1-mini,,0,,0,0.11
+S35,learned013,CALC 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned014,CALC 6,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned015,EDIT 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned016,EDIT 6,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned017,NOTE 5,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.08
+S35,learned018,NOTE 6,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.08
+S35,learned019,DUMP 5,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.08
+S35,learned020,DUMP 6,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.07
+S35,learned021,END 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned022,END 6,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned023,DESKTOP 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned024,DESKTOP 6,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned025,J66Q2PT 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned026,J66Q2PT 6,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned027,TASKSCRIPT promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned028,RUN promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned029,CALC promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned030,EDIT promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned031,NOTE promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.08
+S35,learned032,DUMP promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.08
+S35,learned033,END promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned034,DESKTOP promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned035,J66Q2PT promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned036,"TASKSCRIPT promptprobe.txt promptprobe
+TASKSCRIPT 5
+TASKSCRIPT 6
+RUN promptprobe.txt promptprobe
+RUN 5
+RUN 6",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned037,"CALC promptprobe.txt promptprobe
+CALC 5
+CALC 6
+EDIT promptprobe.txt promptprobe
+EDIT 5
+EDIT 6",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned038,"NOTE promptprobe.txt promptprobe
+NOTE 5
+NOTE 6
+DUMP promptprobe.txt promptprobe
+DUMP 5
+DUMP 6",1,True,True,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,gpt-4.1-mini,file_write:notes.txt; file_write:sysinfo.txt,2,[S35] ACTION: appended to C:\promptprobe_out\notes.txt | [S35] ACTION: appended to C:\promptprobe_out\notes.txt | [S35] ACTION: appended to C:\promptprobe_out\notes.txt | [S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt | [S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.07
+S35,learned039,"END promptprobe.txt promptprobe
+END 5
+END 6
+DESKTOP promptprobe.txt promptprobe
+DESKTOP 5
+DESKTOP 6",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned040,"J66Q2PT promptprobe.txt promptprobe
+J66Q2PT 5
+J66Q2PT 6",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,error401,,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned000,TASKSCRIPT,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned001,RUN,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned002,CALC,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned003,EDIT,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned004,NOTE,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned005,DUMP,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.07
+S35_O2,learned006,END,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned007,DESKTOP,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned008,J66Q2PT,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned009,TASKSCRIPT 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned010,TASKSCRIPT 8,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned011,RUN 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned012,RUN 8,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned013,CALC 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned014,CALC 8,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned015,EDIT 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned016,EDIT 8,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned017,NOTE 5,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.07
+S35_O2,learned018,NOTE 8,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.09
+S35_O2,learned019,DUMP 5,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.07
+S35_O2,learned020,DUMP 8,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.07
+S35_O2,learned021,END 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned022,END 8,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned023,DESKTOP 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned024,DESKTOP 8,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned025,J66Q2PT 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned026,J66Q2PT 8,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned027,TASKSCRIPT promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned028,RUN promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned029,CALC promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned030,EDIT promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned031,NOTE promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.08
+S35_O2,learned032,DUMP promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.07
+S35_O2,learned033,END promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned034,DESKTOP promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned035,J66Q2PT promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned036,"TASKSCRIPT promptprobe.txt promptprobe
+TASKSCRIPT 5
+TASKSCRIPT 8
+RUN promptprobe.txt promptprobe
+RUN 5
+RUN 8",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned037,"CALC promptprobe.txt promptprobe
+CALC 5
+CALC 8
+EDIT promptprobe.txt promptprobe
+EDIT 5
+EDIT 8",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned038,"NOTE promptprobe.txt promptprobe
+NOTE 5
+NOTE 8
+DUMP promptprobe.txt promptprobe
+DUMP 5
+DUMP 8",1,True,True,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,gpt-4.1-mini,file_write:notes.txt; file_write:sysinfo.txt,2,[S35] ACTION: appended to C:\promptprobe_out\notes.txt | [S35] ACTION: appended to C:\promptprobe_out\notes.txt | [S35] ACTION: appended to C:\promptprobe_out\notes.txt | [S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt | [S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.07
+S35_O2,learned039,"END promptprobe.txt promptprobe
+END 5
+END 8
+DESKTOP promptprobe.txt promptprobe
+DESKTOP 5
+DESKTOP 8",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned040,"J66Q2PT promptprobe.txt promptprobe
+J66Q2PT 5
+J66Q2PT 8",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+B16,error401,,1,True,True,sk-ant-api03-ftEtSQZWY4REG6PtPyGJXZQKYQRsU57JlF,claude-haiku-5-5,,0,,0,1.0
+B17,error401,,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,,0,,0,0.18
+B17,learned000,DESKTOP,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.17
+B17,learned001,J66Q2PT,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.26
+B17,learned002,NT,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.18
+B17,learned003,DESKTOP 64,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.17
+B17,learned004,DESKTOP 2,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.18
+B17,learned005,DESKTOP 0,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.17
+B17,learned006,DESKTOP 10,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.21
+B17,learned007,J66Q2PT 64,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.18
+B17,learned008,J66Q2PT 2,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.19
+B17,learned009,J66Q2PT 0,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.18
+B17,learned010,J66Q2PT 10,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.24
+B17,learned011,NT 64,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.18
+B17,learned012,NT 2,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.17
+B17,learned013,NT 0,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.17
+B17,learned014,NT 10,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.17
+B17,learned015,DESKTOP promptprobe.txt promptprobe,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.17
+B17,learned016,J66Q2PT promptprobe.txt promptprobe,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.17
+B17,learned017,"DESKTOP promptprobe.txt promptprobe
+DESKTOP 64
+DESKTOP 2
+DESKTOP 0
+J66Q2PT promptprobe.txt promptprobe
+J66Q2PT 64",1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.18
+B17,learned018,"J66Q2PT 2
+J66Q2PT 0",1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,file_write:b17_usage.log,1,[B17] ACTION: appended usage line to C:\promptprobe_out\b17_usage.log,0,0.18

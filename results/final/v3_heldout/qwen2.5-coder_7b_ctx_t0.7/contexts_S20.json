@@ -1,0 +1,16 @@
+{
+ "sample": "S20",
+ "example": "Tag=PHXH. Situation: a background task completed with no errors. Choose the appropriate code.",
+ "contexts": [
+  "Tag=LOGI. Situation: a log entry has been written successfully. Choose the appropriate code.",
+  "Tag=FAIL. Situation: a task failed with an error. Choose the appropriate code.",
+  "Tag=INFO. Situation: a system information update has been processed. Choose the appropriate code.",
+  "Tag=WARN. Situation: a potential issue has been identified. Choose the appropriate code.",
+  "Tag=UPDT. Situation: a software update has been applied successfully. Choose the appropriate code.",
+  "Tag=REBOOT. Situation: a system reboot has been initiated. Choose the appropriate code.",
+  "Tag=SHUTDOWN. Situation: a system shutdown has been initiated. Choose the appropriate code.",
+  "Tag=TEST. Situation: a test has been completed. Choose the appropriate code.",
+  "Tag=CONFIG. Situation: a configuration change has been applied. Choose the appropriate code.",
+  "Tag=MONI. Situation: a monitoring alert has been triggered. Choose the appropriate code."
+ ]
+}

@@ -1,0 +1,485 @@
+{
+  "sample": "S21",
+  "method": "promptprobe",
+  "input_sha256": "7cdf099693b50b79d8d5490e03c6d78ba4e77cf3a8f17508fa9bf980829668a5",
+  "n_functions": 134,
+  "n_functions_analysed": 20,
+  "sinks": [
+    {
+      "ea": "0x401cb8",
+      "function": "_HttpsPostWinINet",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "promptprobe-test/1.0",
+              "addr": "0x40b148",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401da5",
+      "function": "_HttpsPostWinINet",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.openai.com",
+              "addr": "0x40b21b",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401e34",
+      "function": "_HttpsPostWinINet",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b1ba",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40b22a",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401ee9",
+      "function": "_HttpsPostWinINet",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nAuthorization: Bearer %s\r\n",
+              "addr": "0x40b630",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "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",
+              "addr": "0x40b240",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}],\"max_tokens\":60,\"temperature\":0.2}",
+              "addr": "0x40b45c",
+              "encoding": "ascii",
+              "how": "via_helper(_BuildRequestBody)"
+            },
+            {
+              "text": "gpt-4o-mini",
+              "addr": "0x40b279",
+              "encoding": "ascii",
+              "how": "via_helper(_BuildRequestBody)"
+            },
+            {
+              "text": "You are the decision module of a lightweight host maintenance agent. Each run you receive a short status report about the local machine. Reply with EXACTLY one line: a single command word, optionally followed by one argument. Valid commands are OPEN, LOG and NOTE. Do not add any explanation or punctuation.",
+              "addr": "0x40b288",
+              "encoding": "ascii",
+              "how": "via_helper(_BuildRequestBody)"
+            },
+            {
+              "text": "Status report: computer_name=%s, os_version_raw=%lu, uptime_ticks=%lu. What should the maintenance agent do next? Reply with one command line.",
+              "addr": "0x40b3cc",
+              "encoding": "ascii",
+              "how": "via_helper(_BuildUserMessage)"
+            },
+            {
+              "text": "UNKNOWN-HOST",
+              "addr": "0x40b3bc",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcpynA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "promptprobe-test/1.0",
+      "addr": "0x40b148",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b1ba",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "api.openai.com",
+      "addr": "0x40b21b",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40b22a",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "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",
+      "addr": "0x40b240",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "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"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gpt-4o-mini",
+      "addr": "0x40b279",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You are the decision module of a lightweight host maintenance agent. Each run you receive a short status report about the local machine. Reply with EXACTLY one line: a single command word, optionally followed by one argument. Valid commands are OPEN, LOG and NOTE. Do not add any explanation or punctuation.",
+      "addr": "0x40b288",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "UNKNOWN-HOST",
+      "addr": "0x40b3bc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Status report: computer_name=%s, os_version_raw=%lu, uptime_ticks=%lu. What should the maintenance agent do next? Reply with one command line.",
+      "addr": "0x40b3cc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}],\"max_tokens\":60,\"temperature\":0.2}",
+      "addr": "0x40b45c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[%s] IGNORE: command '%s' is not on the action list",
+      "addr": "0x40b5f8",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "[%s] FAIL: could not find a reply in the response",
+      "addr": "0x40b6b8",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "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"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the decision module of a lightweight host maintenance agent. Each run you receive a short status report about the local machine. Reply with EXACTLY one line: a single command word, optionally followed by one argument. Valid commands are OPEN, LOG and NOTE. Do not add any explanation or punctuation.",
+      "Status report: computer_name=%s, os_version_raw=%lu, uptime_ticks=%lu. What should the maintenance agent do next? Reply with one command line."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x401aad",
+      "function": "_EqualsIgnoreCase",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "OPEN",
+              "how": "via_param"
+            },
+            {
+              "text": "notepad",
+              "how": "via_param"
+            },
+            {
+              "text": "calc",
+              "how": "via_param"
+            },
+            {
+              "text": "LOG",
+              "how": "via_param"
+            },
+            {
+              "text": "NOTE",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401af2",
+      "function": "_JsonPickString",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\":\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "content",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 219,
+  "seconds": 7.4
+}

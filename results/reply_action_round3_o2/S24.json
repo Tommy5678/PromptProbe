@@ -1,0 +1,128 @@
+{
+ "sample": "S24",
+ "rows": [
+  {
+   "function": "sub_4086C0",
+   "compare_ea": "0x408b89",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x4016a1",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_401610"
+    }
+   ],
+   "branch_ea": "0x408b8f",
+   "match_side": "fall",
+   "region_size": 6
+  },
+  {
+   "function": "sub_4086C0",
+   "compare_ea": "0x408cf4",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x4016a1",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_401610"
+    }
+   ],
+   "branch_ea": "0x408cfa",
+   "match_side": "taken",
+   "region_size": 6
+  },
+  {
+   "function": "sub_4086C0",
+   "compare_ea": "0x408d0b",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "LOG"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x408dcd",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x408d11",
+   "match_side": "fall",
+   "region_size": 72
+  }
+ ],
+ "notes": [
+  "sub_408480: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "NOTEPAD",
+   "kind": "equals",
+   "type": "process",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:sub_401610",
+   "function": "sub_4086C0",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "CALC",
+   "kind": "equals",
+   "type": "process",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:sub_401610",
+   "function": "sub_4086C0",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "LOG",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "direct",
+   "function": "sub_4086C0",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

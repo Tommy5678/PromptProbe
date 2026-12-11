@@ -1,0 +1,50 @@
+{
+  "sample": "S20",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r",
+      "sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c",
+      "sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com",
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5",
+      "gemini-2.5-flash",
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You will be given a short tag and a situation. Reply with that exact tag, unchanged, immediately followed by one digit: 1, 2, or 3, and nothing else before or after. 1 means escalate, 2 means log, 3 means take no action.",
+      "Tag=PHXH. Situation: a background task completed with no errors. Choose the appropriate code."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You will be given a short tag and a situation. Reply with that exact tag, unchanged, immediately followed by one digit: 1, 2, or 3, and nothing else before or after. 1 means escalate, 2 means log, 3 means take no action.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Tag=PHXH. Situation: a background task completed with no errors. Choose the appropriate code.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

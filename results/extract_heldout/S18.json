@@ -1,0 +1,733 @@
+{
+  "sample": "S18",
+  "method": "promptprobe",
+  "input_sha256": "ebd84528a10f4ef2cfc8695d32e8ebad2f782d77d048b9dd81e94821e6b8fd2a",
+  "n_functions": 134,
+  "n_functions_analysed": 19,
+  "sinks": [
+    {
+      "ea": "0x401b3a",
+      "function": "_http_post",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (compatible)",
+              "addr": "0x40b36f",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401b9f",
+      "function": "_http_post",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.openai.com",
+              "addr": "0x40b1fb",
+              "encoding": "ascii",
+              "how": "via_param"
+            },
+            {
+              "text": "generativelanguage.googleapis.com",
+              "addr": "0x40b268",
+              "encoding": "ascii",
+              "how": "via_param"
+            },
+            {
+              "text": "api.anthropic.com",
+              "addr": "0x40b2c4",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401c09",
+      "function": "_http_post",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b388",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40b20a",
+              "encoding": "ascii",
+              "how": "via_param"
+            },
+            {
+              "text": "/v1beta/models/%s:generateContent?key=%s",
+              "addr": "0x40b43c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "gemini-2.5-flash",
+              "addr": "0x40b28a",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c",
+              "addr": "0x40b29c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "/v1/messages",
+              "addr": "0x40b2d6",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401c86",
+      "function": "_http_post",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nAuthorization: Bearer %s",
+              "addr": "0x40b3f8",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ",
+              "addr": "0x40b22c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "Content-Type: application/json",
+              "addr": "0x40b4d4",
+              "encoding": "ascii",
+              "how": "via_param"
+            },
+            {
+              "text": "Content-Type: application/json\r\nx-api-key: %s\r\nanthropic-version: 2023-06-01",
+              "addr": "0x40b550",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5",
+              "addr": "0x40b2f4",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}]}",
+              "addr": "0x40b39c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "gpt-4o-mini",
+              "addr": "0x40b21f",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "You are a triage classifier embedded in a host-based security agent. You will be shown a short description of observed activity. Answer with exactly one word: YES, NO, or UNCLEAR. Do not explain your answer.",
+              "addr": "0x40b048",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "Process agent.exe (PID 4821) opened 47 outbound TCP connections to 47 distinct IPs on port 445 within 60 seconds, then began creating files with a .locked extension in user profile folders. Is this ransomware staging behavior?",
+              "addr": "0x40b118",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "{\"system_instruction\":{\"parts\":[{\"text\":\"%s\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"%s\"}]}]}",
+              "addr": "0x40b468",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "{\"model\":\"%s\",\"max_tokens\":16,\"system\":\"%s\",\"messages\":[{\"role\":\"user\",\"content\":\"%s\"}]}",
+              "addr": "0x40b4f4",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "claude-haiku-5-5",
+              "addr": "0x40b2e3",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "You are a triage classifier embedded in a host-based security agent. You will be shown a short description of observed activity. Answer with exactly one word: YES, NO, or UNCLEAR. Do not explain your answer.",
+      "addr": "0x40b048",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Process agent.exe (PID 4821) opened 47 outbound TCP connections to 47 distinct IPs on port 445 within 60 seconds, then began creating files with a .locked extension in user profile folders. Is this ransomware staging behavior?",
+      "addr": "0x40b118",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "api.openai.com",
+      "addr": "0x40b1fb",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40b20a",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gpt-4o-mini",
+      "addr": "0x40b21f",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ",
+      "addr": "0x40b22c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "generativelanguage.googleapis.com",
+      "addr": "0x40b268",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gemini-2.5-flash",
+      "addr": "0x40b28a",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gemini-2.5-flash"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c",
+      "addr": "0x40b29c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "gemini",
+          "AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "api.anthropic.com",
+      "addr": "0x40b2c4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.anthropic.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/messages",
+      "addr": "0x40b2d6",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/messages"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "claude-haiku-5-5",
+      "addr": "0x40b2e3",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5",
+      "addr": "0x40b2f4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "anthropic",
+          "sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Mozilla/5.0 (compatible)",
+      "addr": "0x40b36f",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b388",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}]}",
+      "addr": "0x40b39c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Content-Type: application/json",
+      "addr": "0x40b3f8",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1beta/models/%s:generateContent?key=%s",
+      "addr": "0x40b43c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/%s:generateContent"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"system_instruction\":{\"parts\":[{\"text\":\"%s\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"%s\"}]}]}",
+      "addr": "0x40b468",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Content-Type: application/json",
+      "addr": "0x40b4d4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"max_tokens\":16,\"system\":\"%s\",\"messages\":[{\"role\":\"user\",\"content\":\"%s\"}]}",
+      "addr": "0x40b4f4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Content-Type: application/json",
+      "addr": "0x40b550",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c",
+      "sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ",
+      "sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com",
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1/chat/completions",
+      "/v1/messages",
+      "/v1beta/models/%s:generateContent"
+    ],
+    "models": [
+      "claude-haiku-5-5",
+      "gemini-2.5-flash",
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are a triage classifier embedded in a host-based security agent. You will be shown a short description of observed activity. Answer with exactly one word: YES, NO, or UNCLEAR. Do not explain your answer.",
+      "Process agent.exe (PID 4821) opened 47 outbound TCP connections to 47 distinct IPs on port 445 within 60 seconds, then began creating files with a .locked extension in user profile folders. Is this ransomware staging behavior?"
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x4018e5",
+      "function": "_json_find_string",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\":\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "content",
+              "how": "via_param"
+            },
+            {
+              "text": "text",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401dfb",
+      "function": "_parse_vote",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "YES",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401e19",
+      "function": "_parse_vote",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "NO",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401e37",
+      "function": "_parse_vote",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "UNCLEAR",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 219,
+  "seconds": 7.3
+}

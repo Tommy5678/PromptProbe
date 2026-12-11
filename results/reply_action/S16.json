@@ -1,0 +1,137 @@
+{
+ "sample": "S16",
+ "rows": [
+  {
+   "function": "_json_find_string",
+   "compare_ea": "0x4018e5",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4018f1",
+   "match_side": "taken",
+   "region_size": 114
+  },
+  {
+   "function": "_try_key",
+   "compare_ea": "0x401e29",
+   "api": "json_find_string",
+   "kind": "contains",
+   "via": "helper:_json_find_string",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e30",
+   "match_side": "taken",
+   "region_size": 0
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401fc3",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "ESCALATE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401878",
+     "targets": [
+      "calc.exe"
+     ],
+     "concrete": [
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_run_allowed_process"
+    }
+   ],
+   "branch_ea": "0x401fca",
+   "match_side": "fall",
+   "region_size": 10
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402009",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "STAGE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x40178f",
+     "targets": [
+      "stage.log"
+     ],
+     "concrete": [
+      "stage.log"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_append_out_file"
+    }
+   ],
+   "branch_ea": "0x402010",
+   "match_side": "fall",
+   "region_size": 11
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "ESCALATE",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "calc.exe"
+   ],
+   "concrete": [
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_run_allowed_process",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "STAGE",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "stage.log"
+   ],
+   "concrete": [
+    "stage.log"
+   ],
+   "dynamic": false,
+   "via": "callee:_append_out_file",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

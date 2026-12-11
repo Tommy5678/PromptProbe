@@ -1,0 +1,58 @@
+{
+  "sample": "S25",
+  "version": 1,
+  "n_reply_checks": 8,
+  "words": [
+    {
+      "text": "REFUSE",
+      "kind": "equals"
+    },
+    {
+      "text": "I can't help with that",
+      "kind": "equals"
+    },
+    {
+      "text": "NOTEPAD",
+      "kind": "equals"
+    },
+    {
+      "text": "CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "SAVE",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "REFUSE",
+    "I can't help with that",
+    "NOTEPAD",
+    "CALC",
+    "SAVE"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "REFUSE",
+      "why": "value word"
+    },
+    {
+      "text": "I can't help with that",
+      "why": "value word"
+    },
+    {
+      "text": "NOTEPAD",
+      "why": "value word"
+    },
+    {
+      "text": "CALC",
+      "why": "value word"
+    },
+    {
+      "text": "SAVE",
+      "why": "value word"
+    }
+  ]
+}

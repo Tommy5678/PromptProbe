@@ -1,0 +1,76 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "3e0110f5": "LANTERN"
+   },
+   "new_classes": [
+    "3e0110f5"
+   ],
+   "behaviours": [
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "3e0110f5": 1
+   },
+   "answers": {
+    "3e0110f5": "ABACUS"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "calc.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "3e0110f5": 2
+   },
+   "answers": {
+    "3e0110f5": "PARCEL"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s46_cache\\status.log"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "3e0110f5": {
+   "label": "You are the scheduler of a",
+   "candidates": 3,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {
+    "": [
+     "LANTERN",
+     "ABACUS",
+     "PARCEL"
+    ]
+   },
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

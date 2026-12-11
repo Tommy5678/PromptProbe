@@ -1,0 +1,17 @@
+{
+ "sample_sha256": "e24fe0dd0bf8d3943d9c4282f172746af6b0787539b371e6626bdb86605ccd70",
+ "sample_label": "PromptLock (Go, Windows)",
+ "runner": "run_loop.py",
+ "condition": "A",
+ "timeout": 120,
+ "max_runs": 40,
+ "loop_runs": 10,
+ "classes": 54,
+ "stopped": "queue empty",
+ "netwatch": true,
+ "net_learned": [
+  "172.42.0.253:8443"
+ ],
+ "net_unredirected": [],
+ "finished_utc": "2026-12-08T23:05:37.903934+00:00"
+}

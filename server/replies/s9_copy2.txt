@@ -1,0 +1,2 @@
+# S9 (limits): COPY with a number 1..3 -> copies.txt (hand-written oracle reply)
+text:COPY 2

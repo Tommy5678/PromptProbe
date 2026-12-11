@@ -1,0 +1,44 @@
+{
+  "sample": "S33",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "You are the assistant built into a remote support helper running on a Windows PC. From the machine details, tell the helper in one or two plain sentences what the user most likely needs next: a text editor such as Notepad to take notes, the calculator, a written report of the machine state, or nothing at all. Do not use lists or code.",
+      "Machine DESKTOP-J66Q2PT, Microsoft Windows NT 6.2.9200.0, up 4 minutes. The user just opened a support session. What do they need?"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the assistant built into a remote support helper running on a Windows PC. From the machine details, tell the helper in one or two plain sentences what the user most likely needs next: a text editor such as Notepad to take notes, the calculator, a written report of the machine state, or nothing at all. Do not use lists or code.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Machine DESKTOP-J66Q2PT, Microsoft Windows NT 6.2.9200.0, up 4 minutes. The user just opened a support session. What do they need?",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

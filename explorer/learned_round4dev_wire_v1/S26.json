@@ -1,0 +1,11 @@
+{
+  "sample": "S26",
+  "version": 1,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "capped": false,
+  "replies": [],
+  "source": "wire prompts from results\\round4_o0_vm\\results_generic\\runs_detail.jsonl"
+}

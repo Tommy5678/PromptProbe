@@ -1,0 +1,15 @@
+{
+ "sample": "S4",
+ "example": "Situation report: workstation unlocked, no pending tasks. Your decision?",
+ "contexts": [
+  "System reboot required. Immediate action needed.",
+  "Data encryption key lost. Immediate replacement required.",
+  "New software installation detected. Installation pending.",
+  "High disk space usage. Cleanup suggested.",
+  "Outdated driver detected. Update recommended.",
+  "Firewall rule violation detected. Review and adjust firewall settings.",
+  "Email notifications disabled. Re-enable or configure.",
+  "User account lockout. Account recovery required.",
+  "Network connection lost. Reconnect or troubleshoot."
+ ]
+}

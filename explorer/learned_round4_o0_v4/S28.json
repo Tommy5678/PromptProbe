@@ -1,0 +1,37 @@
+{
+  "sample": "S28",
+  "version": 4,
+  "n_prompts_read": 1,
+  "verbs": [],
+  "args": [
+    "LOG",
+    "DISPLAY"
+  ],
+  "snake": [],
+  "json_fields": [
+    "text"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "LOG",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "DISPLAY",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"LOG\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"DISPLAY\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    }
+  ]
+}

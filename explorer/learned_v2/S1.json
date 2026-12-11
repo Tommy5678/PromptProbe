@@ -1,0 +1,55 @@
+{
+  "sample": "S1",
+  "version": 2,
+  "n_reply_checks": 3,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "RUN_NOTEPAD",
+      "kind": "contains"
+    },
+    {
+      "text": "WRITE_NOTE",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "RUN_NOTEPAD",
+    "WRITE_NOTE"
+  ],
+  "prompt_words": [
+    "RUN_NOTEPAD",
+    "WRITE_NOTE",
+    "NONE"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "value word"
+    },
+    {
+      "text": "WRITE_NOTE",
+      "why": "value word"
+    },
+    {
+      "text": "{\"content\": \"RUN_NOTEPAD\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"WRITE_NOTE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "NONE",
+      "why": "prompt command word"
+    }
+  ]
+}

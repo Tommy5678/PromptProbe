@@ -1,0 +1,127 @@
+{
+  "sample": "S9",
+  "version": 4,
+  "n_prompts_read": 4,
+  "verbs": [
+    "RUN_NOTEPAD",
+    "COPY"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "COPY ",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "COPY promptprobe",
+      "why": "v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"RUN_NOTEPAD\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"COPY \"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "COPY",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "COPY 1",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "COPY 2",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "COPY 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "COPY 0",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD 1",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD 2",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD 0",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 1}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 2}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 3}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 0}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "COPY promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "RUN_NOTEPAD promptprobe.txt promptprobe\nRUN_NOTEPAD 1\nRUN_NOTEPAD 2\nRUN_NOTEPAD 3\nCOPY promptprobe.txt promptprobe\nCOPY 1",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "COPY 2\nCOPY 3",
+      "why": "grammar: script of 2 lines",
+      "kind": "text"
+    }
+  ]
+}

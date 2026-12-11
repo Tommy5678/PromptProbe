@@ -1,0 +1,10 @@
+{
+  "sample": "S28",
+  "version": 5,
+  "kind": "echo",
+  "labels": [],
+  "digits": [],
+  "n_prompt_texts": 2,
+  "replies": [],
+  "source": "wire prompts from results\\round4_o0_vm\\results_generic\\runs_detail.jsonl"
+}

@@ -1,0 +1,121 @@
+{
+ "sample": "S4",
+ "rows": [
+  {
+   "function": "_get_reply_text",
+   "compare_ea": "0x401a5b",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "\"content\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401a6e",
+   "match_side": "taken",
+   "region_size": 82
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e86",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "RUN_NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401c01",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "callee:_action_run_notepad"
+    }
+   ],
+   "branch_ea": "0x401e8d",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401ea5",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "WRITE_NOTE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401d3f",
+     "targets": [
+      "C:\\promptprobe_out\\note.txt"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\note.txt"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "callee:_action_write_note"
+    }
+   ],
+   "branch_ea": "0x401eac",
+   "match_side": "fall",
+   "region_size": 2
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "RUN_NOTEPAD",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_action_run_notepad",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "WRITE_NOTE",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "C:\\promptprobe_out\\note.txt"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\note.txt"
+   ],
+   "dynamic": false,
+   "via": "callee:_action_write_note",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

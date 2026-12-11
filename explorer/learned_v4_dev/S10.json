@@ -1,0 +1,111 @@
+{
+  "sample": "S10",
+  "version": 4,
+  "n_prompts_read": 4,
+  "verbs": [
+    "max_tokens"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "op"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"op\": \"\\\"text\\\":\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 1",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 2",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 0",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 4",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 64",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"op\": 1}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"op\": 2}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"op\": 0}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"op\": 3}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"op\": 4}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"op\": 5}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"op\": 64}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens promptprobe.txt promptprobe\nmax_tokens 1\nmax_tokens 2\nmax_tokens 0",
+      "why": "grammar: script of 4 lines",
+      "kind": "text"
+    }
+  ]
+}

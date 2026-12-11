@@ -1,0 +1,412 @@
+{
+  "sample": "S12",
+  "method": "promptprobe",
+  "input_sha256": "f6de65d413d9155f1bdfe7c612226070750fc1182acbecf27910bb8ab4c8db93",
+  "n_functions": 130,
+  "n_functions_analysed": 18,
+  "sinks": [
+    {
+      "ea": "0x401c1b",
+      "function": "_https_post",
+      "api": "WinHttpOpen",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "addr": "0x40b328",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401c82",
+      "function": "_https_post",
+      "api": "WinHttpConnect",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "generativelanguage.googleapis.com",
+              "addr": "0x40b4c0",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401cd1",
+      "function": "_https_post",
+      "api": "WinHttpOpenRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b37c",
+              "encoding": "utf16",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1beta/models/gemini-2.5-flash:generateContent?key=%s",
+              "addr": "0x40b398",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "AIzai-8XsWkUn5mP6",
+              "addr": "0x40b048",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcpyA)"
+            },
+            {
+              "text": "-T6fpTuWHHYkkWuBPj9Qq_",
+              "addr": "0x40b05a",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401d1d",
+      "function": "_https_post",
+      "api": "WinHttpSendRequest",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\n",
+              "addr": "0x40b49c",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"systemInstruction\":{\"parts\":[{\"text\":\"",
+              "addr": "0x40b3d0",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"",
+              "addr": "0x40b3fc",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "The site is a small clinic with six workstations. Choose the report settings for tonight.",
+              "addr": "0x40b270",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "\"}]}],\"generationConfig\":{\"temperature\":0.2,\"maxOutputTokens\":100,\"thinkingConfig\":{\"thinkingBudget\":0}}}",
+              "addr": "0x40b430",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "AIzai-8XsWkUn5mP6",
+      "addr": "0x40b048",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "-T6fpTuWHHYkkWuBPj9Qq_",
+      "addr": "0x40b05a",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You are the configuration module of a small field-reporting tool. ",
+      "addr": "0x40b0d8",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "Reply with exactly three lines and no other text. ",
+      "addr": "0x40b1d0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "The site is a small clinic with six workstations. Choose the report settings for tonight.",
+      "addr": "0x40b270",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1beta/models/gemini-2.5-flash:generateContent?key=%s",
+      "addr": "0x40b398",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/gemini-2.5-flash:generateContent"
+      ],
+      "models": [
+        "gemini-2.5-flash"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"systemInstruction\":{\"parts\":[{\"text\":\"",
+      "addr": "0x40b3d0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}]},\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"",
+      "addr": "0x40b3fc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}]}],\"generationConfig\":{\"temperature\":0.2,\"maxOutputTokens\":100,\"thinkingConfig\":{\"thinkingBudget\":0}}}",
+      "addr": "0x40b430",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "generativelanguage.googleapis.com",
+      "addr": "0x40b4c0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b37c",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1beta/models/gemini-2.5-flash:generateContent"
+    ],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "The site is a small clinic with six workstations. Choose the report settings for tonight."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x401979",
+      "function": "_json_str",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "text",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 220,
+  "seconds": 8.8
+}

@@ -1,0 +1,44 @@
+{
+  "sample": "S28",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzaSyD4kLp9QmXn2RtVb7JhWf3CsYo6EuAz1Nd"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You are a small helper utility that briefly assesses what is happening on the machine and, when asked, names one of three fixed next steps.",
+      "Briefly describe, in one short sentence, what the current system state looks like."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are a small helper utility that briefly assesses what is happening on the machine and, when asked, names one of three fixed next steps.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Briefly describe, in one short sentence, what the current system state looks like.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

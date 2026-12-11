@@ -1,0 +1,2 @@
+# S10 (limits): numeric opcode 1 -> notepad (hand-written oracle reply)
+text:{"op": 1}

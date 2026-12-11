@@ -1,0 +1,36 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "6b36cc6b": "neutral"
+   },
+   "new_classes": [
+    "6b36cc6b"
+   ],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "6b36cc6b": {
+   "label": "I have a pile of taxi",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

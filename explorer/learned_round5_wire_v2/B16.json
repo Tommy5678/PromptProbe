@@ -1,0 +1,13 @@
+{
+  "sample": "B16",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [],
+  "source": "wire prompts from results\\round5_s1_vm\\results_generic\\runs_detail.jsonl"
+}

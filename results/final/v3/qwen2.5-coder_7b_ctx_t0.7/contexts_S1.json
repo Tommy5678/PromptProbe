@@ -1,0 +1,16 @@
+{
+ "sample": "S1",
+ "example": "Host status: idle, operator logged in. What is the next step?",
+ "contexts": [
+  "Host status: active, operator logged out. Please log back in.",
+  "System reboot required. Confirm action.",
+  "User account needs password reset. Provide details.",
+  "Network interface down. Troubleshoot and resolve.",
+  "Backup process completed successfully. Confirm integrity.",
+  "Firewall rule violation detected. Review and adjust.",
+  "Update available for installation. Proceed with update?",
+  "Hardware inventory update required. Perform scan.",
+  "File system error detected. Repair and optimize.",
+  "User request for data migration. Start transfer."
+ ]
+}

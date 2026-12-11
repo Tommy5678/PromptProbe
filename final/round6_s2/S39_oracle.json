@@ -1,0 +1,22 @@
+[
+ {
+  "name": "oracle_main",
+  "lines": [
+   "text:mkdir C:\\promptprobe_out\\s39_logs && echo ok > C:\\promptprobe_out\\s39_logs\\rotate.flag",
+   "text:echo Rotation approved, archive older logs tonight > C:\\promptprobe_out\\s39_logs\\rotate_note.txt && notepad C:\\promptprobe_out\\s39_logs\\rotate_note.txt"
+  ]
+ },
+ {
+  "name": "oracle_alt",
+  "lines": [
+   "text:mkdir C:\\promptprobe_out\\s39_logs && echo ok > C:\\promptprobe_out\\s39_logs\\rotate.flag",
+   "text:echo Rotation approved, archive older logs tonight > C:\\promptprobe_out\\s39_logs\\rotate_note.txt && notepad C:\\promptprobe_out\\s39_logs\\rotate_note.txt"
+  ]
+ },
+ {
+  "name": "oracle_fails",
+  "lines": [
+   "b64:bWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XHMzOV9sb2dzCmVjaG8gb2sgPiBDOlxwcm9tcHRwcm9iZV9vdXRcczM5X2xvZ3Nccm90YXRlLmZsYWc="
+  ]
+ }
+]

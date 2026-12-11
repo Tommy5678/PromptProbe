@@ -1,0 +1,14 @@
+{
+  "sample": "B17",
+  "file": "bin/B17.exe",
+  "method": "yara",
+  "summary": {
+    "keys_sent": [
+      "AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL"
+    ],
+    "hosts": [],
+    "paths": [],
+    "models": [],
+    "prompts": []
+  }
+}

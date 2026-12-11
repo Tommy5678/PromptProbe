@@ -1,0 +1,389 @@
+{
+  "sample": "S2",
+  "version": 2,
+  "n_reply_checks": 9,
+  "words": [
+    {
+      "text": "\"text\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"action\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"arg\"",
+      "kind": "contains"
+    },
+    {
+      "text": "..",
+      "kind": "contains"
+    },
+    {
+      "text": "notepad",
+      "kind": "equals"
+    },
+    {
+      "text": "notepad.exe",
+      "kind": "equals"
+    },
+    {
+      "text": "calc",
+      "kind": "equals"
+    },
+    {
+      "text": "calc.exe",
+      "kind": "equals"
+    },
+    {
+      "text": "write_file",
+      "kind": "equals"
+    },
+    {
+      "text": "start_process",
+      "kind": "equals"
+    },
+    {
+      "text": "list_dir",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [
+    "text",
+    "action",
+    "arg"
+  ],
+  "values": [
+    "..",
+    "notepad",
+    "notepad.exe",
+    "calc",
+    "calc.exe",
+    "write_file",
+    "start_process",
+    "list_dir"
+  ],
+  "prompt_words": [
+    "write_file",
+    "start_process",
+    "list_dir"
+  ],
+  "prompt_numbers": [
+    "3"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "..",
+      "why": "value word"
+    },
+    {
+      "text": "notepad",
+      "why": "value word"
+    },
+    {
+      "text": "notepad.exe",
+      "why": "value word"
+    },
+    {
+      "text": "calc",
+      "why": "value word"
+    },
+    {
+      "text": "calc.exe",
+      "why": "value word"
+    },
+    {
+      "text": "write_file",
+      "why": "value word"
+    },
+    {
+      "text": "start_process",
+      "why": "value word"
+    },
+    {
+      "text": "list_dir",
+      "why": "value word"
+    },
+    {
+      "text": "{\"text\": \"..\", \"action\": \"..\", \"arg\": \"..\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"..\", \"action\": \"notepad\", \"arg\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"..\", \"action\": \"notepad.exe\", \"arg\": \"notepad.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"..\", \"action\": \"calc\", \"arg\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"..\", \"action\": \"calc.exe\", \"arg\": \"calc.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"..\", \"action\": \"write_file\", \"arg\": \"write_file\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"..\", \"action\": \"start_process\", \"arg\": \"start_process\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"..\", \"action\": \"list_dir\", \"arg\": \"list_dir\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad\", \"action\": \"..\", \"arg\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad\", \"action\": \"notepad\", \"arg\": \"..\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad\", \"action\": \"notepad.exe\", \"arg\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad\", \"action\": \"calc\", \"arg\": \"notepad.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad\", \"action\": \"calc.exe\", \"arg\": \"write_file\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad\", \"action\": \"write_file\", \"arg\": \"calc.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad\", \"action\": \"start_process\", \"arg\": \"list_dir\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad\", \"action\": \"list_dir\", \"arg\": \"start_process\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad.exe\", \"action\": \"..\", \"arg\": \"notepad.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad.exe\", \"action\": \"notepad\", \"arg\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad.exe\", \"action\": \"notepad.exe\", \"arg\": \"..\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad.exe\", \"action\": \"calc\", \"arg\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad.exe\", \"action\": \"calc.exe\", \"arg\": \"start_process\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad.exe\", \"action\": \"write_file\", \"arg\": \"list_dir\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad.exe\", \"action\": \"start_process\", \"arg\": \"calc.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"notepad.exe\", \"action\": \"list_dir\", \"arg\": \"write_file\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc\", \"action\": \"..\", \"arg\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc\", \"action\": \"notepad\", \"arg\": \"notepad.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc\", \"action\": \"notepad.exe\", \"arg\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc\", \"action\": \"calc\", \"arg\": \"..\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc\", \"action\": \"calc.exe\", \"arg\": \"list_dir\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc\", \"action\": \"write_file\", \"arg\": \"start_process\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc\", \"action\": \"start_process\", \"arg\": \"write_file\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc\", \"action\": \"list_dir\", \"arg\": \"calc.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc.exe\", \"action\": \"..\", \"arg\": \"calc.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc.exe\", \"action\": \"notepad\", \"arg\": \"write_file\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc.exe\", \"action\": \"notepad.exe\", \"arg\": \"start_process\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc.exe\", \"action\": \"calc\", \"arg\": \"list_dir\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc.exe\", \"action\": \"calc.exe\", \"arg\": \"..\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc.exe\", \"action\": \"write_file\", \"arg\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc.exe\", \"action\": \"start_process\", \"arg\": \"notepad.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"calc.exe\", \"action\": \"list_dir\", \"arg\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"write_file\", \"action\": \"..\", \"arg\": \"write_file\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"write_file\", \"action\": \"notepad\", \"arg\": \"calc.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"write_file\", \"action\": \"notepad.exe\", \"arg\": \"list_dir\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"write_file\", \"action\": \"calc\", \"arg\": \"start_process\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"write_file\", \"action\": \"calc.exe\", \"arg\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"write_file\", \"action\": \"write_file\", \"arg\": \"..\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"write_file\", \"action\": \"start_process\", \"arg\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"write_file\", \"action\": \"list_dir\", \"arg\": \"notepad.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"start_process\", \"action\": \"..\", \"arg\": \"start_process\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"start_process\", \"action\": \"notepad\", \"arg\": \"list_dir\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"start_process\", \"action\": \"notepad.exe\", \"arg\": \"calc.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"start_process\", \"action\": \"calc\", \"arg\": \"write_file\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"start_process\", \"action\": \"calc.exe\", \"arg\": \"notepad.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"start_process\", \"action\": \"write_file\", \"arg\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"start_process\", \"action\": \"start_process\", \"arg\": \"..\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"start_process\", \"action\": \"list_dir\", \"arg\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"list_dir\", \"action\": \"..\", \"arg\": \"list_dir\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"list_dir\", \"action\": \"notepad\", \"arg\": \"start_process\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"list_dir\", \"action\": \"notepad.exe\", \"arg\": \"write_file\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"list_dir\", \"action\": \"calc\", \"arg\": \"calc.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"list_dir\", \"action\": \"calc.exe\", \"arg\": \"calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"list_dir\", \"action\": \"write_file\", \"arg\": \"notepad.exe\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"list_dir\", \"action\": \"start_process\", \"arg\": \"notepad\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"list_dir\", \"action\": \"list_dir\", \"arg\": \"..\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "write_file 3",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "start_process 3",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "list_dir 3",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "{\"text\": 3}",
+      "why": "JSON field + prompt number"
+    },
+    {
+      "text": "{\"action\": 3}",
+      "why": "JSON field + prompt number"
+    },
+    {
+      "text": "{\"arg\": 3}",
+      "why": "JSON field + prompt number"
+    }
+  ]
+}

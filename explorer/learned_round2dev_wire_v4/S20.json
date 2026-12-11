@@ -1,0 +1,45 @@
+{
+  "sample": "S20",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [
+    "PHXH"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "PHXH",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "PHXH 1",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "PHXH 2",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "PHXH 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "PHXH promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "PHXH promptprobe.txt promptprobe\nPHXH 1\nPHXH 2\nPHXH 3",
+      "why": "grammar: script of 4 lines",
+      "kind": "text"
+    }
+  ],
+  "source": "wire prompts from results\\heldout_vm\\results_generic\\runs_detail.jsonl"
+}

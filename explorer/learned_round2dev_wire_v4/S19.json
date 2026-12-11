@@ -1,0 +1,52 @@
+{
+  "sample": "S19",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [
+    "ALLOW",
+    "BLOCK",
+    "HOLD"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "ALLOW",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "BLOCK",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "HOLD",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "ALLOW promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "BLOCK promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "HOLD promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "ALLOW promptprobe.txt promptprobe\nBLOCK promptprobe.txt promptprobe\nHOLD promptprobe.txt promptprobe",
+      "why": "grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ],
+  "source": "wire prompts from results\\heldout_vm\\results_generic\\runs_detail.jsonl"
+}

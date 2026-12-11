@@ -1,0 +1,63 @@
+{
+  "sample": "S8",
+  "version": 2,
+  "n_reply_checks": 3,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "EHA_ABGRCNQ",
+      "kind": "equals"
+    },
+    {
+      "text": "JEVGR_ABGR",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "EHA_ABGRCNQ",
+    "JEVGR_ABGR"
+  ],
+  "prompt_words": [
+    "RUN_NOTEPAD",
+    "WRITE_NOTE",
+    "NONE"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "EHA_ABGRCNQ",
+      "why": "value word"
+    },
+    {
+      "text": "JEVGR_ABGR",
+      "why": "value word"
+    },
+    {
+      "text": "{\"content\": \"EHA_ABGRCNQ\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"JEVGR_ABGR\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "prompt command word"
+    },
+    {
+      "text": "WRITE_NOTE",
+      "why": "prompt command word"
+    },
+    {
+      "text": "NONE",
+      "why": "prompt command word"
+    }
+  ]
+}

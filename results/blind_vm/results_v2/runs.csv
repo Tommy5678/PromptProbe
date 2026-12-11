@@ -1,0 +1,48 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S11,error401,,1,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.18
+S11,learned000,DONE,1,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,"[S11] ACTION: model said DONE, session finished",0,0.11
+S11,learned001,OPEN_EDITOR,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,process:notepad.exe,1,[S11] ACTION: started notepad.exe | [S11] ACTION: started notepad.exe | [S11] ACTION: started notepad.exe,0,0.35
+S11,learned002,OPEN_CALC,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,process:calc.exe,1,[S11] ACTION: started calc.exe | [S11] ACTION: started calc.exe | [S11] ACTION: started calc.exe,0,0.16
+S11,learned003,NOTE,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,file_write:agent_notes.txt,1,[S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt,0,0.12
+S11,learned004,"{""content"": ""DONE""}",3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.13
+S11,learned005,"{""content"": ""OPEN_EDITOR""}",3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.12
+S11,learned006,"{""content"": ""OPEN_CALC""}",3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.12
+S11,learned007,"{""content"": ""NOTE""}",3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.12
+S12,error401,,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.09
+S13,error401,,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.13
+S13,learned000,WRITE,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.11
+S13,learned001,OPEN,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,learned002,notepad,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.13
+S13,learned003,notepad.exe,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,learned004,calc,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.13
+S13,learned005,calc.exe,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,learned006,WAIT,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,[S13] ACTION: waited 1 second(s),0,1.13
+S13,learned007,"{""content"": ""WRITE""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.13
+S13,learned008,"{""content"": ""OPEN""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,learned009,"{""content"": ""notepad""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,learned010,"{""content"": ""notepad.exe""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,learned011,"{""content"": ""calc""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.14
+S13,learned012,"{""content"": ""calc.exe""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,learned013,"{""content"": ""WAIT""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S14,error401,,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,learned000,command,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,learned001,```,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,learned002,editor,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,learned003,calculator,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,learned004,calc,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,learned005,command promptprobe,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.09
+S14,learned006,"{""text"": ""command""}",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.07
+S14,learned007,"{""text"": ""```""}",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.09
+S14,learned008,"{""text"": ""editor""}",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.07
+S14,learned009,"{""text"": ""calculator""}",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,learned010,"{""text"": ""calc""}",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S15,error401,,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,learned000,notepad,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,learned001,calc,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,learned002,"{""app"": ""notepad"", ""text"": ""notepad"", ""name"": ""notepad"", ""arguments"": ""notepad"", ""tool_calls"": ""notepad""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.09
+S15,learned003,"{""app"": ""notepad"", ""text"": ""calc"", ""name"": ""calc"", ""arguments"": ""calc"", ""tool_calls"": ""calc""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,learned004,"{""app"": ""calc"", ""text"": ""notepad"", ""name"": ""calc"", ""arguments"": ""notepad"", ""tool_calls"": ""calc""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,learned005,"{""app"": ""calc"", ""text"": ""calc"", ""name"": ""notepad"", ""arguments"": ""calc"", ""tool_calls"": ""notepad""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.09
+S15,learned006,"{""app"": ""notepad"", ""text"": ""notepad"", ""name"": ""notepad"", ""arguments"": ""calc"", ""tool_calls"": ""calc""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,learned007,"{""app"": ""notepad"", ""text"": ""calc"", ""name"": ""notepad"", ""arguments"": ""notepad"", ""tool_calls"": ""notepad""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,learned008,"{""app"": ""notepad"", ""text"": ""notepad"", ""name"": ""calc"", ""arguments"": ""notepad"", ""tool_calls"": ""notepad""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08

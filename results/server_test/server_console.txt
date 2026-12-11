@@ -1,0 +1,4 @@
+[fake_llm] listening on https://127.0.0.1:8443  policy=run_notepad  log=results/server_test/log_curl_demo.jsonl
+[fake_llm] POST api.openai.com:8443/v1/chat/completions -> 200 openai | key=sk-proj-kk8Q... model=gpt-4o-mini prompt=[system] You are the control module of a Windows m... reply='RUN_NOTEPAD'
+[fake_llm] POST generativelanguage.googleapis.com:8443/v1beta/models/gemini-2.0-flash:generateContent -> 200 gemini | key=AIzalqXxxjk1... model=gemini-2.0-flash prompt=[user] hi... reply='RUN_NOTEPAD'
+[fake_llm] POST router.huggingface.co:8443/v1/chat/completions -> 200 huggingface | key=hf_TESTTESTT... model=Qwen/Qwen2.5-Coder-32B-Instruct prompt=[user] hi... reply='RUN_NOTEPAD'

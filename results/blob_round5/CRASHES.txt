@@ -1,0 +1,4 @@
+blob_decode.py (frozen) on round 5, 2026-11-17:
+S33.exe CRASH ValueError: min() iterable argument is empty  (.NET file: no x86 code-section ranges)
+B17.exe CRASH ValueError: min() iterable argument is empty  (.NET file)
+all others: output JSON in this folder

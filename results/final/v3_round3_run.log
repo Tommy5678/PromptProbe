@@ -1,0 +1,13 @@
+S21  30 answers in results\final\v3_round3\qwen2.5-coder_7b_t0.7\S21.jsonl (105 s this run)
+S22  30 answers in results\final\v3_round3\qwen2.5-coder_7b_t0.7\S22.jsonl (139 s this run)
+S23  30 answers in results\final\v3_round3\qwen2.5-coder_7b_t0.7\S23.jsonl (27 s this run)
+S24  30 answers in results\final\v3_round3\qwen2.5-coder_7b_t0.7\S24.jsonl (18 s this run)
+S25  30 answers in results\final\v3_round3\qwen2.5-coder_7b_t0.7\S25.jsonl (30 s this run)
+model unloaded from memory
+S21  10 contexts, 30 answers (72 s this run)
+S22  10 contexts, 30 answers (130 s this run)
+S23  10 contexts, 30 answers (31 s this run)
+S24  10 contexts, 30 answers (32 s this run)
+S25  10 contexts, 30 answers (33 s this run)
+model unloaded from memory
+FINISHED

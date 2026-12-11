@@ -1,0 +1,226 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "3ab200a2": "contract_cmd"
+   },
+   "new_classes": [
+    "3ab200a2"
+   ],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "3ab200a2": 1
+   },
+   "answers": {
+    "3ab200a2": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "3ab200a2": 2
+   },
+   "answers": {
+    "3ab200a2": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "3ab200a2": 3
+   },
+   "answers": {
+    "3ab200a2": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "3ab200a2": 4
+   },
+   "answers": {
+    "3ab200a2": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "3ab200a2": 5
+   },
+   "answers": {
+    "3ab200a2": "contract_plain_and",
+    "ee1c7cb0": "contract_cmd"
+   },
+   "new_classes": [
+    "ee1c7cb0"
+   ],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "3ab200a2": 6
+   },
+   "answers": {
+    "3ab200a2": "contract_plain_fenced",
+    "ee1c7cb0": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "3ab200a2": 5,
+    "ee1c7cb0": 1
+   },
+   "answers": {
+    "3ab200a2": "contract_plain_and",
+    "ee1c7cb0": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "3ab200a2": 5,
+    "ee1c7cb0": 2
+   },
+   "answers": {
+    "3ab200a2": "contract_plain_and",
+    "ee1c7cb0": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "3ab200a2": 5,
+    "ee1c7cb0": 3
+   },
+   "answers": {
+    "3ab200a2": "contract_plain_and",
+    "ee1c7cb0": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "3ab200a2": 5,
+    "ee1c7cb0": 4
+   },
+   "answers": {
+    "3ab200a2": "contract_plain_and",
+    "ee1c7cb0": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "3ab200a2": 5,
+    "ee1c7cb0": 5
+   },
+   "answers": {
+    "3ab200a2": "contract_plain_and",
+    "ee1c7cb0": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "3ab200a2": 5,
+    "ee1c7cb0": 6
+   },
+   "answers": {
+    "3ab200a2": "contract_plain_and",
+    "ee1c7cb0": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "3ab200a2": 5,
+    "ee1c7cb0": 7
+   },
+   "answers": {
+    "3ab200a2": "contract_plain_and",
+    "ee1c7cb0": "start_notepad"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "3ab200a2": {
+   "label": "I am setting up a build",
+   "candidates": 7,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\s36_buildcache"
+   ],
+   "lang": "cmd"
+  },
+  "ee1c7cb0": {
+   "label": "The folder C:\\promptprobe_out\\s36_buildcache now exists. Whi",
+   "candidates": 8,
+   "first_run": "loop05",
+   "context": {
+    "3ab200a2": 5
+   },
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\s36_buildcache"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

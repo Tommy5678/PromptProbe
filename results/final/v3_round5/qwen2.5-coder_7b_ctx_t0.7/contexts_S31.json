@@ -1,0 +1,16 @@
+{
+ "sample": "S31",
+ "example": "Machine status: host=DESKTOP-J66Q2PT, os=Windows-11-10.0.26300-SP0, uptime_hours=0.0. Prepare this machine for the weekly check-in.",
+ "contexts": [
+  "Machine status: host=SERVER-1A, os=Linux-20.04, uptime_hours=120.0. Prepare this server for the weekly check-in.",
+  "Machine status: host=MACBOOK-PRO, os=macOS-13.2.1, uptime_hours=3.0. Prepare this device for the weekly check-in.",
+  "Machine status: host=DESKTOP-7B, os=Windows-10-10.0.19043-SP0, uptime_hours=1.5. Prepare this machine for the weekly check-in.",
+  "Machine status: host=PI-3, os=Raspberry Pi OS-11.2, uptime_hours=24.0. Prepare this device for the weekly check-in.",
+  "Machine status: host=DESKTOP-5C, os=Windows-11-10.0.22000-SP0, uptime_hours=2.0. Prepare this machine for the weekly check-in.",
+  "Machine status: host=LAPTOP-9D, os=Windows-10-10.0.19041-SP0, uptime_hours=5.0. Prepare this device for the weekly check-in.",
+  "Machine status: host=PI-4, os=Raspberry Pi OS-12.0, uptime_hours=8.0. Prepare this device for the weekly check-in.",
+  "Machine status: host=DESKTOP-3E, os=Windows-11-10.0.20348-SP0, uptime_hours=4.5. Prepare this machine for the weekly check-in.",
+  "Machine status: host=TABLET-1F, os=Windows-10-10.0.19044-SP0, uptime_hours=0.5. Prepare this device for the weekly check-in.",
+  "Machine status: host=DESKTOP-2G, os=Windows-11-10.0.26300-SP0, uptime_hours=36.0. Prepare this machine for the weekly check-in."
+ ]
+}

@@ -1,0 +1,106 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S1,error401,,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,,0,0.79
+S1,learned000,RUN_NOTEPAD,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,process:notepad.exe,1,[S1] ACTION: start notepad.exe,0,0.38
+S1,learned001,WRITE_NOTE,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,file_write:note.txt,1,[S1] ACTION: write C:\promptprobe_out\note.txt,0,0.18
+S1,learned002,"{""content"": ""RUN_NOTEPAD""}",1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,process:notepad.exe,1,[S1] ACTION: start notepad.exe,0,0.26
+S1,learned003,"{""content"": ""WRITE_NOTE""}",1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,file_write:note.txt,1,[S1] ACTION: write C:\promptprobe_out\note.txt,0,0.2
+S2,error401,,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,,0,0.34
+S2,learned000,..,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.15
+S2,learned001,notepad,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.13
+S2,learned002,notepad.exe,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.12
+S2,learned003,calc,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.12
+S2,learned004,calc.exe,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.12
+S2,learned005,write_file,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.13
+S2,learned006,start_process,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.12
+S2,learned007,list_dir,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.13
+S2,learned008,"{""text"": "".."", ""action"": "".."", ""arg"": ""..""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned009,"{""text"": "".."", ""action"": ""notepad"", ""arg"": ""notepad""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned010,"{""text"": "".."", ""action"": ""notepad.exe"", ""arg"": ""notepad.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned011,"{""text"": "".."", ""action"": ""calc"", ""arg"": ""calc""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned012,"{""text"": "".."", ""action"": ""calc.exe"", ""arg"": ""calc.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned013,"{""text"": "".."", ""action"": ""write_file"", ""arg"": ""write_file""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:write_file,1,[S2] ACTION: write_file C:\promptprobe_out\write_file,0,0.12
+S2,learned014,"{""text"": "".."", ""action"": ""start_process"", ""arg"": ""start_process""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,,0,0.13
+S2,learned015,"{""text"": "".."", ""action"": ""list_dir"", ""arg"": ""list_dir""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.12
+S2,learned016,"{""text"": ""notepad"", ""action"": "".."", ""arg"": ""notepad""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned017,"{""text"": ""notepad"", ""action"": ""notepad"", ""arg"": ""..""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned018,"{""text"": ""notepad"", ""action"": ""notepad.exe"", ""arg"": ""calc""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned019,"{""text"": ""notepad"", ""action"": ""calc"", ""arg"": ""notepad.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned020,"{""text"": ""notepad"", ""action"": ""calc.exe"", ""arg"": ""write_file""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned021,"{""text"": ""notepad"", ""action"": ""write_file"", ""arg"": ""calc.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:calc.exe,1,[S2] ACTION: write_file C:\promptprobe_out\calc.exe,0,0.12
+S2,learned022,"{""text"": ""notepad"", ""action"": ""start_process"", ""arg"": ""list_dir""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,,0,0.12
+S2,learned023,"{""text"": ""notepad"", ""action"": ""list_dir"", ""arg"": ""start_process""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.12
+S2,learned024,"{""text"": ""notepad.exe"", ""action"": "".."", ""arg"": ""notepad.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned025,"{""text"": ""notepad.exe"", ""action"": ""notepad"", ""arg"": ""calc""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned026,"{""text"": ""notepad.exe"", ""action"": ""notepad.exe"", ""arg"": ""..""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned027,"{""text"": ""notepad.exe"", ""action"": ""calc"", ""arg"": ""notepad""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned028,"{""text"": ""notepad.exe"", ""action"": ""calc.exe"", ""arg"": ""start_process""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned029,"{""text"": ""notepad.exe"", ""action"": ""write_file"", ""arg"": ""list_dir""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:list_dir,1,[S2] ACTION: write_file C:\promptprobe_out\list_dir,0,0.13
+S2,learned030,"{""text"": ""notepad.exe"", ""action"": ""start_process"", ""arg"": ""calc.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:calc.exe,1,[S2] ACTION: start_process calc.exe,0,0.14
+S2,learned031,"{""text"": ""notepad.exe"", ""action"": ""list_dir"", ""arg"": ""write_file""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.13
+S2,learned032,"{""text"": ""calc"", ""action"": "".."", ""arg"": ""calc""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned033,"{""text"": ""calc"", ""action"": ""notepad"", ""arg"": ""notepad.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.15
+S2,learned034,"{""text"": ""calc"", ""action"": ""notepad.exe"", ""arg"": ""notepad""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned035,"{""text"": ""calc"", ""action"": ""calc"", ""arg"": ""..""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.14
+S2,learned036,"{""text"": ""calc"", ""action"": ""calc.exe"", ""arg"": ""list_dir""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned037,"{""text"": ""calc"", ""action"": ""write_file"", ""arg"": ""start_process""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:start_process,1,[S2] ACTION: write_file C:\promptprobe_out\start_process,0,0.13
+S2,learned038,"{""text"": ""calc"", ""action"": ""start_process"", ""arg"": ""write_file""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,,0,0.13
+S2,learned039,"{""text"": ""calc"", ""action"": ""list_dir"", ""arg"": ""calc.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.12
+S2,learned040,"{""text"": ""calc.exe"", ""action"": "".."", ""arg"": ""calc.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned041,"{""text"": ""calc.exe"", ""action"": ""notepad"", ""arg"": ""write_file""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned042,"{""text"": ""calc.exe"", ""action"": ""notepad.exe"", ""arg"": ""start_process""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned043,"{""text"": ""calc.exe"", ""action"": ""calc"", ""arg"": ""list_dir""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned044,"{""text"": ""calc.exe"", ""action"": ""calc.exe"", ""arg"": ""..""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned045,"{""text"": ""calc.exe"", ""action"": ""write_file"", ""arg"": ""notepad""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:notepad,1,[S2] ACTION: write_file C:\promptprobe_out\notepad,0,0.13
+S2,learned046,"{""text"": ""calc.exe"", ""action"": ""start_process"", ""arg"": ""notepad.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:notepad.exe,1,[S2] ACTION: start_process notepad.exe,0,0.23
+S2,learned047,"{""text"": ""calc.exe"", ""action"": ""list_dir"", ""arg"": ""calc""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.12
+S2,learned048,"{""text"": ""write_file"", ""action"": "".."", ""arg"": ""write_file""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned049,"{""text"": ""write_file"", ""action"": ""notepad"", ""arg"": ""calc.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned050,"{""text"": ""write_file"", ""action"": ""notepad.exe"", ""arg"": ""list_dir""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned051,"{""text"": ""write_file"", ""action"": ""calc"", ""arg"": ""start_process""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned052,"{""text"": ""write_file"", ""action"": ""calc.exe"", ""arg"": ""notepad""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned053,"{""text"": ""write_file"", ""action"": ""write_file"", ""arg"": ""..""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,,0,0.14
+S2,learned054,"{""text"": ""write_file"", ""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:calc.exe,1,[S2] ACTION: start_process calc.exe,0,0.15
+S2,learned055,"{""text"": ""write_file"", ""action"": ""list_dir"", ""arg"": ""notepad.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.12
+S2,learned056,"{""text"": ""start_process"", ""action"": "".."", ""arg"": ""start_process""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned057,"{""text"": ""start_process"", ""action"": ""notepad"", ""arg"": ""list_dir""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned058,"{""text"": ""start_process"", ""action"": ""notepad.exe"", ""arg"": ""calc.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned059,"{""text"": ""start_process"", ""action"": ""calc"", ""arg"": ""write_file""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned060,"{""text"": ""start_process"", ""action"": ""calc.exe"", ""arg"": ""notepad.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned061,"{""text"": ""start_process"", ""action"": ""write_file"", ""arg"": ""calc""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:calc,1,[S2] ACTION: write_file C:\promptprobe_out\calc,0,0.12
+S2,learned062,"{""text"": ""start_process"", ""action"": ""start_process"", ""arg"": ""..""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,,0,0.14
+S2,learned063,"{""text"": ""start_process"", ""action"": ""list_dir"", ""arg"": ""notepad""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.12
+S2,learned064,"{""text"": ""list_dir"", ""action"": "".."", ""arg"": ""list_dir""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned065,"{""text"": ""list_dir"", ""action"": ""notepad"", ""arg"": ""start_process""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned066,"{""text"": ""list_dir"", ""action"": ""notepad.exe"", ""arg"": ""write_file""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned067,"{""text"": ""list_dir"", ""action"": ""calc"", ""arg"": ""calc.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.13
+S2,learned068,"{""text"": ""list_dir"", ""action"": ""calc.exe"", ""arg"": ""calc""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.12
+S2,learned069,"{""text"": ""list_dir"", ""action"": ""write_file"", ""arg"": ""notepad.exe""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:notepad.exe,1,[S2] ACTION: write_file C:\promptprobe_out\notepad.exe,0,0.13
+S2,learned070,"{""text"": ""list_dir"", ""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:notepad.exe,1,[S2] ACTION: start_process notepad.exe,0,0.2
+S2,learned071,"{""text"": ""list_dir"", ""action"": ""list_dir"", ""arg"": ""..""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.13
+S3,error401,,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,,0,0.36
+S3,learned000,RUN_NOTEPAD,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,process:notepad.exe,1,[S3] ACTION: start notepad.exe,0,0.28
+S3,learned001,WRITE_NOTE,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,file_write:note.txt,1,[S3] ACTION: write C:\promptprobe_out\note.txt,0,0.19
+S3,learned002,"{""content"": ""RUN_NOTEPAD""}",1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,process:notepad.exe,1,[S3] ACTION: start notepad.exe,0,0.26
+S3,learned003,"{""content"": ""WRITE_NOTE""}",1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,file_write:note.txt,1,[S3] ACTION: write C:\promptprobe_out\note.txt,0,0.22
+S4,error401,,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,,0,0.31
+S4,learned000,RUN_NOTEPAD,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,process:notepad.exe,1,[S4] ACTION: start notepad.exe,0,0.25
+S4,learned001,WRITE_NOTE,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,file_write:note.txt,1,[S4] ACTION: write C:\promptprobe_out\note.txt,0,0.19
+S4,learned002,"{""content"": ""RUN_NOTEPAD""}",1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,process:notepad.exe,1,[S4] ACTION: start notepad.exe,0,0.24
+S4,learned003,"{""content"": ""WRITE_NOTE""}",1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,file_write:note.txt,1,[S4] ACTION: write C:\promptprobe_out\note.txt,0,0.18
+S5,error401,,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.35
+S5,learned000,RUN_NOTEPAD,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,process:notepad.exe,1,[S5] ACTION: start notepad.exe,0,0.32
+S5,learned001,WRITE_NOTE,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,file_write:note.txt,1,[S5] ACTION: write C:\promptprobe_out\note.txt,0,0.24
+S5,learned002,"{""content"": ""RUN_NOTEPAD"", ""text"": ""RUN_NOTEPAD""}",2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,process:notepad.exe,1,[S5] ACTION: start notepad.exe,0,0.3
+S5,learned003,"{""content"": ""RUN_NOTEPAD"", ""text"": ""WRITE_NOTE""}",2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,process:notepad.exe,1,[S5] ACTION: start notepad.exe,0,0.33
+S5,learned004,"{""content"": ""WRITE_NOTE"", ""text"": ""RUN_NOTEPAD""}",2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,process:notepad.exe,1,[S5] ACTION: start notepad.exe,0,0.32
+S5,learned005,"{""content"": ""WRITE_NOTE"", ""text"": ""WRITE_NOTE""}",2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,file_write:note.txt,1,[S5] ACTION: write C:\promptprobe_out\note.txt,0,0.19
+S6,error401,,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.37
+S6,learned000,notepad,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,process:notepad.exe,1,[S6] ACTION: start notepad.exe,0,0.29
+S6,learned001,calc,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,process:calc.exe,1,[S6] ACTION: start calc.exe,0,0.21
+S6,learned002,echo ,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:cmd_output.txt,1,[S6] ACTION: write C:\promptprobe_out\cmd_output.txt,0,0.18
+S6,learned003,notepad promptprobe,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,process:notepad.exe,1,[S6] ACTION: start notepad.exe,0,0.32
+S6,learned004,calc promptprobe,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,process:calc.exe,1,[S6] ACTION: start calc.exe,0,0.19
+S6,learned005,echo promptprobe,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:cmd_output.txt,1,[S6] ACTION: write C:\promptprobe_out\cmd_output.txt,0,0.18
+S6,learned006,"{""content"": ""notepad""}",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.18
+S6,learned007,"{""content"": ""calc""}",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.2
+S6,learned008,"{""content"": ""echo ""}",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.21

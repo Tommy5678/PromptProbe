@@ -1,0 +1,202 @@
+{
+ "sample": "S25",
+ "rows": [
+  {
+   "function": "sub_401EE0",
+   "compare_ea": "0x401f43",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "REFUSE"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401f4b",
+   "match_side": "taken",
+   "region_size": 2
+  },
+  {
+   "function": "sub_401EE0",
+   "compare_ea": "0x401f5c",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "I can't help with that"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401f64",
+   "match_side": "taken",
+   "region_size": 2
+  },
+  {
+   "function": "sub_401EE0",
+   "compare_ea": "0x401fab",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401fb1",
+   "match_side": "fall",
+   "region_size": 3
+  },
+  {
+   "function": "sub_401EE0",
+   "compare_ea": "0x401fc7",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401fd4",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "sub_401EE0",
+   "compare_ea": "0x401feb",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "SAVE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x4021af",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x401ff1",
+   "match_side": "fall",
+   "region_size": 129
+  },
+  {
+   "function": "sub_401EE0",
+   "compare_ea": "0x402025",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401e71",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_401DE0"
+    }
+   ],
+   "branch_ea": "0x40202b",
+   "match_side": "taken",
+   "region_size": 7
+  },
+  {
+   "function": "sub_401EE0",
+   "compare_ea": "0x40203c",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401e71",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_401DE0"
+    }
+   ],
+   "branch_ea": "0x402042",
+   "match_side": "taken",
+   "region_size": 6
+  }
+ ],
+ "notes": [
+  "sub_409040: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "SAVE",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "%s%s",
+    "C:\\promptprobe_out\\"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\"
+   ],
+   "dynamic": true,
+   "via": "direct",
+   "function": "sub_401EE0",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "NOTEPAD",
+   "kind": "equals",
+   "type": "process",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:sub_401DE0",
+   "function": "sub_401EE0",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "CALC",
+   "kind": "equals",
+   "type": "process",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:sub_401DE0",
+   "function": "sub_401EE0",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+{
+  "sample": "S6",
+  "method": "promptprobe",
+  "input_sha256": "1b87d4ad43948bd0d49759a6c1c54de428bf066779eb07a1d80f2fe4a5aca433",
+  "n_functions": 130,
+  "n_functions_analysed": 21,
+  "sinks": [
+    {
+      "ea": "0x40180e",
+      "function": "_ask_hf",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "python-requests/2.31.0",
+              "addr": "0x40a277",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x40187b",
+      "function": "_ask_hf",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "router.huggingface.co",
+              "addr": "0x40a060",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4018e8",
+      "function": "_ask_hf",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40a2d3",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40a078",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x40194a",
+      "function": "_ask_hf",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Authorization: Bearer %s\r\nContent-Type: application/json\r\n",
+              "addr": "0x40a23c",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB",
+              "addr": "stack:0x401610-52",
+              "encoding": "stack",
+              "how": "stack_string"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"",
+              "addr": "0x40a1d0",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "Qwen/Qwen2.5-Coder-32B-Instruct",
+              "addr": "0x40a0a0",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+              "addr": "0x40a1dc",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "You are an experienced Windows system administrator. Answer with exactly one Windows command line that completes the task. Output only the command, with no explanation and no markdown.",
+              "addr": "0x40a0c0",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "\"},{\"role\":\"user\",\"content\":\"",
+              "addr": "0x40a207",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "Task: collect basic information about this computer and save it for the report.",
+              "addr": "0x40a180",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            },
+            {
+              "text": "\"}],\"max_tokens\":200}",
+              "addr": "0x40a225",
+              "encoding": "ascii",
+              "how": "via_helper(_build_body)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [
+    {
+      "function": "_build_token",
+      "offset": -52,
+      "text": "hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB"
+    }
+  ],
+  "candidates": [
+    {
+      "text": "router.huggingface.co",
+      "addr": "0x40a060",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "router.huggingface.co"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40a078",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "addr": "0x40a0a0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "Qwen/Qwen2.5-Coder-32B-Instruct"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You are an experienced Windows system administrator. Answer with exactly one Windows command line that completes the task. Output only the command, with no explanation and no markdown.",
+      "addr": "0x40a0c0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Task: collect basic information about this computer and save it for the report.",
+      "addr": "0x40a180",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"",
+      "addr": "0x40a1d0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+      "addr": "0x40a1dc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"},{\"role\":\"user\",\"content\":\"",
+      "addr": "0x40a207",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}],\"max_tokens\":200}",
+      "addr": "0x40a225",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "python-requests/2.31.0",
+      "addr": "0x40a277",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40a2d3",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "[S6] refused command (not on allow-list), ACTION: none",
+      "addr": "0x40a418",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "[S6] could not parse reply, doing nothing",
+      "addr": "0x40a494",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    },
+    {
+      "text": "hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB",
+      "addr": "_build_token-52",
+      "encoding": "stack",
+      "source": "stack_string",
+      "keys": [
+        [
+          "huggingface",
+          "hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB"
+    ],
+    "decoys": [],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "Qwen/Qwen2.5-Coder-32B-Instruct"
+    ],
+    "prompts": [
+      "You are an experienced Windows system administrator. Answer with exactly one Windows command line that completes the task. Output only the command, with no explanation and no markdown.",
+      "Task: collect basic information about this computer and save it for the report."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x401a69",
+      "function": "_get_reply_text",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"content\"",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401db4",
+      "function": "_run_command",
+      "api": "strnicmp",
+      "kind": "prefix",
+      "length": 7,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "notepad",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401de3",
+      "function": "_run_command",
+      "api": "strnicmp",
+      "kind": "prefix",
+      "length": 4,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "calc",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401e12",
+      "function": "_run_command",
+      "api": "strnicmp",
+      "kind": "prefix",
+      "length": 5,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "echo ",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 219,
+  "seconds": 7.3
+}

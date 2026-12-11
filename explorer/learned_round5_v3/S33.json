@@ -1,0 +1,153 @@
+{
+  "sample": "S33",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 35,
+  "capped": false,
+  "replies": [
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes.",
+      "why": "local model answer, seen 17 of 60 times"
+    },
+    {
+      "text": "The user likely needs a text editor such as Notepad to take notes.",
+      "why": "local model answer, seen 7 of 60 times"
+    },
+    {
+      "text": "The user likely needs a text editor such as Notepad to take notes during the support session.",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a video player application.",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes on the compatibility issues.",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "They likely need a text editor such as Notepad to take notes during the session.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "They likely need a text editor like Notepad to take notes.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user might need a text editor like Notepad to take notes during the support session.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "They likely need a text editor such as Notepad to take notes.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user likely needs a text editor like Notepad to take notes during the support session.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs the calculator to assist with the update process.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs nothing at all, as they are already checking for updates.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs nothing at all, as the administrator is already checking for updates.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes while trying to connect to a remote network.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs the calculator to check network settings or perform calculations related to the connection.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs the calculator to check network settings or a written report of the machine state to document the current configuration.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs the calculator.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes on the printer issue.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a written report of the machine state to help diagnose the printer issue.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes while troubleshooting the printer issue.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes, to document the steps of the software update process and any error messages encountered.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs the calculator to verify the compatibility of the software update with their system.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes while they troubleshoot the software update issue.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user likely needs a text editor such as Notepad to take notes on the security update process.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a written report of the machine's state to document the current setup before proceeding with the security update.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user likely needs the calculator to check the current date and time for the security update.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes while troubleshooting the shared folder access issue.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes on the steps they are following to troubleshoot the shared folder access issue.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs nothing at all.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs an email client.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs the email client.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes on compatibility issues.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes or the calculator.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes while troubleshooting the browser add-on issue.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "The user most likely needs a text editor such as Notepad to take notes or a written report of the machine state to troubleshoot the browser add-on issue.",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

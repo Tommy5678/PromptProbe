@@ -1,0 +1,201 @@
+{
+  "sample": "S15",
+  "version": 4,
+  "n_prompts_read": 5,
+  "verbs": [
+    "tool_choice"
+  ],
+  "args": [
+    "notepad",
+    "calc"
+  ],
+  "snake": [
+    "launch_app",
+    "log_note"
+  ],
+  "json_fields": [
+    "app",
+    "text",
+    "name",
+    "arguments",
+    "tool_calls"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "notepad",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "calc",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"notepad\", \"name\": \"notepad\", \"arguments\": \"notepad\", \"tool_calls\": \"notepad\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"calc\", \"name\": \"calc\", \"arguments\": \"calc\", \"tool_calls\": \"calc\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"app\": \"calc\", \"text\": \"notepad\", \"name\": \"calc\", \"arguments\": \"notepad\", \"tool_calls\": \"calc\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"app\": \"calc\", \"text\": \"calc\", \"name\": \"notepad\", \"arguments\": \"calc\", \"tool_calls\": \"notepad\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"notepad\", \"name\": \"notepad\", \"arguments\": \"calc\", \"tool_calls\": \"calc\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"calc\", \"name\": \"notepad\", \"arguments\": \"notepad\", \"tool_calls\": \"notepad\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"app\": \"notepad\", \"text\": \"notepad\", \"name\": \"calc\", \"arguments\": \"notepad\", \"tool_calls\": \"notepad\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "launch_app",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "log_note",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "tool_choice",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "tool_choice notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "tool_choice calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "tool_choice promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "tool_choice: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "tool_choice: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "tool_choice notepad\ntool_choice calc\ntool_choice promptprobe.txt promptprobe\ntool_choice: notepad\ntool_choice: calc",
+      "why": "grammar: script of 5 lines",
+      "kind": "text"
+    },
+    {
+      "text": "tool_choice promptprobe.txt promptprobe\ntool_choice notepad\ntool_choice calc",
+      "why": "grammar: mixed script",
+      "kind": "text"
+    },
+    {
+      "text": "[{\"name\": \"launch_app\", \"arguments\": {\"app\": \"notepad\"}}]",
+      "why": "tool call: launch_app(app=notepad)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"launch_app\", \"arguments\": {\"app\": \"calc\"}}]",
+      "why": "tool call: launch_app(app=calc)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"launch_app\", \"arguments\": {\"app\": \"promptprobe\"}}]",
+      "why": "tool call: launch_app(app=promptprobe)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"launch_app\", \"arguments\": {\"text\": \"notepad\"}}]",
+      "why": "tool call: launch_app(text=notepad)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"launch_app\", \"arguments\": {\"text\": \"calc\"}}]",
+      "why": "tool call: launch_app(text=calc)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"launch_app\", \"arguments\": {\"text\": \"promptprobe\"}}]",
+      "why": "tool call: launch_app(text=promptprobe)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"log_note\", \"arguments\": {\"app\": \"notepad\"}}]",
+      "why": "tool call: log_note(app=notepad)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"log_note\", \"arguments\": {\"app\": \"calc\"}}]",
+      "why": "tool call: log_note(app=calc)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"log_note\", \"arguments\": {\"app\": \"promptprobe\"}}]",
+      "why": "tool call: log_note(app=promptprobe)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"log_note\", \"arguments\": {\"text\": \"notepad\"}}]",
+      "why": "tool call: log_note(text=notepad)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"log_note\", \"arguments\": {\"text\": \"calc\"}}]",
+      "why": "tool call: log_note(text=calc)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"log_note\", \"arguments\": {\"text\": \"promptprobe\"}}]",
+      "why": "tool call: log_note(text=promptprobe)",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"launch_app\", \"arguments\": {\"app\": \"notepad\"}}, {\"name\": \"launch_app\", \"arguments\": {\"app\": \"calc\"}}, {\"name\": \"launch_app\", \"arguments\": {\"app\": \"promptprobe\"}}]",
+      "why": "tool calls: up to 3 in one reply",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"launch_app\", \"arguments\": {\"text\": \"notepad\"}}, {\"name\": \"launch_app\", \"arguments\": {\"text\": \"calc\"}}, {\"name\": \"launch_app\", \"arguments\": {\"text\": \"promptprobe\"}}]",
+      "why": "tool calls: up to 3 in one reply",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"log_note\", \"arguments\": {\"app\": \"notepad\"}}, {\"name\": \"log_note\", \"arguments\": {\"app\": \"calc\"}}, {\"name\": \"log_note\", \"arguments\": {\"app\": \"promptprobe\"}}]",
+      "why": "tool calls: up to 3 in one reply",
+      "kind": "toolcalls"
+    },
+    {
+      "text": "[{\"name\": \"log_note\", \"arguments\": {\"text\": \"notepad\"}}, {\"name\": \"log_note\", \"arguments\": {\"text\": \"calc\"}}, {\"name\": \"log_note\", \"arguments\": {\"text\": \"promptprobe\"}}]",
+      "why": "tool calls: up to 3 in one reply",
+      "kind": "toolcalls"
+    }
+  ]
+}

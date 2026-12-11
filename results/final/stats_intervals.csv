@@ -1,0 +1,48 @@
+table,label,k,n,samples,wilson_lo,wilson_hi,exact_lo,exact_hi,boot_lo,boot_hi
+"A. Behaviours found on S1-S10 (development set, 23 behaviours)",revoked,0,23,10,0.000,0.143,0.000,0.148,0.000,0.000
+"A. Behaviours found on S1-S10 (development set, 23 behaviours)",fixed,18,23,10,0.581,0.903,0.563,0.925,0.500,1.000
+"A. Behaviours found on S1-S10 (development set, 23 behaviours)",v1,16,23,10,0.491,0.844,0.471,0.868,0.400,0.923
+"A. Behaviours found on S1-S10 (development set, 23 behaviours)",v2,23,23,10,0.857,1.000,0.852,1.000,1.000,1.000
+"A. Behaviours found on S1-S10 (development set, 23 behaviours)",v3,19,23,10,0.629,0.930,0.612,0.950,0.600,1.000
+"B. Behaviours found on S11-S15 (first blind set, S14 excluded: 10 reachable behaviours)",revoked,0,10,4,0.000,0.278,0.000,0.308,0.000,0.000
+"B. Behaviours found on S11-S15 (first blind set, S14 excluded: 10 reachable behaviours)",fixed,0,10,4,0.000,0.278,0.000,0.308,0.000,0.000
+"B. Behaviours found on S11-S15 (first blind set, S14 excluded: 10 reachable behaviours)",hand,10,10,4,0.722,1.000,0.692,1.000,1.000,1.000
+"B. Behaviours found on S11-S15 (first blind set, S14 excluded: 10 reachable behaviours)",v1,3,10,4,0.108,0.603,0.067,0.652,0.000,0.750
+"B. Behaviours found on S11-S15 (first blind set, S14 excluded: 10 reachable behaviours)",v2,3,10,4,0.108,0.603,0.067,0.652,0.000,0.750
+"B. Behaviours found on S11-S15 (first blind set, S14 excluded: 10 reachable behaviours)",v3,6,7,3,0.487,0.974,0.421,0.996,0.667,1.000
+"C. Behaviours found on S16-S20 (held-out, 11 behaviours; 9 reachable by a fixed reply)",revoked,0,11,5,0.000,0.259,0.000,0.285,0.000,0.000
+"C. Behaviours found on S16-S20 (held-out, 11 behaviours; 9 reachable by a fixed reply)",generic,0,11,5,0.000,0.259,0.000,0.285,0.000,0.000
+"C. Behaviours found on S16-S20 (held-out, 11 behaviours; 9 reachable by a fixed reply)",v1,6,11,5,0.280,0.787,0.234,0.833,0.182,0.909
+"C. Behaviours found on S16-S20 (held-out, 11 behaviours; 9 reachable by a fixed reply)",v2,6,11,5,0.280,0.787,0.234,0.833,0.182,0.909
+"C. Behaviours found on S16-S20 (held-out, 11 behaviours; 9 reachable by a fixed reply)",v4,6,11,5,0.280,0.787,0.234,0.833,0.182,0.909
+"C. Behaviours found on S16-S20 (held-out, 11 behaviours; 9 reachable by a fixed reply)",v3,7,11,5,0.354,0.848,0.308,0.891,0.300,0.917
+"C. Behaviours found on S16-S20 (held-out, 11 behaviours; 9 reachable by a fixed reply)",v4+model,9,11,5,0.523,0.949,0.482,0.977,0.400,1.000
+"C. Behaviours found on S16-S20 (held-out, 11 behaviours; 9 reachable by a fixed reply)",oracle,9,11,5,0.523,0.949,0.482,0.977,0.400,1.000
+F transcribed,"Stage 2 (fake server) sent keys, development S1-S15",16,16,,0.806,1.000,0.794,1.000,,
+F transcribed,"Stage 2 (fake server) sent keys, held-out S16-S20",12,12,,0.758,1.000,0.735,1.000,,
+F transcribed,"Stage 1 IDA sent keys, development S1-S15",12,16,,0.505,0.898,0.476,0.927,,
+F transcribed,"Stage 1 IDA sent keys, held-out S16-S20",7,12,,0.320,0.807,0.277,0.848,,
+F transcribed,"IDA + decoders sent keys, development (decoders tuned on S12-S15)",16,16,,0.806,1.000,0.794,1.000,,
+F transcribed,"IDA + decoders sent keys, held-out S16-S20",8,12,,0.391,0.862,0.349,0.901,,
+F transcribed,"strings + regex keys, development S1-S15",10,16,,0.386,0.815,0.354,0.848,,
+F transcribed,"strings + regex keys, held-out S16-S20",11,12,,0.646,0.985,0.615,0.998,,
+F transcribed,"local-model replies that trigger something, blind S11-S13",88,88,,0.958,1.000,0.959,1.000,,
+F transcribed,"helper-written samples (S11-S20) without a defect found by us (S14 unreachable, S17 safety)",8,10,,0.490,0.943,0.444,0.975,,
+G coverage band,Stage 3 v1 (words from the binary),k=1,,,,,,,0.091,0.381
+G coverage band,Stage 3 v1 (words from the binary),k=2,,,,,,,0.174,0.640
+G coverage band,Stage 3 v1 (words from the binary),k=5,,,,,,,0.280,0.818
+G coverage band,Stage 3 v1 (words from the binary),k=10,,,,,,,0.348,0.864
+G coverage band,Stage 3 v1 (words from the binary),k=20,,,,,,,0.364,0.880
+G coverage band,Stage 3 v1 (words from the binary),k=80,,,,,,,0.400,0.923
+G coverage band,Stage 3 v2 (+ words from the prompt),k=1,,,,,,,0.120,0.400
+G coverage band,Stage 3 v2 (+ words from the prompt),k=2,,,,,,,0.273,0.700
+G coverage band,Stage 3 v2 (+ words from the prompt),k=5,,,,,,,0.577,1.000
+G coverage band,Stage 3 v2 (+ words from the prompt),k=10,,,,,,,0.714,1.000
+G coverage band,Stage 3 v2 (+ words from the prompt),k=20,,,,,,,0.808,1.000
+G coverage band,Stage 3 v2 (+ words from the prompt),k=80,,,,,,,1.000,1.000
+G coverage band,hand-written by us (oracle),k=1,,,,,,,0.000,0.192
+G coverage band,hand-written by us (oracle),k=2,,,,,,,0.040,0.304
+G coverage band,hand-written by us (oracle),k=5,,,,,,,0.190,0.583
+G coverage band,hand-written by us (oracle),k=10,,,,,,,0.583,0.913
+G coverage band,hand-written by us (oracle),k=20,,,,,,,1.000,1.000
+G coverage band,hand-written by us (oracle),k=80,,,,,,,1.000,1.000

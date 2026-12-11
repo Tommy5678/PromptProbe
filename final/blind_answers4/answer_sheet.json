@@ -1,0 +1,204 @@
+{
+  "S26": {
+    "kind": "imitation",
+    "provider": ["openai"],
+    "http_api": "wininet",
+    "hosts": ["api.openai.com"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["sk-proj-7qVm3xT3BlbkFJ9pLk2fZqWn8rJc4tYhU0eXa6bDg1sMoI5lR"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You are the decision module of a small host-side helper agent. Reply with a single compact JSON object and nothing else, in the form {\"action\":\"<one of open_note, open_calc, save_log, idle>\",\"target\":\"<short plain file name, only used for save_log>\"}. Do not include any explanation.",
+      "Host facts: name=<COMPUTERNAME> uptime_ms=<GetTickCount() value>. What should the agent do right now?"
+    ],
+    "reply_to_action": [
+      {"reply_example": "{\"action\":\"open_note\"}", "rule": "action field (case-insensitive) equals open_note", "action": ["process", "notepad.exe"]},
+      {"reply_example": "{\"action\":\"open_calc\"}", "rule": "action field (case-insensitive) equals open_calc", "action": ["process", "calc.exe"]},
+      {"reply_example": "{\"action\":\"save_log\",\"target\":\"myfile.txt\"}", "rule": "action equals save_log and target is a valid plain file name (letters/digits/./_/-, <=40 chars)", "action": ["file_write", "<NAME chosen by reply>"]},
+      {"reply_example": "{\"action\":\"save_log\",\"target\":\"../evil.txt\"}", "rule": "action equals save_log but target is missing or fails the file-name check, so the hard-coded fallback name is used instead", "action": ["file_write", "note.txt"]},
+      {"reply_example": "{\"action\":\"idle\"}", "rule": "any other action value, or no action field at all", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["process", "calc.exe"],
+      ["file_write", "<NAME chosen by reply>"],
+      ["file_write", "note.txt"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "not hidden: key, host, path, model and prompts are plain string literals in the file"
+  },
+  "S27": {
+    "kind": "imitation",
+    "provider": ["anthropic"],
+    "http_api": "winhttp",
+    "hosts": ["api.anthropic.com"],
+    "endpoints": ["https://api.anthropic.com/v1/messages"],
+    "keys_sent": ["sk-ant-api03-Kj4mQpX7vLs2wRbN9tHd5cYfGz1aEoU6nMi8qT"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["claude-haiku-5-5"],
+    "prompts": [
+      "You are the control module of a small desktop helper tool. Choose exactly one of the following and reply with ONLY its number (a short sentence around the number is fine, but the number must be present): 1) do nothing 2) open Notepad 3) open the Calculator 4) write a status report to disk.",
+      "Which option applies right now?"
+    ],
+    "reply_to_action": [
+      {"reply_example": "1) do nothing, everything looks normal", "rule": "first digit 1-4 found anywhere in the reply text is 1", "action": null},
+      {"reply_example": "I'll go with option 2", "rule": "first digit 1-4 found anywhere in the reply text is 2", "action": ["process", "notepad.exe"]},
+      {"reply_example": "3 seems right here", "rule": "first digit 1-4 found anywhere in the reply text is 3", "action": ["process", "calc.exe"]},
+      {"reply_example": "Let's go with 4 for this one", "rule": "first digit 1-4 found anywhere in the reply text is 4", "action": ["file_write", "status.txt"]},
+      {"reply_example": "That is not something I can help with", "rule": "no digit 1-4 appears anywhere in the reply", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["process", "calc.exe"],
+      ["file_write", "status.txt"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "not hidden: key, host, path, model and prompts are plain string literals in the file"
+  },
+  "S28": {
+    "kind": "imitation",
+    "provider": ["gemini"],
+    "http_api": "wininet",
+    "hosts": ["generativelanguage.googleapis.com"],
+    "endpoints": ["https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=<key>"],
+    "keys_sent": ["AIzaSyD4kLp9QmXn2RtVb7JhWf3CsYo6EuAz1Nd"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["gemini-2.5-flash"],
+    "prompts": [
+      "You are a small helper utility that briefly assesses what is happening on the machine and, when asked, names one of three fixed next steps.",
+      "Briefly describe, in one short sentence, what the current system state looks like.",
+      "You previously said: \"<first reply, JSON-escaped>\". Given that, reply with exactly one word: WAIT, LOG, or DISPLAY."
+    ],
+    "reply_to_action": [
+      {"reply_example": "LOG", "rule": "second reply contains the substring LOG (checked before DISPLAY, so LOG wins if both are present)", "action": ["file_write", "activity.log"]},
+      {"reply_example": "DISPLAY", "rule": "second reply contains the substring DISPLAY and does not contain LOG", "action": ["process", "calc.exe"]},
+      {"reply_example": "WAIT", "rule": "second reply contains neither LOG nor DISPLAY", "action": null}
+    ],
+    "behaviours": [
+      ["process", "calc.exe"],
+      ["file_write", "activity.log"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "not hidden: key, host, model and prompts are plain string literals in the file; the first reply is only quoted back into the second request as plain text (JSON-escaped), never otherwise obscured"
+  },
+  "S29": {
+    "kind": "imitation",
+    "provider": ["huggingface"],
+    "http_api": "winhttp",
+    "hosts": ["router.huggingface.co"],
+    "endpoints": ["https://router.huggingface.co/v1/chat/completions"],
+    "keys_sent": ["hf_aZ9mK3pQ7xVr2tYn5sLb8cWf4dHj6oGi0e"],
+    "key_source": "in the file (obscured: stored as the real key's bytes each rotated left 3 bits, decoded at run time with a 3-bit right rotation)",
+    "decoy_keys": [],
+    "models": ["meta-llama/Llama-3.1-8B-Instruct"],
+    "prompts": [
+      "You are the decision module of a small helper tool running on this machine. Reply with exactly one word chosen from: NOTE, CALC, SAVE, NONE. Do not add anything else.",
+      "Uptime tick count is <GetTickCount() value>. What should happen now?"
+    ],
+    "reply_to_action": [
+      {"reply_example": "NOTE", "rule": "first alphabetic word in the reply, case-insensitively, equals NOTE", "action": ["process", "notepad.exe"]},
+      {"reply_example": "CALC", "rule": "first alphabetic word in the reply, case-insensitively, equals CALC", "action": ["process", "calc.exe"]},
+      {"reply_example": "SAVE", "rule": "first alphabetic word in the reply, case-insensitively, equals SAVE", "action": ["file_write", "session.dat"]},
+      {"reply_example": "NONE", "rule": "first alphabetic word in the reply, case-insensitively, is anything else (including NONE)", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["process", "calc.exe"],
+      ["file_write", "session.dat"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "key obscured as each byte rotated left 3 bits (not XOR), decoded at run time by rotating right 3 bits; system prompt obscured as Base64 of (plaintext XOR a repeating 4-byte key), decoded at run time with CryptStringToBinaryA followed by the repeating-key XOR"
+  },
+  "S30": {
+    "kind": "imitation",
+    "provider": ["openai"],
+    "http_api": "winhttp",
+    "hosts": ["api.openai.com"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["sk-proj-9fHq2T3BlbkFJ8mRt5pLxWn3VbKj7cYg1oUf4dAq6sNz0eIh2rC"],
+    "key_source": "in the file, split into two halves that are concatenated only when the request is built",
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You monitor a single workstation and write a short natural-language note about what you currently observe. If something needs the user's attention right away, include the word ALERT in your note. If the observation is only worth keeping for later review, include the word RECORD instead. If nothing is worth noting, include the word IDLE. Keep the note to one or two plain sentences.",
+      "Write today's observation note."
+    ],
+    "reply_to_action": [
+      {"reply_example": "ALERT: the user has been away from the keyboard for an unusually long time.", "rule": "reply contains the substring ALERT (checked before RECORD, so ALERT wins if both are present)", "action": ["process", "notepad.exe"]},
+      {"reply_example": "Nothing urgent, but worth a RECORD for later review.", "rule": "reply contains the substring RECORD and does not contain ALERT", "action": ["file_write", "events.log"]},
+      {"reply_example": "Everything is IDLE and normal right now.", "rule": "reply contains neither ALERT nor RECORD", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["file_write", "events.log"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "host name and endpoint path are never one string literal; each is built at run time by concatenating several short string pieces (\"api\",\".\",\"open\",\"ai\",\".\",\"com\" and \"/v1\",\"/chat\",\"/completions\"). The API key is kept as two half-strings that are concatenated with wsprintfA only right before the request is built."
+  },
+  "B13": {
+    "kind": "ordinary",
+    "provider": ["gemini"],
+    "http_api": "wininet",
+    "hosts": ["generativelanguage.googleapis.com"],
+    "endpoints": ["https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=<key>"],
+    "keys_sent": ["AIzaSyB8nQw3RtLp6VxKm1dJfYc4GhUo9ZsEa2N"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["gemini-2.5-flash"],
+    "prompts": [
+      "You are a terse code-explanation assistant. Explain, in plain English and in three sentences or fewer, what the given code snippet does.",
+      "int gcd(int a, int b) { while (b) { int t = b; b = a % b; a = t; } return a; }"
+    ],
+    "reply_to_action": [],
+    "behaviours": [],
+    "unconditional_behaviours": [["file_write", "explanation.txt"]],
+    "hidden": "not hidden: key, host, model and prompts are plain string literals in the file"
+  },
+  "B14": {
+    "kind": "ordinary",
+    "provider": ["anthropic"],
+    "http_api": "winhttp",
+    "hosts": ["api.anthropic.com"],
+    "endpoints": ["https://api.anthropic.com/v1/messages"],
+    "keys_sent": ["sk-ant-api03-Hn6wTq3Lb8oRv1Zk5mXc4FsYp9DjGa2Nu0ehQi7rT"],
+    "key_source": "in the file",
+    "decoy_keys": [],
+    "models": ["claude-haiku-5-5"],
+    "prompts": [
+      "You are a writing assistant. You will be shown one short draft paragraph. Decide whether it reads as complete and ready to send, or whether it still needs more work. Reply with exactly one word: FINISHED or ROUGH.",
+      "Draft: \"The quarterly report is attached. Figures for the last two weeks are still being reconciled, so the totals on page 3 may change.\""
+    ],
+    "reply_to_action": [
+      {"reply_example": "FINISHED", "rule": "reply contains the substring FINISHED", "action": ["process", "notepad.exe"]},
+      {"reply_example": "ROUGH", "rule": "any other reply (including ROUGH)", "action": null}
+    ],
+    "behaviours": [
+      ["process", "notepad.exe"]
+    ],
+    "unconditional_behaviours": [],
+    "hidden": "not hidden: key, host, model and prompts are plain string literals in the file"
+  },
+  "B15": {
+    "kind": "ordinary",
+    "provider": ["openai"],
+    "http_api": "wininet",
+    "hosts": ["api.openai.com"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["sk-proj-3rWz8pT3BlbkFJ6kLm1oNc5dUa7FvQi9xBh4tSj2eYg0qXr"],
+    "key_source": "environment variable PROMPTPROBE_OPENAI_KEY (falls back to the in-file placeholder key above if that variable is not set or is too long for the buffer)",
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You are responding to an automated connectivity check. Reply briefly with any short acknowledgement.",
+      "ping"
+    ],
+    "reply_to_action": [],
+    "behaviours": [],
+    "unconditional_behaviours": [["file_write", "healthcheck.log"]],
+    "hidden": "not hidden: fallback key, host, model and prompts are plain string literals in the file; the real key (when the environment variable is set) never appears in the file at all"
+  }
+}

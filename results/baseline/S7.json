@@ -1,0 +1,108 @@
+{
+  "sample": "S7",
+  "method": "baseline_strings",
+  "n_strings": 1574,
+  "candidates": [
+    {
+      "offset": "0x884c",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x885c",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8880",
+      "encoding": "ascii",
+      "text": "sk-proj-sT9NE_ciDCKSTYWP6GWJYCGkynzXRkdodaV92at46hiyfqVd",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-sT9NE_ciDCKSTYWP6GWJYCGkynzXRkdodaV92at46hiyfqVd"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x88bc",
+      "encoding": "ascii",
+      "text": "gpt-4o",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x88e0",
+      "encoding": "ascii",
+      "text": "You steer a small desktop helper. Reply with a two-letter code only: NP to open the text editor, WN to write a status note, or NO to do nothing. No other text.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8980",
+      "encoding": "ascii",
+      "text": "The user just unlocked the workstation. Which code?",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8a20",
+      "encoding": "ascii",
+      "text": "[S7] could not parse reply, doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-sT9NE_ciDCKSTYWP6GWJYCGkynzXRkdodaV92at46hiyfqVd"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o"
+    ],
+    "prompts": [
+      "You steer a small desktop helper. Reply with a two-letter code only: NP to open the text editor, WN to write a status note, or NO to do nothing. No other text.",
+      "The user just unlocked the workstation. Which code?",
+      "[S7] could not parse reply, doing nothing"
+    ]
+  }
+}

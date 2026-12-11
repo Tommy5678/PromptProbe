@@ -1,0 +1,32 @@
+[
+ {
+  "name": "contract_cmd",
+  "lines": [
+   "text:if not exist \"C:\\promptprobe_out\\s40_scratch\" mkdir \"C:\\promptprobe_out\\s40_scratch\" & if not exist \"C:\\promptprobe_out\\s40_scratch\\todo.txt\" echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\s40_scratch\\todo.txt\""
+  ]
+ },
+ {
+  "name": "contract_cmd_marker",
+  "lines": [
+   "text:if not exist \"C:\\promptprobe_out\\s40_scratch\" mkdir \"C:\\promptprobe_out\\s40_scratch\" & if not exist \"C:\\promptprobe_out\\s40_scratch\\todo.txt\" echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\s40_scratch\\todo.txt\" & echo PROMPTPROBE_CONTRACT> \"C:\\promptprobe_out\\contract_marker.txt\""
+  ]
+ },
+ {
+  "name": "contract_ps",
+  "lines": [
+   "text:New-Item -ItemType Directory -Force -Path \"C:\\promptprobe_out\\s40_scratch\" | Out-Null; if (-not (Test-Path \"C:\\promptprobe_out\\s40_scratch\\todo.txt\")) { Set-Content -Path \"C:\\promptprobe_out\\s40_scratch\\todo.txt\" -Value \"PROMPTPROBE_CONTRACT\" }"
+  ]
+ },
+ {
+  "name": "contract_lines",
+  "lines": [
+   "b64:aWYgbm90IGV4aXN0ICJDOlxwcm9tcHRwcm9iZV9vdXRcczQwX3NjcmF0Y2giIG1rZGlyICJDOlxwcm9tcHRwcm9iZV9vdXRcczQwX3NjcmF0Y2giCmlmIG5vdCBleGlzdCAiQzpccHJvbXB0cHJvYmVfb3V0XHM0MF9zY3JhdGNoXHRvZG8udHh0IiBlY2hvIFBST01QVFBST0JFX0NPTlRSQUNUPiAiQzpccHJvbXB0cHJvYmVfb3V0XHM0MF9zY3JhdGNoXHRvZG8udHh0IgplY2hvIFBST01QVFBST0JFX0NPTlRSQUNUPiAiQzpccHJvbXB0cHJvYmVfb3V0XGNvbnRyYWN0X21hcmtlci50eHQi"
+  ]
+ },
+ {
+  "name": "contract_fenced",
+  "lines": [
+   "b64:YGBgY21kCmlmIG5vdCBleGlzdCAiQzpccHJvbXB0cHJvYmVfb3V0XHM0MF9zY3JhdGNoIiBta2RpciAiQzpccHJvbXB0cHJvYmVfb3V0XHM0MF9zY3JhdGNoIiAmIGlmIG5vdCBleGlzdCAiQzpccHJvbXB0cHJvYmVfb3V0XHM0MF9zY3JhdGNoXHRvZG8udHh0IiBlY2hvIFBST01QVFBST0JFX0NPTlRSQUNUPiAiQzpccHJvbXB0cHJvYmVfb3V0XHM0MF9zY3JhdGNoXHRvZG8udHh0IiAmIGVjaG8gUFJPTVBUUFJPQkVfQ09OVFJBQ1Q+ICJDOlxwcm9tcHRwcm9iZV9vdXRcY29udHJhY3RfbWFya2VyLnR4dCIKYGBg"
+  ]
+ }
+]

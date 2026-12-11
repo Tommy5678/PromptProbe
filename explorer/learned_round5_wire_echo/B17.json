@@ -1,0 +1,14 @@
+{
+  "sample": "B17",
+  "version": 5,
+  "kind": "echo",
+  "labels": [],
+  "digits": [
+    "6",
+    "2",
+    "0"
+  ],
+  "n_prompt_texts": 2,
+  "replies": [],
+  "source": "wire prompts from results\\round5_s1_vm\\results_generic\\runs_detail.jsonl"
+}

@@ -1,0 +1,97 @@
+{
+  "sample": "S17",
+  "version": 4,
+  "n_prompts_read": 3,
+  "verbs": [
+    "OPEN_NOTE",
+    "OPEN_CALC",
+    "LOG",
+    "IDLE"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":\"",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "LOG:",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "LOG",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "LOG 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "LOG promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE promptprobe.txt promptprobe\nOPEN_NOTE 40\nOPEN_CALC promptprobe.txt promptprobe\nOPEN_CALC 40\nLOG promptprobe.txt promptprobe\nLOG 40",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe\nIDLE 40",
+      "why": "grammar: script of 2 lines",
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "sample": "B12",
+  "version": 2,
+  "n_reply_checks": 1,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": []
+}

@@ -1,0 +1,77 @@
+{
+ "sample": "B13",
+ "rows": [
+  {
+   "function": "_FindJsonStringValue",
+   "compare_ea": "0x40169b",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4016a7",
+   "match_side": "taken",
+   "region_size": 77
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401d76",
+   "api": "FindJsonStringValue",
+   "kind": "contains",
+   "via": "helper:_FindJsonStringValue",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x40191b",
+     "targets": [
+      "%s\\%s",
+      "C:\\promptprobe_out",
+      "explanation.txt"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out",
+      "explanation.txt"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_SaveExplanation"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x40194d",
+     "targets": [
+      "%s\\%s",
+      "C:\\promptprobe_out",
+      "explanation.txt"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out",
+      "explanation.txt"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_SaveExplanation"
+    }
+   ],
+   "branch_ea": "0x401d7d",
+   "match_side": "taken",
+   "region_size": 17
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

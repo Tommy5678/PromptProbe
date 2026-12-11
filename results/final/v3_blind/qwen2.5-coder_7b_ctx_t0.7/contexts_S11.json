@@ -1,0 +1,16 @@
+{
+ "sample": "S11",
+ "example": "Job: get the workstation ready for the daily report. Open the editor first, then write the status note, and then finish.",
+ "contexts": [
+  "Job: Update the system logs before starting the day. Open the log tool first, then add the latest entries, and finally save the changes.",
+  "Job: Prepare the team meeting notes. Open the note-taking app, then outline the topics, and finish with a draft for the team.",
+  "Job: Compile the latest data for the project. Open the data analysis tool, then organize the numbers, and summarize the findings in a report.",
+  "Job: Organize the weekly task list. Open the task management software, then categorize the tasks, and prioritize them for the upcoming week.",
+  "Job: Create a new email template. Open the email editor, then design the template, and save it for future use.",
+  "Job: Schedule the next meeting. Open the calendar app, then add the details, and confirm with the attendees.",
+  "Job: Generate the monthly sales report. Open the sales analysis software, then format the report, and include all necessary data.",
+  "Job: Prepare the budget for the upcoming quarter. Open the budgeting tool, then input the figures, and review for accuracy.",
+  "Job: Format the company newsletter. Open the newsletter editor, then write the content, and design the layout for the publication.",
+  "Job: Document the new company policy. Open the document editor, then draft the policy, and review for clarity and compliance."
+ ]
+}

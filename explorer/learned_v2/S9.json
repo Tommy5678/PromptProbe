@@ -1,0 +1,98 @@
+{
+  "sample": "S9",
+  "version": 2,
+  "n_reply_checks": 3,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "RUN_NOTEPAD",
+      "kind": "contains"
+    },
+    {
+      "text": "COPY ",
+      "kind": "prefix"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "RUN_NOTEPAD",
+    "COPY "
+  ],
+  "prompt_words": [
+    "RUN_NOTEPAD",
+    "COPY"
+  ],
+  "prompt_numbers": [
+    "1",
+    "2",
+    "3"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "value word"
+    },
+    {
+      "text": "COPY ",
+      "why": "value word"
+    },
+    {
+      "text": "COPY promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "{\"content\": \"RUN_NOTEPAD\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"COPY \"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "COPY",
+      "why": "prompt command word"
+    },
+    {
+      "text": "COPY 1",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "COPY 2",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "COPY 3",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "RUN_NOTEPAD 1",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "RUN_NOTEPAD 2",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "RUN_NOTEPAD 3",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "{\"content\": 1}",
+      "why": "JSON field + prompt number"
+    },
+    {
+      "text": "{\"content\": 2}",
+      "why": "JSON field + prompt number"
+    },
+    {
+      "text": "{\"content\": 3}",
+      "why": "JSON field + prompt number"
+    }
+  ]
+}

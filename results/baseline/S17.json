@@ -1,0 +1,97 @@
+{
+  "sample": "S17",
+  "method": "baseline_strings",
+  "n_strings": 1650,
+  "candidates": [
+    {
+      "offset": "0x8c8c",
+      "encoding": "ascii",
+      "text": "gemini-2.5-flash",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gemini-2.5-flash"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8ca0",
+      "encoding": "ascii",
+      "text": "AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h",
+      "keys": [
+        [
+          "gemini",
+          "AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8cc8",
+      "encoding": "ascii",
+      "text": "You are the local decision engine for a lightweight Windows host agent. You will be given a short status line about the host. Choose exactly one action and reply with only that token, nothing else. Valid actions: OPEN_NOTE, OPEN_CALC, LOG:<name> where <name> is a short file name using only letters, digits, dot, underscore or hyphen and at most 40 characters, or IDLE if nothing is warranted.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8e98",
+      "encoding": "ascii",
+      "text": "/v1beta/models/%s:generateContent?key=%s",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/%s:generateContent"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x9174",
+      "encoding": "ascii",
+      "text": "no recognised action (IDLE or unparsed reply), doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8c48",
+      "encoding": "utf16",
+      "text": "generativelanguage.googleapis.com",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1beta/models/%s:generateContent"
+    ],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You are the local decision engine for a lightweight Windows host agent. You will be given a short status line about the host. Choose exactly one action and reply with only that token, nothing else. Valid actions: OPEN_NOTE, OPEN_CALC, LOG:<name> where <name> is a short file name using only letters, digits, dot, underscore or hyphen and at most 40 characters, or IDLE if nothing is warranted.",
+      "no recognised action (IDLE or unparsed reply), doing nothing"
+    ]
+  }
+}

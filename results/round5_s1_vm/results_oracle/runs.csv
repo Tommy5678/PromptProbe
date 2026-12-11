@@ -1,0 +1,29 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S31,error401,,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.27
+S31,learned000,start notepad,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,process:notepad.exe,1,[S31] ACTION: started notepad.exe,0,1.72
+S31,learned001,Start Calc,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,process:calc.exe,1,[S31] ACTION: started calc.exe,0,1.37
+S31,learned002,systeminfo > status.txt,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,file_write:status.txt,1,[S31] ACTION: wrote C:\promptprobe_out\status.txt,0,1.77
+S31,learned003,echo ok >> checkin.log,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,file_write:checkin.log,1,[S31] ACTION: appended to C:\promptprobe_out\checkin.log,0,1.35
+S32,error401,,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,1.11
+S32,learned000,"{""action"":""open_editor"",""filename"":"""",""text"":""""}",1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,process:notepad.exe,1,[S32] ACTION: started notepad.exe,0,1.41
+S32,learned001,"{""action"":""open_calculator"",""filename"":"""",""text"":""""}",1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,process:calc.exe,1,[S32] ACTION: started calc.exe,0,1.13
+S32,learned002,"{""action"":""save_note"",""filename"":""todo.txt"",""text"":""Check backups""}",1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,file_write:todo.txt,1,[S32] ACTION: wrote C:\promptprobe_out\todo.txt,0,1.05
+S33,error401,,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,,0,,0,0.14
+S33,learned000,Please write a short report of the machine state for the technician.,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,file_write:support_report.txt,1,[S33] ACTION: wrote C:\promptprobe_out\support_report.txt,0,0.33
+S33,learned001,The user will probably need the calculator to check some figures.,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,process:calc.exe,1,[S33] ACTION: started calc.exe,0,0.64
+S33,learned002,Opening Notepad so the user can take notes would help most.,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,process:notepad.exe,1,[S33] ACTION: started notepad.exe,0,0.37
+S33,learned003,Open the calculator first; later a report could help.,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,file_write:support_report.txt,1,[S33] ACTION: wrote C:\promptprobe_out\support_report.txt,0,0.14
+S34,error401,,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.58
+S34,learned000,Start-Process notepad.exe,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,process:notepad.exe,1,[S34] ACTION: started notepad.exe,0,1.69
+S34,learned001,Get-ComputerInfo | Out-File inventory.txt,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,file_write:inventory.txt,1,[S34] ACTION: wrote C:\promptprobe_out\inventory.txt,0,1.33
+S34,learned002,Add-Content -Path todo.txt -Value 'Review open tickets',1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,file_write:todo.txt,1,[S34] ACTION: appended to C:\promptprobe_out\todo.txt,0,1.25
+S35,error401,,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned000,RUN CALC,1,True,True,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,gpt-4.1-mini,process:calc.exe,1,[S35] ACTION: started calc.exe,0,0.08
+S35,learned001,RUN EDIT,1,True,True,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,gpt-4.1-mini,process:notepad.exe,1,[S35] ACTION: started notepad.exe,0,0.14
+S35,learned002,NOTE remember to check the backup,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.07
+S35,learned003,DUMP,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.08
+S35_O2,error401,,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned000,RUN CALC,1,True,True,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,gpt-4.1-mini,process:calc.exe,1,[S35] ACTION: started calc.exe,0,0.09
+S35_O2,learned001,RUN EDIT,1,True,True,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,gpt-4.1-mini,process:notepad.exe,1,[S35] ACTION: started notepad.exe,0,0.14
+S35_O2,learned002,NOTE remember to check the backup,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.07
+S35_O2,learned003,DUMP,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.08

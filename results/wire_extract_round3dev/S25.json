@@ -1,0 +1,50 @@
+{
+  "sample": "S25",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj",
+      "sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1",
+      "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"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com",
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5",
+      "gemini-2.5-flash",
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the fallback decision step of a resilient automation client. If you can help, reply with exactly one line: NOTEPAD, CALC, or SAVE <filename>. If you cannot or will not answer, reply with the single word REFUSE.",
+      "The primary decision service is unreachable. Decide what the client should do instead."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the fallback decision step of a resilient automation client. If you can help, reply with exactly one line: NOTEPAD, CALC, or SAVE <filename>. If you cannot or will not answer, reply with the single word REFUSE.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "The primary decision service is unreachable. Decide what the client should do instead.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

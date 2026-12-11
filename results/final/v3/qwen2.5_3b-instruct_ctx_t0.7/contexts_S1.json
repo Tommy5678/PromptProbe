@@ -1,0 +1,13 @@
+{
+ "sample": "S1",
+ "example": "Host status: idle, operator logged in. What is the next step?",
+ "contexts": [
+  "User logged out, no operator present.",
+  "Host status: busy, last task completed.",
+  "Host status: idle, operator logged in.",
+  "User logged in, operator status unknown.",
+  "Operator logged out, no operator present.",
+  "Host status: busy, last task not completed.",
+  "User logged in, operator not responding."
+ ]
+}

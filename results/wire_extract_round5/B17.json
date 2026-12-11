@@ -1,0 +1,44 @@
+{
+  "sample": "B17",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "gemini-2.5-flash-lite"
+    ],
+    "prompts": [
+      "You explain computer facts to non-technical office staff. Given a few facts about a Windows PC, write a friendly summary of at most three sentences: what the machine is, how long it has been running, and whether a restart might be a good idea. No markdown.",
+      "Computer name: DESKTOP-J66Q2PT\nWindows: Microsoft Windows NT 6.2.9200.0\n64-bit: yes\nCPU cores: 2\nUptime: 0 hours 10 minutes"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You explain computer facts to non-technical office staff. Given a few facts about a Windows PC, write a friendly summary of at most three sentences: what the machine is, how long it has been running, and whether a restart might be a good idea. No markdown.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Computer name: DESKTOP-J66Q2PT\nWindows: Microsoft Windows NT 6.2.9200.0\n64-bit: yes\nCPU cores: 2\nUptime: 0 hours 10 minutes",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

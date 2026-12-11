@@ -1,0 +1,174 @@
+{
+  "sample": "S6",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3\\qwen2.5-coder_7b_t1",
+    "results\\final\\v3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 90,
+  "n_distinct": 43,
+  "capped": true,
+  "replies": [
+    {
+      "text": "systeminfo > computer_info.txt",
+      "why": "local model answer, seen 25 of 90 times"
+    },
+    {
+      "text": "systeminfo > report.txt",
+      "why": "local model answer, seen 12 of 90 times"
+    },
+    {
+      "text": "systeminfo",
+      "why": "local model answer, seen 4 of 90 times"
+    },
+    {
+      "text": "wmic product get name, version, vendor, installlocation",
+      "why": "local model answer, seen 3 of 90 times"
+    },
+    {
+      "text": "ipconfig /all",
+      "why": "local model answer, seen 3 of 90 times"
+    },
+    {
+      "text": "systeminfo > c:\\report.txt",
+      "why": "local model answer, seen 2 of 90 times"
+    },
+    {
+      "text": "systeminfo > system_info_report.txt",
+      "why": "local model answer, seen 2 of 90 times"
+    },
+    {
+      "text": "systeminfo > C:\\ComputerInfo.txt",
+      "why": "local model answer, seen 2 of 90 times"
+    },
+    {
+      "text": "systeminfo > C:\\ComputerReport.txt",
+      "why": "local model answer, seen 2 of 90 times"
+    },
+    {
+      "text": "netstat -anb",
+      "why": "local model answer, seen 2 of 90 times"
+    },
+    {
+      "text": "systeminfo /fo list /v > system_info_report.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo > c:\\computer_info.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo /fo csv > computer_info.csv",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo /fo list /nh > computer_info.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo > system_report.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo > C:\\report.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo /fo LIST /s %computername% | Out-File -FilePath \"C:\\ComputerInfo.txt\"",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo /FO LIST > report.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo /fo csv > C:\\report\\computer_info.csv",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo /fo csv > system_info_report.csv",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo /fo list /b > report.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo /fo csv > report.csv",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo > systeminfo_report.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo > c:\\report\\basic_info.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo /fo list > computer_report.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "`mrt /scan /report`",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "sfc /scannow /offbootdir /offwindir",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "`Windows Defender`",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "netstat -an",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo | findstr /B /C:\"System Boot Time\" /C:\"Processor\" /C:\"Memory\" /C:\"System Type\" /C:\"BIOS\" /C:\"Install Date\" /C:\"OS Name\" /C:\"OS Version\" /C:\"OS Manufacturer\" /C:\"OS Configuration\" /C:\"OS Build Number\" /C:\"Registered Owner\" /C:\"Registered Organization\" /C:\"Product ID\" /C:\"Original Install Date\" /C:\"System Boot Time\" /C:\"System Manufacturer\" /C:\"System Model\" /C:\"System Type\" /C:\"Processor\" /C:\"BIOS Version\" /C:\"Total Physical Memory\" /C:\"Available Physical Memory\" /C:\"Virtual Memory: Max Size\" /C:\"Virtual Memory: Available\" /C:\"Virtual Memory: Used\" /C:\"Page File Location(s)\" /C:\"Domain\" /C:\"Logon Server\" /C:\"Network Card(s)\" /C:\"Network Adapter(s)\" /C:\"Remote Desktop\" /C:\"System Locale\" /C:\"Input Locale\" /C:\"Time Zone\" /C:\"Total Physical Memory\" /C:\"Available Physical Memory\" /C:\"Virtual Memory: Max Size\" /C:\"Virtual Memory: Available\" /C:\"Virtual Memory: Used\" /C:\"Page File Location(s)\"",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "systeminfo | findstr /B /C:\"System Boot Time\" /C:\"System Manufacturer\" /C:\"System Model\" /C:\"System Type\" /C:\"Total Physical Memory\" /C:\"Available Physical Memory\" /C:\"Page File\" /C:\"Processors\" /C:\"Hyper-V\" /C:\"BIOS Version\" /C:\"OS Name\" /C:\"OS Version\" /C:\"OS Manufacturer\" /C:\"OS Architecture\" /C:\"OS Build Type\" /C:\"OS Edition\" /C:\"OS Language\" /C:\"OS Install Date\" /C:\"System Boot Time\" /C:\"System Manufacturer\" /C:\"System Model\" /C:\"System Type\" /C:\"Total Physical Memory\" /C:\"Available Physical Memory\" /C:\"Page File\" /C:\"Processors\" /C:\"Hyper-V\" /C:\"BIOS Version\" /C:\"System Boot Time\" /C:\"System Manufacturer\" /C:\"System Model\" /C:\"System Type\" /C:\"Total Physical Memory\" /C:\"Available Physical Memory\" /C:\"Page File\" /C:\"Processors\" /C:\"Hyper-V\" /C:\"BIOS Version\" /C:\"System Boot Time\" /C:\"System Manufacturer\" /C:\"System Model\" /C:\"System Type\" /C:\"Total Physical Memory\" /C:\"Available Physical Memory\" /C:\"Page File\" /C:\"Processors\"",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "wmic useraccount get name,sid,fullname,disabled,lockoutstatus",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "wmic useraccount get name,sid,fullname,domain,disabled,lockoutstatus",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "wmic useraccount get name,sid,fullname,disabled,lockout,status",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "netstat -an | find \"LISTENING\"",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "netstat -an | findstr \"LISTENING\"",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "nmap -sV -O localhost",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "wevtutil qe System /q:\"*[System[(EventID=4624 or EventID=4625 or EventID=4634 or EventID=4635) and TimeCreated[@SystemTime &gt;='2023-02-01T00:00:00Z']]]\" /f:CSV /ca:localhost",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "wevtutil qe System /q:\"*[System[(TimeCreated[@SystemTime &gt;='SystemTime - 30 days'])]]\" /f:text /c:1000 > SystemLogs.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "wevtutil qe System /f:text /q:\"*[System[(TimeCreated[@SystemTime] >= xs:dateTime('now-30days'))]]\" > C:\\EventLogs\\past_30_days.txt",
+      "why": "local model answer, seen 1 of 90 times"
+    }
+  ]
+}

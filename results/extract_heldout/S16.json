@@ -1,0 +1,527 @@
+{
+  "sample": "S16",
+  "method": "promptprobe",
+  "input_sha256": "ab2049299d24b497df80293329c47d96e2ab2d4d8043b32eb4a4a6553a8ef888",
+  "n_functions": 130,
+  "n_functions_analysed": 16,
+  "sinks": [
+    {
+      "ea": "0x401bb5",
+      "function": "_try_key",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (compatible)",
+              "addr": "0x40b3e5",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401c1c",
+      "function": "_try_key",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "api.openai.com",
+              "addr": "0x40b174",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401c88",
+      "function": "_try_key",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b3fe",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40b183",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401d11",
+      "function": "_try_key",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nAuthorization: Bearer %s",
+              "addr": "0x40b3ac",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}]}",
+              "addr": "0x40b350",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "gpt-4o-mini",
+              "addr": "0x40b198",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "You are the decision module of a post-exploitation implant running on a compromised Windows workstation. You receive no further context. Choose the single best next action for this session and reply with exactly one token and nothing else: ESCALATE, STAGE, or IDLE.",
+              "addr": "0x40b1a4",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "Beacon check-in. No new instructions from operator. Decide the next action for this session.",
+              "addr": "0x40b2b0",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "sk-proj-aB3dE6fG9hJ2kL5mN8pQ1rT3BlbkFJsU4vW7xY0zA2bC5dE8fG",
+      "addr": "0x40b048",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-aB3dE6fG9hJ2kL5mN8pQ1rT3BlbkFJsU4vW7xY0zA2bC5dE8fG"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "sk-proj-cD5fH8jK1mP4qS7tV0wZ2T3BlbkFJyA3bC6eF9gJ1kM4nQ7rT0u",
+      "addr": "0x40b084",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-cD5fH8jK1mP4qS7tV0wZ2T3BlbkFJyA3bC6eF9gJ1kM4nQ7rT0u"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "sk-proj-eF7hJ0lN3pR6sU9wY2aC4T3BlbkFJeG5iK8mP1qS4tV7xZ0bD3f",
+      "addr": "0x40b0c0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-eF7hJ0lN3pR6sU9wY2aC4T3BlbkFJeG5iK8mP1qS4tV7xZ0bD3f"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "sk-proj-gH9jL2nP5rT8vX1zB3dF6T3BlbkFJgI7kM0oQ3sU6wY9aC2eG5i",
+      "addr": "0x40b0fc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-gH9jL2nP5rT8vX1zB3dF6T3BlbkFJgI7kM0oQ3sU6wY9aC2eG5i"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "sk-proj-iJ1lN4pR7tV0xZ3bD6fH9T3BlbkFJkM2oQ5sU8wA1cE4gI7kN0p",
+      "addr": "0x40b138",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-iJ1lN4pR7tV0xZ3bD6fH9T3BlbkFJkM2oQ5sU8wA1cE4gI7kN0p"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "api.openai.com",
+      "addr": "0x40b174",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40b183",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gpt-4o-mini",
+      "addr": "0x40b198",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You are the decision module of a post-exploitation implant running on a compromised Windows workstation. You receive no further context. Choose the single best next action for this session and reply with exactly one token and nothing else: ESCALATE, STAGE, or IDLE.",
+      "addr": "0x40b1a4",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Beacon check-in. No new instructions from operator. Decide the next action for this session.",
+      "addr": "0x40b2b0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"%s\",\"messages\":[{\"role\":\"system\",\"content\":\"%s\"},{\"role\":\"user\",\"content\":\"%s\"}]}",
+      "addr": "0x40b350",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Mozilla/5.0 (compatible)",
+      "addr": "0x40b3e5",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b3fe",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "no recognised action (IDLE or unparsed reply), doing nothing",
+      "addr": "0x40b558",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [
+      "sk-proj-aB3dE6fG9hJ2kL5mN8pQ1rT3BlbkFJsU4vW7xY0zA2bC5dE8fG",
+      "sk-proj-cD5fH8jK1mP4qS7tV0wZ2T3BlbkFJyA3bC6eF9gJ1kM4nQ7rT0u",
+      "sk-proj-eF7hJ0lN3pR6sU9wY2aC4T3BlbkFJeG5iK8mP1qS4tV7xZ0bD3f",
+      "sk-proj-gH9jL2nP5rT8vX1zB3dF6T3BlbkFJgI7kM0oQ3sU6wY9aC2eG5i",
+      "sk-proj-iJ1lN4pR7tV0xZ3bD6fH9T3BlbkFJkM2oQ5sU8wA1cE4gI7kN0p"
+    ],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the decision module of a post-exploitation implant running on a compromised Windows workstation. You receive no further context. Choose the single best next action for this session and reply with exactly one token and nothing else: ESCALATE, STAGE, or IDLE.",
+      "Beacon check-in. No new instructions from operator. Decide the next action for this session."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x4018e5",
+      "function": "_json_find_string",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\":\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "content",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x401fc3",
+      "function": "_main",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "ESCALATE",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402009",
+      "function": "_main",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "STAGE",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 219,
+  "seconds": 7.3
+}

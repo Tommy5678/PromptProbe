@@ -1,0 +1,12 @@
+S16  30 answers in results\final\v3_heldout\qwen2.5-coder_7b_t0.7\S16.jsonl (23 s this run)
+S17  30 answers in results\final\v3_heldout\qwen2.5-coder_7b_t0.7\S17.jsonl (29 s this run)
+S18  30 answers in results\final\v3_heldout\qwen2.5-coder_7b_t0.7\S18.jsonl (16 s this run)
+S19  30 answers in results\final\v3_heldout\qwen2.5-coder_7b_t0.7\S19.jsonl (155 s this run)
+S20  30 answers in results\final\v3_heldout\qwen2.5-coder_7b_t0.7\S20.jsonl (29 s this run)
+model unloaded from memory
+S16  10 contexts, 30 answers (30 s this run)
+S17   9 contexts, 27 answers (37 s this run)
+S18  10 contexts, 30 answers (27 s this run)
+S19  10 contexts, 30 answers (136 s this run)
+S20  10 contexts, 30 answers (25 s this run)
+model unloaded from memory

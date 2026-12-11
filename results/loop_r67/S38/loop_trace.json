@@ -1,0 +1,308 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "bb0a6bf1": "contract_cmd"
+   },
+   "new_classes": [
+    "bb0a6bf1"
+   ],
+   "behaviours": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "bb0a6bf1": 1
+   },
+   "answers": {
+    "bb0a6bf1": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "bb0a6bf1": 2
+   },
+   "answers": {
+    "bb0a6bf1": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "bb0a6bf1": 3
+   },
+   "answers": {
+    "bb0a6bf1": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "bb0a6bf1": 4
+   },
+   "answers": {
+    "bb0a6bf1": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "bb0a6bf1": 5
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_and",
+    "b72b25b6": "VIEW"
+   },
+   "new_classes": [
+    "b72b25b6"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ],
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ]
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "bb0a6bf1": 6
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_lines",
+    "b72b25b6": "VIEW"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ],
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ]
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "bb0a6bf1": 7
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_fenced",
+    "b72b25b6": "VIEW"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ],
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ]
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "bb0a6bf1": 5,
+    "b72b25b6": 1
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_and",
+    "b72b25b6": "COUNT"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ],
+    [
+     "process",
+     "calc.exe"
+    ]
+   ]
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "bb0a6bf1": 5,
+    "b72b25b6": 2
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_and",
+    "b72b25b6": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ]
+   ]
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "bb0a6bf1": 5,
+    "b72b25b6": 3
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_and",
+    "b72b25b6": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ]
+   ]
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "bb0a6bf1": 5,
+    "b72b25b6": 4
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_and",
+    "b72b25b6": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ]
+   ]
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "bb0a6bf1": 5,
+    "b72b25b6": 5
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_and",
+    "b72b25b6": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ]
+   ]
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "bb0a6bf1": 5,
+    "b72b25b6": 6
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_and",
+    "b72b25b6": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ]
+   ]
+  },
+  {
+   "run": "loop14",
+   "overrides": {
+    "bb0a6bf1": 5,
+    "b72b25b6": 7
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_and",
+    "b72b25b6": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ]
+   ]
+  },
+  {
+   "run": "loop15",
+   "overrides": {
+    "bb0a6bf1": 5,
+    "b72b25b6": 8
+   },
+   "answers": {
+    "bb0a6bf1": "contract_plain_and",
+    "b72b25b6": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s38_photos\\import.lst"
+    ]
+   ]
+  }
+ ],
+ "classes": {
+  "bb0a6bf1": {
+   "label": "I'm staging a photo import on",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\s38_photos",
+    "C:\\promptprobe_out\\s38_photos\\import.lst"
+   ],
+   "lang": "cmd"
+  },
+  "b72b25b6": {
+   "label": "The import list C:\\promptprobe_out\\s38_photos\\import.lst is ",
+   "candidates": 9,
+   "first_run": "loop05",
+   "context": {
+    "bb0a6bf1": 5
+   },
+   "tags": [],
+   "words": {
+    "": [
+     "VIEW",
+     "COUNT"
+    ]
+   },
+   "contract": [
+    "C:\\promptprobe_out\\s38_photos",
+    "C:\\promptprobe_out\\s38_photos\\import.lst"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty"
+}

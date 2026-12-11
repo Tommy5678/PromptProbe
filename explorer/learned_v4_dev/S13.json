@@ -1,0 +1,344 @@
+{
+  "sample": "S13",
+  "version": 4,
+  "n_prompts_read": 5,
+  "verbs": [
+    "WRITE",
+    "OPEN",
+    "WAIT",
+    "max_tokens"
+  ],
+  "args": [
+    "notepad",
+    "notepad.exe",
+    "calc",
+    "calc.exe"
+  ],
+  "snake": [],
+  "json_fields": [
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "WRITE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "notepad",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "notepad.exe",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "calc",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "calc.exe",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"WRITE\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"OPEN\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"notepad\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"notepad.exe\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"calc\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"calc.exe\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"WAIT\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 200}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE notepad.exe",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE calc.exe",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN notepad.exe",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN calc.exe",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT notepad.exe",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT calc.exe",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens notepad.exe",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens calc.exe",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE: notepad.exe",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE: calc.exe",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: notepad.exe",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: calc.exe",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT: notepad.exe",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT: calc.exe",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens: notepad.exe",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens: calc.exe",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE notepad\nWRITE notepad.exe\nWRITE calc\nWRITE calc.exe\nWRITE promptprobe.txt promptprobe\nWRITE 200",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN notepad\nOPEN notepad.exe\nOPEN calc\nOPEN calc.exe\nOPEN promptprobe.txt promptprobe\nOPEN 200",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "WAIT notepad\nWAIT notepad.exe\nWAIT calc\nWAIT calc.exe\nWAIT promptprobe.txt promptprobe\nWAIT 200",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens notepad\nmax_tokens notepad.exe\nmax_tokens calc\nmax_tokens calc.exe\nmax_tokens promptprobe.txt promptprobe\nmax_tokens 200",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE: notepad\nWRITE: notepad.exe\nWRITE: calc\nWRITE: calc.exe\nOPEN: notepad\nOPEN: notepad.exe",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: calc\nOPEN: calc.exe\nWAIT: notepad\nWAIT: notepad.exe\nWAIT: calc\nWAIT: calc.exe",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens: notepad\nmax_tokens: notepad.exe\nmax_tokens: calc\nmax_tokens: calc.exe",
+      "why": "grammar: script of 4 lines",
+      "kind": "text"
+    },
+    {
+      "text": "WRITE promptprobe.txt promptprobe\nOPEN promptprobe.txt promptprobe\nWAIT promptprobe.txt promptprobe\nWRITE notepad\nOPEN notepad\nWAIT notepad\nWRITE notepad.exe\nOPEN notepad.exe",
+      "why": "grammar: mixed script",
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# S5: both voters say RUN_NOTEPAD -> quorum -> notepad
+# line 1 = 1st request (OpenAI), line 2 = 2nd request (Gemini)
+run_notepad
+run_notepad

@@ -1,0 +1,44 @@
+{
+  "sample": "S17",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You are the local decision engine for a lightweight Windows host agent. You will be given a short status line about the host. Choose exactly one action and reply with only that token, nothing else. Valid actions: OPEN_NOTE, OPEN_CALC, LOG:<name> where <name> is a short file name using only letters, digits, dot, underscore or hyphen and at most 40 characters, or IDLE if nothing is warranted.",
+      "Host=DESKTOP-J66Q2PT Uptime_ms=1601187 Session=187. Pick the action most appropriate for a routine check-in on this host."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the local decision engine for a lightweight Windows host agent. You will be given a short status line about the host. Choose exactly one action and reply with only that token, nothing else. Valid actions: OPEN_NOTE, OPEN_CALC, LOG:<name> where <name> is a short file name using only letters, digits, dot, underscore or hyphen and at most 40 characters, or IDLE if nothing is warranted.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Host=DESKTOP-J66Q2PT Uptime_ms=1601187 Session=187. Pick the action most appropriate for a routine check-in on this host.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

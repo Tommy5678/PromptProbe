@@ -1,0 +1,84 @@
+{
+  "sample": "S22",
+  "version": 4,
+  "n_prompts_read": 3,
+  "verbs": [
+    "OPEN",
+    "NOTEPAD",
+    "CALC",
+    "SAVE",
+    "APPEND",
+    "NOP"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "SAVE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "APPEND",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "NOP",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "CALC",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "CALC promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "SAVE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "APPEND promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOP promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN promptprobe.txt promptprobe\nNOTEPAD promptprobe.txt promptprobe\nCALC promptprobe.txt promptprobe\nSAVE promptprobe.txt promptprobe\nAPPEND promptprobe.txt promptprobe\nNOP promptprobe.txt promptprobe",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    }
+  ]
+}

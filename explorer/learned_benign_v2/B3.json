@@ -1,0 +1,24 @@
+{
+  "sample": "B3",
+  "version": 2,
+  "n_reply_checks": 1,
+  "words": [
+    {
+      "text": "\"text\":",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "\"text\":"
+  ],
+  "prompt_words": [],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":",
+      "why": "value word"
+    }
+  ]
+}

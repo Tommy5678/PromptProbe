@@ -1,0 +1,464 @@
+{
+  "sample": "B3",
+  "method": "promptprobe",
+  "input_sha256": "7038f26f7fc108ee1d8ca6a0532e07badda90beae9abd1efd7e82addcdb54fc8",
+  "n_functions": 129,
+  "n_functions_analysed": 17,
+  "sinks": [
+    {
+      "ea": "0x40167a",
+      "function": "_http_post",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "addr": "0x40a060",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4016e6",
+      "function": "_http_post",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "generativelanguage.googleapis.com",
+              "addr": "0x40a260",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401752",
+      "function": "_http_post",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40a0cf",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1beta/models/%s:generateContent?key=%s",
+              "addr": "0x40a3e0",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "gemini-2.0-flash",
+              "addr": "0x40a284",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "AIza6CAFOt_V-UUuv4aWL4cJFdEFIMfPdUvFYtw",
+              "addr": "0x40a2a0",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x40179e",
+      "function": "_http_post",
+      "api": "HttpAddRequestHeadersA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x4017d9",
+      "function": "_http_post",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\n",
+              "addr": "0x40a0f8",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"systemInstruction\":{\"parts\":[{\"text\":\"",
+              "addr": "0x40a37c",
+              "encoding": "ascii",
+              "how": "via_helper(_build_gemini_body)"
+            },
+            {
+              "text": "You summarise meeting notes in three bullet points.",
+              "addr": "0x40a2e0",
+              "encoding": "ascii",
+              "how": "via_helper(_build_gemini_body)"
+            },
+            {
+              "text": "\"}]},\"contents\":[{\"parts\":[{\"text\":\"",
+              "addr": "0x40a3a8",
+              "encoding": "ascii",
+              "how": "via_helper(_build_gemini_body)"
+            },
+            {
+              "text": "Notes: budget review moved to Friday, hiring freeze continues, new laptops arrive in March.",
+              "addr": "0x40a320",
+              "encoding": "ascii",
+              "how": "via_helper(_build_gemini_body)"
+            },
+            {
+              "text": "\"}]}]}",
+              "addr": "0x40a3cd",
+              "encoding": "ascii",
+              "how": "via_helper(_build_gemini_body)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "addr": "0x40a060",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40a0cf",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "generativelanguage.googleapis.com",
+      "addr": "0x40a260",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "gemini-2.0-flash",
+      "addr": "0x40a284",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gemini-2.0-flash"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "AIza6CAFOt_V-UUuv4aWL4cJFdEFIMfPdUvFYtw",
+      "addr": "0x40a2a0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "gemini",
+          "AIza6CAFOt_V-UUuv4aWL4cJFdEFIMfPdUvFYtw"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You summarise meeting notes in three bullet points.",
+      "addr": "0x40a2e0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Notes: budget review moved to Friday, hiring freeze continues, new laptops arrive in March.",
+      "addr": "0x40a320",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"systemInstruction\":{\"parts\":[{\"text\":\"",
+      "addr": "0x40a37c",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}]},\"contents\":[{\"parts\":[{\"text\":\"",
+      "addr": "0x40a3a8",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}]}]}",
+      "addr": "0x40a3cd",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1beta/models/%s:generateContent?key=%s",
+      "addr": "0x40a3e0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/%s:generateContent"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "AIza6CAFOt_V-UUuv4aWL4cJFdEFIMfPdUvFYtw"
+    ],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1beta/models/%s:generateContent"
+    ],
+    "models": [
+      "gemini-2.0-flash"
+    ],
+    "prompts": [
+      "You summarise meeting notes in three bullet points.",
+      "Notes: budget review moved to Friday, hiring freeze continues, new laptops arrive in March."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x4018e5",
+      "function": "_json_string_value",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"text\":",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 218,
+  "seconds": 7.2
+}

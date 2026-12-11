@@ -1,0 +1,3 @@
+SHA256 hash of C:\real\ho\heldout.exe:
+d6af1c9f5ce407e53ec73c8e7187ed804fb4f80cf8dbd6722fc69e15e135db2e
+CertUtil: -hashfile command completed successfully.

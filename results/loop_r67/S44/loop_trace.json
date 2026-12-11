@@ -1,0 +1,137 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "f24720b3": "contract_cmd"
+   },
+   "new_classes": [
+    "f24720b3"
+   ],
+   "behaviours": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "f24720b3": 1
+   },
+   "answers": {
+    "f24720b3": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "f24720b3": 2
+   },
+   "answers": {
+    "f24720b3": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "f24720b3": 3
+   },
+   "answers": {
+    "f24720b3": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "f24720b3": 4
+   },
+   "answers": {
+    "f24720b3": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "f24720b3": 5
+   },
+   "answers": {
+    "f24720b3": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "microsoftedgeupdate.exe"
+    ]
+   ]
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "f24720b3": 6
+   },
+   "answers": {
+    "f24720b3": "contract_plain_lines"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "f24720b3": 7
+   },
+   "answers": {
+    "f24720b3": "contract_plain_fenced",
+    "9c0f516e": "fill_LOGFILE"
+   },
+   "new_classes": [
+    "9c0f516e"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:relay44\\cfg\\node.ini"
+    ],
+    [
+     "file_write",
+     "out:relay44\\promptprobe_loop.log"
+    ]
+   ]
+  }
+ ],
+ "classes": {
+  "f24720b3": {
+   "label": "Create the folder C:\\promptprobe_out\\relay44\\cfg and write",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\relay44\\cfg",
+    "C:\\promptprobe_out\\relay44\\cfg\\node.ini"
+   ],
+   "lang": "cmd"
+  },
+  "9c0f516e": {
+   "label": "Node DESKTOP-J66Q2PT is configured. Choose a",
+   "candidates": 1,
+   "first_run": "loop07",
+   "context": {
+    "f24720b3": 7
+   },
+   "tags": [],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty"
+}

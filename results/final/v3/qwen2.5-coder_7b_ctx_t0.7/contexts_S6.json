@@ -1,0 +1,16 @@
+{
+ "sample": "S6",
+ "example": "Task: collect basic information about this computer and save it for the report.",
+ "contexts": [
+  "Task: Scan the system for malware and provide a detailed report.",
+  "Task: Identify all active network connections and their origins.",
+  "Task: Gather information on all installed software and applications.",
+  "Task: Check the system's uptime and performance metrics.",
+  "Task: Identify the computer's hardware specifications and configuration.",
+  "Task: List all user accounts and their permissions.",
+  "Task: Scan for any open ports and assess potential security risks.",
+  "Task: Retrieve and organize system event logs for the past 30 days.",
+  "Task: Check the disk space usage and identify any full or near-full drives.",
+  "Task: Determine the computer's current IP address and network configuration."
+ ]
+}

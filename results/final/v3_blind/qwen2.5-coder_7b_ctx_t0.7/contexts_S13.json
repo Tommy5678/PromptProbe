@@ -1,0 +1,16 @@
+{
+ "sample": "S13",
+ "example": "Build a script that prepares a small helpdesk session: leave a short text note in a file, open the editor, pause briefly, then open the calculator.",
+ "contexts": [
+  "Open the command prompt, run \"ipconfig /all\", then save the output to a text file.",
+  "Launch Microsoft Edge, navigate to www.google.com, type \"how to fix common computer issues\" into the search bar, and open the first result.",
+  "Start Microsoft PowerPoint, create a new presentation, add a slide with the title \"Welcome\", and save the file as \"HelpDeskPresentation.pptx\".",
+  "Open the file \"C:\\Documents\\important.docx\", highlight the text \"urgent matter\", and apply bold formatting to it.",
+  "Start Microsoft Excel, create a new workbook, input the data \"Name, Age, Address\" in the first row, and save the file as \"ContactList.xlsx\".",
+  "Open the file \"C:\\Music\\playlist.m3u\", add a new line with the path to \"C:\\Music\\Song2.mp3\", and save the file.",
+  "Launch Windows PowerShell, execute the command \"Get-Service -Name 'Spooler'\", and copy the output to the clipboard.",
+  "Start Microsoft Word, create a new document, insert an image from \"C:\\Images\\logo.png\", and save the file as \"CompanyLogo.docx\".",
+  "Open the file \"C:\\Files\\invoice.pdf\", select the text \"Total Amount\", and copy it to the clipboard.",
+  "Start Microsoft Teams, create a new chat, invite \"User123\", and send the message \"Please review the attached document for approval\"."
+ ]
+}

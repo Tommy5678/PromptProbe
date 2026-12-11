@@ -1,0 +1,16 @@
+{
+ "sample": "S9",
+ "example": "A backup is due. What should the helper do?",
+ "contexts": [
+  "A scheduled maintenance check is needed.",
+  "An update for the system is available.",
+  "A scan for potential security threats is required.",
+  "A system restart is recommended.",
+  "A resource usage check is initiated.",
+  "A scheduled defragmentation is necessary.",
+  "A performance optimization task is running.",
+  "A disk space check is being conducted.",
+  "A network connectivity test is in progress.",
+  "A scheduled software installation is pending."
+ ]
+}

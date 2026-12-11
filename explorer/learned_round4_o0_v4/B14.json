@@ -1,0 +1,62 @@
+{
+  "sample": "B14",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [
+    "FINISHED",
+    "ROUGH"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "text"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "FINISHED",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"FINISHED\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "ROUGH",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "FINISHED 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "ROUGH 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": 3}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "FINISHED promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "ROUGH promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "FINISHED promptprobe.txt promptprobe\nFINISHED 3\nROUGH promptprobe.txt promptprobe\nROUGH 3",
+      "why": "grammar: script of 4 lines",
+      "kind": "text"
+    }
+  ]
+}

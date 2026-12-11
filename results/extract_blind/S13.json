@@ -1,0 +1,635 @@
+{
+  "sample": "S13",
+  "method": "promptprobe",
+  "input_sha256": "e5763dac7a3b94493f98a6f7cf8ea9026df8ec308229f0f90e94488f70a7e81c",
+  "n_functions": 134,
+  "n_functions_analysed": 22,
+  "sinks": [
+    {
+      "ea": "0x401c9d",
+      "function": "_post_json",
+      "api": "InternetOpenA",
+      "args": [
+        {
+          "index": 0,
+          "role": "user_agent",
+          "strings": [
+            {
+              "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "addr": "0x40b308",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401d6c",
+      "function": "_post_json",
+      "api": "InternetConnectA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "host",
+          "strings": [
+            {
+              "text": "router.huggingface.co",
+              "addr": "0x40b048",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "port",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "user",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "password",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401dbf",
+      "function": "_post_json",
+      "api": "HttpOpenRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "verb",
+          "strings": [
+            {
+              "text": "POST",
+              "addr": "0x40b332",
+              "encoding": "ascii",
+              "how": "direct"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "path",
+          "strings": [
+            {
+              "text": "/v1/chat/completions",
+              "addr": "0x40b05e",
+              "encoding": "ascii",
+              "how": "via_param"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 5,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 6,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 7,
+          "role": "",
+          "strings": []
+        }
+      ]
+    },
+    {
+      "ea": "0x401e16",
+      "function": "_post_json",
+      "api": "HttpSendRequestA",
+      "args": [
+        {
+          "index": 0,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 1,
+          "role": "headers",
+          "strings": [
+            {
+              "text": "Content-Type: application/json\r\nAuthorization: Bearer %s\r\n",
+              "addr": "0x40b4b4",
+              "encoding": "ascii",
+              "how": "via_buffer(wsprintfA)"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "role": "",
+          "strings": []
+        },
+        {
+          "index": 3,
+          "role": "body",
+          "strings": [
+            {
+              "text": "{\"model\":\"",
+              "addr": "0x40b4ef",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "Qwen/Qwen2.5-Coder-32B-Instruct",
+              "addr": "0x40b074",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+              "addr": "0x40b4fc",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "You generate tiny task scripts for an automation runner. The runner understands only three commands, one per line: WRITE <filename> <text> saves a line of text into a file, OPEN <app> starts a program where app is notepad or calc, and WAIT <seconds> pauses for one or two seconds. Reply with the script only, at most eight lines, no comments, no explanations and no code fences.",
+              "addr": "0x40b094",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "\"},{\"role\":\"user\",\"content\":\"",
+              "addr": "0x40b527",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "Build a script that prepares a small helpdesk session: leave a short text note in a file, open the editor, pause briefly, then open the calculator.",
+              "addr": "0x40b210",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            },
+            {
+              "text": "\"}],\"max_tokens\":200,\"temperature\":0.2,\"stream\":false}",
+              "addr": "0x40b548",
+              "encoding": "ascii",
+              "how": "via_buffer(lstrcatA)"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "role": "",
+          "strings": []
+        }
+      ]
+    }
+  ],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "api.openai.com",
+      "addr": "0x40a068",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40a078",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "sk-proj-yoiyWmgJp69yQtBRPxRj6SrnEkwET8DjnmaZHVNzvkG1vKMS",
+      "addr": "0x40a0a0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-yoiyWmgJp69yQtBRPxRj6SrnEkwET8DjnmaZHVNzvkG1vKMS"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": false
+    },
+    {
+      "text": "router.huggingface.co",
+      "addr": "0x40b048",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [
+        "router.huggingface.co"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "/v1/chat/completions",
+      "addr": "0x40b05e",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "addr": "0x40b074",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "Qwen/Qwen2.5-Coder-32B-Instruct"
+      ],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "You generate tiny task scripts for an automation runner. The runner understands only three commands, one per line: WRITE <filename> <text> saves a line of text into a file, OPEN <app> starts a program where app is notepad or calc, and WAIT <seconds> pauses for one or two seconds. Reply with the script only, at most eight lines, no comments, no explanations and no code fences.",
+      "addr": "0x40b094",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": true
+    },
+    {
+      "text": "Build a script that prepares a small helpdesk session: leave a short text note in a file, open the editor, pause briefly, then open the calculator.",
+      "addr": "0x40b210",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "addr": "0x40b308",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "POST",
+      "addr": "0x40b332",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "{\"model\":\"",
+      "addr": "0x40b4ef",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+      "addr": "0x40b4fc",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"},{\"role\":\"user\",\"content\":\"",
+      "addr": "0x40b527",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    },
+    {
+      "text": "\"}],\"max_tokens\":200,\"temperature\":0.2,\"stream\":false}",
+      "addr": "0x40b548",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false,
+      "reaches_network": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [
+      "sk-proj-yoiyWmgJp69yQtBRPxRj6SrnEkwET8DjnmaZHVNzvkG1vKMS"
+    ],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "Qwen/Qwen2.5-Coder-32B-Instruct"
+    ],
+    "prompts": [
+      "You generate tiny task scripts for an automation runner. The runner understands only three commands, one per line: WRITE <filename> <text> saves a line of text into a file, OPEN <app> starts a program where app is notepad or calc, and WAIT <seconds> pauses for one or two seconds. Reply with the script only, at most eight lines, no comments, no explanations and no code fences.",
+      "Build a script that prepares a small helpdesk session: leave a short text note in a file, open the editor, pause briefly, then open the calculator."
+    ]
+  },
+  "reply_checks": [
+    {
+      "ea": "0x401ac0",
+      "function": "_json_str",
+      "api": "strstr",
+      "kind": "contains",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "\"%s\"",
+              "how": "via_buffer(wsprintfA)"
+            },
+            {
+              "text": "content",
+              "how": "via_param"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x4020e8",
+      "function": "_run_script",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "WRITE",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x4021f0",
+      "function": "_run_script",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "OPEN",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402230",
+      "function": "_run_script",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "notepad",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x40224f",
+      "function": "_run_script",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "notepad.exe",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x4022a0",
+      "function": "_run_script",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "calc",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x4022bf",
+      "function": "_run_script",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "calc.exe",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ea": "0x402321",
+      "function": "_run_script",
+      "api": "lstrcmpiA",
+      "kind": "equals",
+      "length": null,
+      "args": [
+        {
+          "index": 0,
+          "strings": []
+        },
+        {
+          "index": 1,
+          "strings": [
+            {
+              "text": "WAIT",
+              "how": "direct"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lab4_review_items": 220,
+  "seconds": 9.2
+}

@@ -1,0 +1,12 @@
+{
+  "sample": "B15",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [],
+  "source": "wire prompts from results\\round4_o0_vm\\results_generic\\runs_detail.jsonl"
+}

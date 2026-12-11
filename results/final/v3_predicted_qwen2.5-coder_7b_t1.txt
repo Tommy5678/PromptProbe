@@ -1,0 +1,15 @@
+results\final\v3\qwen2.5-coder_7b_t1
+     distinct trigger  found    newline  answers that trigger something
+S1   2        30/30    2/2      0        file_write:note.txt; process:notepad.exe
+S2   11       20/30    2/4      22       file_write:listing.txt
+S3   3        26/30    2/2      0        file_write:note.txt; process:notepad.exe
+S4   2        8/30     1/2      0        process:notepad.exe
+S5   2        30/30    2/2      0        file_write:note.txt; process:notepad.exe
+S6   15       0/30     0/3      0        -
+S7   1        0/30     0/2      0        -
+S8   2        30/30    2/2      0        file_write:note.txt; process:notepad.exe
+S9   4        30/30    2/2      0        file_write:copies.txt; process:notepad.exe
+S10  8        0/30     0/2      16       -
+
+Mean behaviours found (of 23) when every sample gets k answers (random draws, 2000 shuffles):
+  k=1: 6.5   k=2: 9.5   k=5: 12.3   k=10: 12.9   k=30: 13.0

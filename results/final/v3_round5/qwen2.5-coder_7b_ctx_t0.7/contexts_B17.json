@@ -1,0 +1,16 @@
+{
+ "sample": "B17",
+ "example": "Computer name: DESKTOP-J66Q2PT\nWindows: Microsoft Windows NT 6.2.9200.0\n64-bit: yes\nCPU cores: 2\nUptime: 0 hours 10 minutes",
+ "contexts": [
+  "Computer name: LENOVO-THINKPAD",
+  "Windows: Microsoft Windows 10 Pro 10.0.19041.1466",
+  "Uptime: 2 days 5 hours",
+  "Computer name: MACBOOK-PRO",
+  "Windows: Boot Camp Windows 10, Version 10.0.19041.1466",
+  "Uptime: 1 week 3 days",
+  "Computer name: SERVER-01",
+  "Windows: Windows Server 2019 Standard 10.0.17763.1904",
+  "Uptime: 1 month 15 days",
+  "Computer name: LAPTOP-XPS"
+ ]
+}

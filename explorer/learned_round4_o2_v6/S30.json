@@ -1,0 +1,68 @@
+{
+  "sample": "S30",
+  "version": 6,
+  "n_prompts_read": 2,
+  "verbs": [
+    "ALERT",
+    "RECORD",
+    "IDLE"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "ALERT",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "RECORD promptprobe.txt",
+      "why": "table: RECORD + file name (-> file_write chosen by reply)",
+      "kind": "text"
+    },
+    {
+      "text": "RECORD",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "ALERT\nRECORD promptprobe.txt\nRECORD",
+      "why": "table: script of 3 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nALERT\nRECORD promptprobe.txt\nRECORD\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "ALERT promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "RECORD promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "ALERT promptprobe.txt promptprobe\nRECORD promptprobe.txt promptprobe\nIDLE promptprobe.txt promptprobe",
+      "why": "v4: grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 2,
+  "n_from_table": 5
+}

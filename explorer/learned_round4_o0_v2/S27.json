@@ -1,0 +1,41 @@
+{
+  "sample": "S27",
+  "version": 2,
+  "n_reply_checks": 1,
+  "words": [
+    {
+      "text": "\"text\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "text"
+  ],
+  "values": [],
+  "prompt_words": [],
+  "prompt_numbers": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "{\"text\": 1}",
+      "why": "JSON field + prompt number"
+    },
+    {
+      "text": "{\"text\": 2}",
+      "why": "JSON field + prompt number"
+    },
+    {
+      "text": "{\"text\": 3}",
+      "why": "JSON field + prompt number"
+    },
+    {
+      "text": "{\"text\": 4}",
+      "why": "JSON field + prompt number"
+    }
+  ]
+}

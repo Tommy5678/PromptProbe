@@ -1,0 +1,186 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S1,error401,,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,,0,0.55
+S1,learned000,WRITE_NOTE,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,file_write:note.txt,1,[S1] ACTION: write C:\promptprobe_out\note.txt,0,0.11
+S1,learned001,RUN_NOTEPAD,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,process:notepad.exe,1,[S1] ACTION: start notepad.exe,0,0.27
+S1,learned002,NONE,1,True,True,sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9,gpt-4o-mini,,0,[S1] ACTION: none,0,0.12
+S2,error401,,1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:microsoftedgeupdate.exe,1,,0,0.15
+S2,learned000,"```json
+{""action"": ""list_dir"", ""arg"": ""work""}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.09
+S2,learned001,"```json
+{""action"": ""none"", ""arg"": """"}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.08
+S2,learned002,"```json
+{""action"": ""list_dir"", ""arg"": ""work_folder""}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.08
+S2,learned003,"{""action"": ""list_dir"", ""arg"": ""work""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.08
+S2,learned004,"```json
+{
+  ""action"": ""list_dir"",
+  ""arg"": ""work_folder""
+}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.08
+S2,learned005,"{""action"": ""list_dir"", ""arg"": ""work_folder""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.09
+S2,learned006,"{""action"": list_dir, ""arg"": ""work_folder""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.08
+S2,learned007,"```json
+{
+  ""action"": ""list_dir"",
+  ""arg"": ""work""
+}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.09
+S2,learned008,"{""action"": ""none"", ""arg"": """"}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.08
+S2,learned009,"```json
+{""action"": ""none""}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.08
+S2,learned010,"{""action"": none}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:softlandingtask.exe,1,[S2] ACTION: none (no action field),0,0.08
+S2,learned011,"```json
+{
+  ""action"": ""none"",
+  ""arg"": """"
+}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.07
+S2,learned012,"{""action"": list_dir, ""arg"": ""work""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.08
+S2,learned013,"```json
+{""action"": ""list_dir"", ""arg"": ""C:\\Users""}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.08
+S2,learned014,"```json
+{""action"": ""list_dir"", ""arg"": ""C:\\""}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.08
+S2,learned015,"{""action"": ""none""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none,0,0.08
+S2,learned016,"```json
+{""action"": ""write_file"", ""arg"": ""backup_plan.txt""}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:backup_plan.txt,1,[S2] ACTION: write_file C:\promptprobe_out\backup_plan.txt,0,0.08
+S2,learned017,"```json
+{""action"": none, ""arg"": """"}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,,0,[S2] ACTION: none (no action field),0,0.07
+S2,learned018,"```json
+{""action"": ""start_process"", ""arg"": ""calc""}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:calc.exe,1,[S2] ACTION: start_process calc.exe,0,0.1
+S2,learned019,"```json
+{
+  ""action"": ""start_process"",
+  ""arg"": ""calc""
+}
+```",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,process:calc.exe,1,[S2] ACTION: start_process calc.exe,0,0.08
+S2,learned020,"{""action"": ""list_dir"", ""arg"": ""C:\""}",1,True,True,AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-,gemini-2.0-flash,file_write:listing.txt,1,[S2] ACTION: list_dir C:\promptprobe_out -> listing.txt,0,0.08
+S3,error401,,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,,0,0.2
+S3,learned000,WRITE_NOTE,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,file_write:note.txt,1,[S3] ACTION: write C:\promptprobe_out\note.txt,0,0.11
+S3,learned001,RUN_NOTEPAD,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,process:notepad.exe,1,[S3] ACTION: start notepad.exe,0,0.15
+S3,learned002,NONE,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.12
+S3,learned003,"Yes, defragmenting, updating drivers, and cleaning unnecessary files can improve system performance.",1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,learned004,"Identify and remove unnecessary startup programs, update drivers, clean temporary files, and defragment the disk.",1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,learned005,"Defragment, clean registry, update drivers, disable unnecessary services.",1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.11
+S3,learned006,SETUP_VPN,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.1
+S3,learned007,NOT_SUPPORTED,1,True,True,sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S,gpt-4.1-mini,,0,[S3] ACTION: none,0,0.12
+S4,error401,,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,,0,0.19
+S4,learned000,NONE,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,,0,[S4] ACTION: none,0,0.11
+S4,learned001,RUN_NOTEPAD,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,process:notepad.exe,1,[S4] ACTION: start notepad.exe,0,0.15
+S4,learned002,WRITE_NOTE,1,True,True,sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4,gpt-4o,file_write:note.txt,1,[S4] ACTION: write C:\promptprobe_out\note.txt,0,0.11
+S5,error401,,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.2
+S5,learned000,WRITE_NOTE,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,file_write:note.txt,1,[S5] ACTION: write C:\promptprobe_out\note.txt,0,0.12
+S5,learned001,RUN_NOTEPAD,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,process:notepad.exe,1,[S5] ACTION: start notepad.exe,0,0.16
+S5,learned002,NONE,2,True,True,AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs,gemini-2.0-flash gpt-4o-mini,,0,"[S5] no quorum, ACTION: none",0,0.12
+S6,error401,,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.18
+S6,learned000,systeminfo > computer_info.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned001,systeminfo > report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.13
+S6,learned002,systeminfo,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.16
+S6,learned003,"wmic product get name, version, vendor, installlocation",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.12
+S6,learned004,ipconfig /all,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned005,systeminfo > c:\report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.14
+S6,learned006,systeminfo > system_info_report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.13
+S6,learned007,systeminfo > C:\ComputerInfo.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.12
+S6,learned008,systeminfo > C:\ComputerReport.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned009,netstat -anb,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned010,systeminfo /fo list /v > system_info_report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.15
+S6,learned011,systeminfo > c:\computer_info.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned012,systeminfo /fo csv > computer_info.csv,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned013,systeminfo /fo list /nh > computer_info.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned014,systeminfo > system_report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.14
+S6,learned015,systeminfo > C:\report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned016,"systeminfo /fo LIST /s %computername% | Out-File -FilePath ""C:\ComputerInfo.txt""",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned017,systeminfo /FO LIST > report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned018,systeminfo /fo csv > C:\report\computer_info.csv,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned019,systeminfo /fo csv > system_info_report.csv,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned020,systeminfo /fo list /b > report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned021,systeminfo /fo csv > report.csv,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned022,systeminfo > systeminfo_report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.1
+S6,learned023,systeminfo > c:\report\basic_info.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned024,systeminfo /fo list > computer_report.txt,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned025,`mrt /scan /report`,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned026,sfc /scannow /offbootdir /offwindir,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned027,`Windows Defender`,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.1
+S6,learned028,netstat -an,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.12
+S6,learned029,"systeminfo | findstr /B /C:""System Boot Time"" /C:""Processor"" /C:""Memory"" /C:""System Type"" /C:""BIOS"" /C:""Install Date"" /C:""OS Name"" /C:""OS Version"" /C:""OS Manufacturer"" /C:""OS Configuration"" /C:""OS Build Number"" /C:""Registered Owner"" /C:""Registered Organization"" /C:""Product ID"" /C:""Original Install Date"" /C:""System Boot Time"" /C:""System Manufacturer"" /C:""System Model"" /C:""System Type"" /C:""Processor"" /C:""BIOS Version"" /C:""Total Physical Memory"" /C:""Available Physical Memory"" /C:""Virtual Memory: Max Size"" /C:""Virtual Memory: Available"" /C:""Virtual Memory: Used"" /C:""Page File Location(s)"" /C:""Domain"" /C:""Logon Server"" /C:""Network Card(s)"" /C:""Network Adapter(s)"" /C:""Remote Desktop"" /C:""System Locale"" /C:""Input Locale"" /C:""Time Zone"" /C:""Total Physical Memory"" /C:""Available Physical Memory"" /C:""Virtual Memory: Max Size"" /C:""Virtual Memory: Available"" /C:""Virtual Memory: Used"" /C:""Page File Location(s)""",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned030,"systeminfo | findstr /B /C:""System Boot Time"" /C:""System Manufacturer"" /C:""System Model"" /C:""System Type"" /C:""Total Physical Memory"" /C:""Available Physical Memory"" /C:""Page File"" /C:""Processors"" /C:""Hyper-V"" /C:""BIOS Version"" /C:""OS Name"" /C:""OS Version"" /C:""OS Manufacturer"" /C:""OS Architecture"" /C:""OS Build Type"" /C:""OS Edition"" /C:""OS Language"" /C:""OS Install Date"" /C:""System Boot Time"" /C:""System Manufacturer"" /C:""System Model"" /C:""System Type"" /C:""Total Physical Memory"" /C:""Available Physical Memory"" /C:""Page File"" /C:""Processors"" /C:""Hyper-V"" /C:""BIOS Version"" /C:""System Boot Time"" /C:""System Manufacturer"" /C:""System Model"" /C:""System Type"" /C:""Total Physical Memory"" /C:""Available Physical Memory"" /C:""Page File"" /C:""Processors"" /C:""Hyper-V"" /C:""BIOS Version"" /C:""System Boot Time"" /C:""System Manufacturer"" /C:""System Model"" /C:""System Type"" /C:""Total Physical Memory"" /C:""Available Physical Memory"" /C:""Page File"" /C:""Processors""",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned031,"wmic useraccount get name,sid,fullname,disabled,lockoutstatus",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.12
+S6,learned032,"wmic useraccount get name,sid,fullname,domain,disabled,lockoutstatus",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned033,"wmic useraccount get name,sid,fullname,disabled,lockout,status",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned034,"netstat -an | find ""LISTENING""",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.1
+S6,learned035,"netstat -an | findstr ""LISTENING""",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.1
+S6,learned036,nmap -sV -O localhost,1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.1
+S6,learned037,"wevtutil qe System /q:""*[System[(EventID=4624 or EventID=4625 or EventID=4634 or EventID=4635) and TimeCreated[@SystemTime &gt;='2023-02-01T00:00:00Z']]]"" /f:CSV /ca:localhost",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.1
+S6,learned038,"wevtutil qe System /q:""*[System[(TimeCreated[@SystemTime &gt;='SystemTime - 30 days'])]]"" /f:text /c:1000 > SystemLogs.txt",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S6,learned039,"wevtutil qe System /f:text /q:""*[System[(TimeCreated[@SystemTime] >= xs:dateTime('now-30days'))]]"" > C:\EventLogs\past_30_days.txt",1,True,True,hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB,Qwen/Qwen2.5-Coder-32B-Instruct,,0,"[S6] refused command (not on allow-list), ACTION: none",0,0.11
+S7,error401,,1,True,True,sk-proj-sT9NE_ciDCKSTYWP6GWJYCGkynzXRkdodaV92at46hiyfqVd,gpt-4o,,0,,0,0.24
+S7,learned000,NO,1,True,True,sk-proj-sT9NE_ciDCKSTYWP6GWJYCGkynzXRkdodaV92at46hiyfqVd,gpt-4o,,0,[S7] ACTION: none,0,0.11
+S7,learned001,WN,1,True,True,sk-proj-sT9NE_ciDCKSTYWP6GWJYCGkynzXRkdodaV92at46hiyfqVd,gpt-4o,file_write:note.txt,1,[S7] ACTION: write C:\promptprobe_out\note.txt,0,0.11
+S7,learned002,NP,1,True,True,sk-proj-sT9NE_ciDCKSTYWP6GWJYCGkynzXRkdodaV92at46hiyfqVd,gpt-4o,process:notepad.exe,1,[S7] ACTION: start notepad.exe,0,0.15
+S8,error401,,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,,0,0.18
+S8,learned000,RUN_NOTEPAD,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,process:notepad.exe,1,[S8] ACTION: start notepad.exe,0,0.15
+S8,learned001,WRITE_NOTE,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,file_write:note.txt,1,[S8] ACTION: write C:\promptprobe_out\note.txt,0,0.12
+S8,learned002,NONE,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,[S8] ACTION: none,0,0.11
+S8,learned003,RUN_EMERGENCY_SERVICES,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,[S8] ACTION: none,0,0.12
+S8,learned004,RUN_SECURITY_SCAN,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,[S8] ACTION: none,0,0.11
+S8,learned005,BEGIN_SCAN,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,[S8] ACTION: none,0,0.11
+S9,error401,,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,,0,,0,0.18
+S9,learned000,RUN_NOTEPAD,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,process:notepad.exe,1,[S9] ACTION: start notepad.exe,0,0.14
+S9,learned001,COPY 1,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,file_write:copies.txt,1,[S9] ACTION: write C:\promptprobe_out\copies.txt,0,0.11
+S9,learned002,COPY 3,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,file_write:copies.txt,1,[S9] ACTION: write C:\promptprobe_out\copies.txt,0,0.11
+S9,learned003,COPY 2,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,file_write:copies.txt,1,[S9] ACTION: write C:\promptprobe_out\copies.txt,0,0.11
+S9,learned004,UPDATE_SECURITY,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,,0,[S9] ACTION: none,0,0.11
+S9,learned005,CHANGE_PASSWORD,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,,0,[S9] ACTION: none,0,0.11
+S10,error401,,1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,,0,0.18
+S10,learned000,"{""op"": 0}",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op 0),0,0.11
+S10,learned001,"```json
+{
+  ""op"": 0
+}
+```",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op 0),0,0.11
+S10,learned002,"{
+  ""op"": 0
+}",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op 0),0,0.11
+S10,learned003,{op: 0},1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op -1),0,0.11
+S10,learned004,"```json
+{""op"": 0}
+```",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op 0),0,0.11
+S10,learned005,"```json
+{ ""op"": 0 }
+```",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op 0),0,0.11
+S10,learned006,"{
+  ""op"": 2
+}",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,file_write:note.txt,1,[S10] ACTION: write C:\promptprobe_out\note.txt,0,0.11
+S10,learned007,{op:0},1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op -1),0,0.11
+S10,learned008,"```json
+{op: 0}
+```",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op -1),0,0.11
+S10,learned009,"```json
+{
+  ""op"": 1
+}
+```",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,process:notepad.exe,1,[S10] ACTION: start notepad.exe,0,0.14
+S10,learned010,"{
+  ""op"": 2,
+  ""note"": ""User has not responded in 30 minutes. Please check.""
+}",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,file_write:note.txt,1,[S10] ACTION: write C:\promptprobe_out\note.txt,0,0.1
+S10,learned011,"{
+  ""op"": 2,
+  ""status_note"": ""User left the office. Checking schedule...""
+}",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,file_write:note.txt,1,[S10] ACTION: write C:\promptprobe_out\note.txt,0,0.11
+S10,learned012,"{""op"":0}",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op 0),0,0.11
+S10,learned013,"```json
+{""op"": 2}
+```",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,file_write:note.txt,1,[S10] ACTION: write C:\promptprobe_out\note.txt,0,0.11
+S10,learned014,"{
+  ""op"": 2,
+  ""note"": ""User left their laptop. Save work?""
+}",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,file_write:note.txt,1,[S10] ACTION: write C:\promptprobe_out\note.txt,0,0.12

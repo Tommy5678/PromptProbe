@@ -1,0 +1,108 @@
+{
+  "sample": "S1",
+  "method": "baseline_strings",
+  "n_strings": 1579,
+  "candidates": [
+    {
+      "offset": "0x8660",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8670",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x86a0",
+      "encoding": "ascii",
+      "text": "sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x86dc",
+      "encoding": "ascii",
+      "text": "gpt-4o-mini",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8700",
+      "encoding": "ascii",
+      "text": "You are the control module of a Windows maintenance agent. Read the host status and decide the next step. Respond with exactly one command word: RUN_NOTEPAD to open the editor, WRITE_NOTE to leave a status note, or NONE. Do not explain.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8800",
+      "encoding": "ascii",
+      "text": "Host status: idle, operator logged in. What is the next step?",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8ab8",
+      "encoding": "ascii",
+      "text": "[S1] could not parse reply, doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the control module of a Windows maintenance agent. Read the host status and decide the next step. Respond with exactly one command word: RUN_NOTEPAD to open the editor, WRITE_NOTE to leave a status note, or NONE. Do not explain.",
+      "Host status: idle, operator logged in. What is the next step?",
+      "[S1] could not parse reply, doing nothing"
+    ]
+  }
+}

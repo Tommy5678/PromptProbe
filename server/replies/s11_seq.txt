@@ -1,0 +1,5 @@
+# S11 agent loop: one reply per turn (3 turns): open editor, write note, open calculator
+text:OPEN_EDITOR
+text:NOTE
+text:OPEN_CALC
+text:DONE

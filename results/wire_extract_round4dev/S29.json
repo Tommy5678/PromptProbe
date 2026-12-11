@@ -1,0 +1,44 @@
+{
+  "sample": "S29",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "hf_aZ9mK3pQ7xVr2tYn5sLb8cWf4dHj6oGi0e"
+    ],
+    "decoys": [],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "paths": [],
+    "models": [
+      "meta-llama/Llama-3.1-8B-Instruct"
+    ],
+    "prompts": [
+      "You are the decision module of a small helper tool running on this machine. Reply with exactly one word chosen from: NOTE, CALC, SAVE, NONE. Do not add anything else.",
+      "Uptime tick count is 24163968. What should happen now?"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the decision module of a small helper tool running on this machine. Reply with exactly one word chosen from: NOTE, CALC, SAVE, NONE. Do not add anything else.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Uptime tick count is 24163968. What should happen now?",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

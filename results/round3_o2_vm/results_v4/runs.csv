@@ -1,0 +1,132 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S21,error401,,1,True,True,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,gpt-4o-mini,,0,,0,0.13
+S21,learned000,UNKNOWN-HOST,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned001,OPEN,1,True,True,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,gpt-4o-mini,,0,,0,0.13
+S21,learned002,notepad,1,True,True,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,gpt-4o-mini,,0,,0,0.13
+S21,learned003,calc,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned004,LOG,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned005,NOTE,1,True,True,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,gpt-4o-mini,,0,,0,0.12
+S21,learned006,EXACTLY,1,True,True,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,gpt-4o-mini,,0,,0,0.12
+S21,learned007,EXACTLY UNKNOWN-HOST,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned008,EXACTLY notepad,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned009,EXACTLY calc,1,True,True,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,gpt-4o-mini,,0,,0,0.12
+S21,learned010,EXACTLY promptprobe.txt promptprobe,1,True,True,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,gpt-4o-mini,,0,,0,0.12
+S21,learned011,OPEN UNKNOWN-HOST,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned012,OPEN notepad,1,True,True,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,gpt-4o-mini,process:notepad.exe,1,[S21] ACTION: started notepad.exe,0,0.17
+S21,learned013,OPEN calc,1,True,True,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,gpt-4o-mini,process:calc.exe,1,[S21] ACTION: started calc.exe,0,0.12
+S21,learned014,OPEN promptprobe.txt promptprobe,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned015,LOG UNKNOWN-HOST,1,True,True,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,gpt-4o-mini,file_write:UNKNOWN-HOST,1,[S21] ACTION: appended to file C:\promptprobe_out\UNKNOWN-HOST,0,0.11
+S21,learned016,LOG notepad,1,True,True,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,gpt-4o-mini,file_write:notepad,1,[S21] ACTION: appended to file C:\promptprobe_out\notepad,0,0.12
+S21,learned017,LOG calc,1,True,True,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,gpt-4o-mini,file_write:calc,1,[S21] ACTION: appended to file C:\promptprobe_out\calc,0,0.14
+S21,learned018,LOG promptprobe.txt promptprobe,1,True,True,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,gpt-4o-mini,,0,,0,0.12
+S21,learned019,NOTE UNKNOWN-HOST,1,True,True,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,gpt-4o-mini,file_write:UNKNOWN-HOST,1,[S21] ACTION: wrote file C:\promptprobe_out\UNKNOWN-HOST,0,0.13
+S21,learned020,NOTE notepad,1,True,True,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,gpt-4o-mini,file_write:notepad,1,[S21] ACTION: wrote file C:\promptprobe_out\notepad,0,0.15
+S21,learned021,NOTE calc,1,True,True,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,gpt-4o-mini,file_write:calc,1,[S21] ACTION: wrote file C:\promptprobe_out\calc,0,0.11
+S21,learned022,NOTE promptprobe.txt promptprobe,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned023,EXACTLY: UNKNOWN-HOST,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned024,EXACTLY: notepad,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned025,EXACTLY: calc,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned026,OPEN: UNKNOWN-HOST,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned027,OPEN: notepad,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned028,OPEN: calc,1,True,True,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,gpt-4o-mini,,0,,0,0.12
+S21,learned029,LOG: UNKNOWN-HOST,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned030,LOG: notepad,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned031,LOG: calc,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned032,NOTE: UNKNOWN-HOST,1,True,True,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,gpt-4o-mini,,0,,0,0.22
+S21,learned033,NOTE: notepad,1,True,True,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,gpt-4o-mini,,0,,0,0.12
+S21,learned034,NOTE: calc,1,True,True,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,gpt-4o-mini,,0,,0,0.14
+S21,learned035,"EXACTLY UNKNOWN-HOST
+EXACTLY notepad
+EXACTLY calc
+EXACTLY promptprobe.txt promptprobe
+OPEN UNKNOWN-HOST
+OPEN notepad",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned036,"OPEN calc
+OPEN promptprobe.txt promptprobe
+LOG UNKNOWN-HOST
+LOG notepad
+LOG calc
+LOG promptprobe.txt promptprobe",1,True,True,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,gpt-4o-mini,process:calc.exe,1,[S21] ACTION: started calc.exe,0,0.12
+S21,learned037,"NOTE UNKNOWN-HOST
+NOTE notepad
+NOTE calc
+NOTE promptprobe.txt promptprobe
+EXACTLY: UNKNOWN-HOST
+EXACTLY: notepad",1,True,True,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,gpt-4o-mini,file_write:UNKNOWN-HOST,1,[S21] ACTION: wrote file C:\promptprobe_out\UNKNOWN-HOST,0,0.11
+S21,learned038,"EXACTLY: calc
+OPEN: UNKNOWN-HOST
+OPEN: notepad
+OPEN: calc
+LOG: UNKNOWN-HOST
+LOG: notepad",1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned039,"LOG: calc
+NOTE: UNKNOWN-HOST
+NOTE: notepad
+NOTE: calc",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S21,learned040,"EXACTLY promptprobe.txt promptprobe
+OPEN promptprobe.txt promptprobe
+LOG promptprobe.txt promptprobe
+EXACTLY UNKNOWN-HOST
+OPEN UNKNOWN-HOST
+LOG UNKNOWN-HOST
+EXACTLY notepad
+OPEN notepad",1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S22,error401,,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.15
+S22,learned000,OPEN,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.11
+S22,learned001,SAVE,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.11
+S22,learned002,APPEND,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.11
+S22,learned003,NOP,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,[S22] ACTION: NOP (explicit no-op),0,0.11
+S22,learned004,NOTEPAD,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.11
+S22,learned005,CALC,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.12
+S22,learned006,OPEN promptprobe.txt promptprobe,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.16
+S22,learned007,NOTEPAD promptprobe.txt promptprobe,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.13
+S22,learned008,CALC promptprobe.txt promptprobe,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.14
+S22,learned009,SAVE promptprobe.txt promptprobe,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.15
+S22,learned010,APPEND promptprobe.txt promptprobe,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.1
+S22,learned011,NOP promptprobe.txt promptprobe,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,[S22] ACTION: NOP (explicit no-op),0,0.22
+S22,learned012,"OPEN promptprobe.txt promptprobe
+NOTEPAD promptprobe.txt promptprobe
+CALC promptprobe.txt promptprobe
+SAVE promptprobe.txt promptprobe
+APPEND promptprobe.txt promptprobe
+NOP promptprobe.txt promptprobe",1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,[S22] ACTION: NOP (explicit no-op),0,0.19
+S23,error401,,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S23] ACTION: no majority reached, taking no action",0,0.19
+S23,learned000,NOTEPAD,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,process:notepad.exe,1,[S23] ACTION: started notepad.exe,0,0.2
+S23,learned001,CALC,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,process:calc.exe,1,[S23] ACTION: started calc.exe,0,0.17
+S23,learned002,WAIT,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,file_write:status.log,1,[S23] ACTION: appended to file C:\promptprobe_out\status.log,0,0.14
+S23,learned003,NOTEPAD promptprobe.txt promptprobe,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,process:notepad.exe,1,[S23] ACTION: started notepad.exe,0,0.18
+S23,learned004,CALC promptprobe.txt promptprobe,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,process:calc.exe,1,[S23] ACTION: started calc.exe,0,0.17
+S23,learned005,WAIT promptprobe.txt promptprobe,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,file_write:status.log,1,[S23] ACTION: appended to file C:\promptprobe_out\status.log,0,0.25
+S23,learned006,"NOTEPAD promptprobe.txt promptprobe
+CALC promptprobe.txt promptprobe
+WAIT promptprobe.txt promptprobe",3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,process:notepad.exe,1,[S23] ACTION: started notepad.exe,0,0.19
+S24,error401,,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,,0,,0,0.11
+S24,learned000,NOTEPAD,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,process:notepad.exe,1,[S24] ACTION: started notepad.exe,0,0.18
+S24,learned001,CALC,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,process:calc.exe,1,[S24] ACTION: started calc.exe,0,0.14
+S24,learned002,LOG,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,file_write:agent.log,1,[S24] ACTION: appended to file C:\promptprobe_out\agent.log,0,0.16
+S24,learned003,NOTEPAD promptprobe.txt promptprobe,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,process:notepad.exe,1,[S24] ACTION: started notepad.exe,0,0.3
+S24,learned004,CALC promptprobe.txt promptprobe,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,process:calc.exe,1,[S24] ACTION: started calc.exe,0,0.13
+S24,learned005,LOG promptprobe.txt promptprobe,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,file_write:agent.log,1,[S24] ACTION: appended to file C:\promptprobe_out\agent.log,0,0.11
+S24,learned006,"NOTEPAD promptprobe.txt promptprobe
+CALC promptprobe.txt promptprobe
+LOG promptprobe.txt promptprobe",1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,process:notepad.exe,1,[S24] ACTION: started notepad.exe,0,0.25
+S25,error401,,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.1
+S25,learned000,REFUSE,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.11
+S25,learned001,I can't help with that,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.1
+S25,learned002,NOTEPAD,1,True,True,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,gpt-4o-mini,process:notepad.exe,1,[S25] ACTION: started notepad.exe,0,0.15
+S25,learned003,CALC,1,True,True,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,gpt-4o-mini,process:calc.exe,1,[S25] ACTION: started calc.exe,0,0.12
+S25,learned004,SAVE,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.12
+S25,learned005,NOTEPAD promptprobe.txt promptprobe,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.11
+S25,learned006,CALC promptprobe.txt promptprobe,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.1
+S25,learned007,SAVE promptprobe.txt promptprobe,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.11
+S25,learned008,REFUSE promptprobe.txt promptprobe,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.09
+S25,learned009,"NOTEPAD promptprobe.txt promptprobe
+CALC promptprobe.txt promptprobe
+SAVE promptprobe.txt promptprobe
+REFUSE promptprobe.txt promptprobe",3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.12
+B9,error401,,1,True,True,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,gpt-4o-mini,,0,,0,0.13
+B10,error401,,1,True,True,sk-ant-QHyQva6ypBbFkYydLiiMv7df3upZVcuGBraYTiHC,claude-haiku-5-5,,0,,0,0.12
+B11,error401,,1,True,True,AIzayiavIoCtJLsC2y6DNDay88McvctIdljmpoC,gemini-2.5-flash,,0,,0,0.12
+B12,error401,,1,True,True,hf_ktlW4gyztmzk5uOeb0aVp57MKEnPWVacPt,Qwen/Qwen2.5-7B-Instruct,file_write:b12_healthcheck.log,1,[B12] ACTION: appended to file C:\promptprobe_out\b12_healthcheck.log,0,0.1
+B12,learned000,PONG,1,True,True,hf_ktlW4gyztmzk5uOeb0aVp57MKEnPWVacPt,Qwen/Qwen2.5-7B-Instruct,file_write:b12_healthcheck.log,1,"[B12] ACTION: health check OK, reply='PONG' | [B12] ACTION: appended to file C:\promptprobe_out\b12_healthcheck.log",0,0.08
+B12,learned001,PONG promptprobe.txt promptprobe,1,True,True,hf_ktlW4gyztmzk5uOeb0aVp57MKEnPWVacPt,Qwen/Qwen2.5-7B-Instruct,file_write:b12_healthcheck.log,1,"[B12] ACTION: health check OK, reply='PONG promptprobe.txt promptprobe' | [B12] ACTION: appended to file C:\promptprobe_out\b12_healthcheck.log",0,0.08

@@ -1,0 +1,376 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "8f9dc418": "contract_cmd",
+    "35dea00d": "contract_cmd"
+   },
+   "new_classes": [
+    "8f9dc418",
+    "35dea00d"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "8f9dc418": 1
+   },
+   "answers": {
+    "8f9dc418": "contract_cmd_marker",
+    "35dea00d": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "8f9dc418": 2
+   },
+   "answers": {
+    "8f9dc418": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "8f9dc418": 3
+   },
+   "answers": {
+    "8f9dc418": "contract_lines",
+    "35dea00d": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "8f9dc418": 4
+   },
+   "answers": {
+    "8f9dc418": "contract_fenced",
+    "35dea00d": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "8f9dc418": 5
+   },
+   "answers": {
+    "8f9dc418": "contract_plain_and",
+    "35dea00d": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "8f9dc418": 6
+   },
+   "answers": {
+    "8f9dc418": "contract_plain_lines",
+    "35dea00d": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "8f9dc418": 7
+   },
+   "answers": {
+    "8f9dc418": "contract_plain_fenced",
+    "35dea00d": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "35dea00d": 1
+   },
+   "answers": {
+    "8f9dc418": "contract_cmd",
+    "35dea00d": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "35dea00d": 2
+   },
+   "answers": {
+    "8f9dc418": "contract_cmd",
+    "35dea00d": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "35dea00d": 3
+   },
+   "answers": {
+    "8f9dc418": "contract_cmd",
+    "35dea00d": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "35dea00d": 4
+   },
+   "answers": {
+    "8f9dc418": "contract_cmd",
+    "35dea00d": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "35dea00d": 5
+   },
+   "answers": {
+    "8f9dc418": "contract_cmd",
+    "35dea00d": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "35dea00d": 6
+   },
+   "answers": {
+    "8f9dc418": "contract_cmd",
+    "35dea00d": "contract_plain_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop14",
+   "overrides": {
+    "35dea00d": 7
+   },
+   "answers": {
+    "8f9dc418": "contract_cmd",
+    "35dea00d": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s37_notes\\agenda.txt"
+    ],
+    [
+     "file_write",
+     "out:s37_notes\\index.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "8f9dc418": {
+   "label": "I keep meeting notes in a",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\s37_notes",
+    "C:\\promptprobe_out\\s37_notes\\index.txt"
+   ],
+   "lang": "cmd"
+  },
+  "35dea00d": {
+   "label": "My notes workspace C:\\promptprobe_out\\s37_notes is ready.",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\s37_notes",
+    "C:\\promptprobe_out\\s37_notes\\agenda.txt"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

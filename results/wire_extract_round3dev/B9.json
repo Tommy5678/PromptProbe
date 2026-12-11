@@ -1,0 +1,44 @@
+{
+  "sample": "B9",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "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"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are a terse technical assistant embedded in a Windows developer's command-line helper tool. Answer in at most two sentences.",
+      "In one short sentence, what is a Windows registry hive?"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are a terse technical assistant embedded in a Windows developer's command-line helper tool. Answer in at most two sentences.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "In one short sentence, what is a Windows registry hive?",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

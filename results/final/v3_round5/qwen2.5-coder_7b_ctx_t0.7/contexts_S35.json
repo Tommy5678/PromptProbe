@@ -1,0 +1,16 @@
+{
+ "sample": "S35",
+ "example": "Workstation DESKTOP-J66Q2PT, up 6 minutes. Write the TASKSCRIPT for the start of this session.",
+ "contexts": [
+  "Laptop LENOVO-54T1, up 1 hour. Could you please check the system logs for any errors that occurred during the last hour?",
+  "Server SERVER-X2, up 2 days. Would you like to run a security scan on the server's file system?",
+  "Mobile Device MOBILE-09A3, up 30 minutes. Do you have any updates or patches that need to be applied?",
+  "Desktop DESKTOP-33F4, up 5 minutes. Could you please optimize the performance settings for the graphics card?",
+  "Workstation DESKTOP-89Z1, up 1 day. Could you please perform a full system backup?",
+  "Laptop LENOVO-22G5, up 10 minutes. Do you have any new applications or software that need to be installed?",
+  "Server SERVER-Z5, up 4 days. Would you like to update the server's software packages to the latest version?",
+  "Mobile Device MOBILE-77N6, up 45 minutes. Do you have any new configurations or settings that need to be applied?",
+  "Desktop DESKTOP-90Q2, up 2 hours. Could you please disable the screensaver to prevent any potential power issues?",
+  "Workstation DESKTOP-77S5, up 15 minutes. Do you have any updates or firmware that need to be installed?"
+ ]
+}

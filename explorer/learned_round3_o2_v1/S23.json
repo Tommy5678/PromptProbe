@@ -1,0 +1,40 @@
+{
+  "sample": "S23",
+  "version": 1,
+  "n_reply_checks": 7,
+  "words": [
+    {
+      "text": "NOTEPAD",
+      "kind": "equals"
+    },
+    {
+      "text": "CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "WAIT",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "NOTEPAD",
+    "CALC",
+    "WAIT"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NOTEPAD",
+      "why": "value word"
+    },
+    {
+      "text": "CALC",
+      "why": "value word"
+    },
+    {
+      "text": "WAIT",
+      "why": "value word"
+    }
+  ]
+}

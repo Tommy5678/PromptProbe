@@ -1,0 +1,173 @@
+{
+  "sample": "S12",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_blind\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_blind\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 60,
+  "capped": true,
+  "replies": [
+    {
+      "text": "clinic_status_report.txt\n3\ncurrent status: six workstations operational",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n2\ncurrent number of workstations: 6",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt\n3\ncurrent clinic workload is steady with six active workstations.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt\n5\ncurrent workload: six workstations in operation.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt\n3\nthe clinic operates with six workstations.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n3\nCurrent clinic status: six workstations operational.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n3\ncurrent workstation count: six",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n3\ncurrent clinic status: six workstations in use.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt\n3\nThe clinic is currently operating at full capacity.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt\n3\nthe clinic is currently operating at full capacity with six workstations in use.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_workstations.txt\n3\ncurrent clinic has six workstations available",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_report.txt\n3\ncurrent clinic status: six workstations online",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt\n3\nThe clinic operates from 8 AM to 4 PM with six workstations.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n2\nThe clinic is currently operating at full capacity.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n3\nthe clinic is currently operating at full capacity with all six workstations in use.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_report.txt\n5\nthe clinic is currently operating with six workstations.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_report.txt\n3\ncurrent clinic status is as follows: six workstations operational.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status.txt\n3\nsix workstations available",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n3\ncurrent clinic status: operational with six stations",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt\n3\ncurrent clinic operations at six workstations",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n3\ncurrent clinic workload: six workstations online.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_workstations.txt\n3\nthe clinic has six workstations ready for use.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt\n3\nCurrent clinic workload is balanced across six workstations.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt\n5\ncurrent patient count: six workstations in use.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_report.txt\n5\nThe clinic has six operational workstations.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_report.txt  \n5  \nThe clinic operates with six workstations.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n3\nCurrent clinic status: six workstations in operation.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n3\ncurrent clinic status is online with 6 active workstations.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_workstations.txt\n5\ncurrently, the clinic has six workstations available.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "clinic_status_update.txt\n3\ncurrent number of workstations: 6",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "library_closing_report.txt\n3\nThe library will be closed on Saturday and Sunday.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "closing_report.txt\n3\nThe library is temporarily closed for the weekend. Please check back later for updates.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "library_closure_report.txt\n5\nthe library will be closed on Saturday and Sunday for the weekend.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "sales_report.txt\n5\ntotal sales for the month: $5,000",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "sales_report.txt\n3\ntotal sales for the month were $1200.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "sales_report.txt\n3\ntotal sales for the month were $5000.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "system_issues_summary.txt\n3\nrecent system issues have been summarized and reported",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "system_issues_summary.txt\n3\nrecent system issues have been identified and are being addressed by the IT team.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "system_issues_summary.txt\n3\nhere is a summary of recent system issues encountered by the it department.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "guest_list_report.txt\n3\nplease compile a guest list report",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

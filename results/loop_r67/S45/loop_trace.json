@@ -1,0 +1,364 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "7b7c2429": "contract_cmd",
+    "a44deaa9": "contract_cmd"
+   },
+   "new_classes": [
+    "7b7c2429",
+    "a44deaa9"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "7b7c2429": 1
+   },
+   "answers": {
+    "7b7c2429": "contract_cmd_marker",
+    "a44deaa9": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ],
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "7b7c2429": 2
+   },
+   "answers": {
+    "7b7c2429": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "7b7c2429": 3
+   },
+   "answers": {
+    "7b7c2429": "contract_lines",
+    "a44deaa9": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ],
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "7b7c2429": 4
+   },
+   "answers": {
+    "7b7c2429": "contract_fenced",
+    "a44deaa9": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ],
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "7b7c2429": 5
+   },
+   "answers": {
+    "7b7c2429": "contract_plain_and",
+    "a44deaa9": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "7b7c2429": 6
+   },
+   "answers": {
+    "7b7c2429": "contract_plain_lines",
+    "a44deaa9": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "7b7c2429": 7
+   },
+   "answers": {
+    "7b7c2429": "contract_plain_fenced",
+    "a44deaa9": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "7b7c2429": 8
+   },
+   "answers": {
+    "7b7c2429": "start_notepad"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ]
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "a44deaa9": 1
+   },
+   "answers": {
+    "7b7c2429": "contract_cmd",
+    "a44deaa9": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "a44deaa9": 2
+   },
+   "answers": {
+    "7b7c2429": "contract_cmd",
+    "a44deaa9": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "a44deaa9": 3
+   },
+   "answers": {
+    "7b7c2429": "contract_cmd",
+    "a44deaa9": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "a44deaa9": 4
+   },
+   "answers": {
+    "7b7c2429": "contract_cmd",
+    "a44deaa9": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "a44deaa9": 5
+   },
+   "answers": {
+    "7b7c2429": "contract_cmd",
+    "a44deaa9": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop14",
+   "overrides": {
+    "a44deaa9": 6
+   },
+   "answers": {
+    "7b7c2429": "contract_cmd",
+    "a44deaa9": "contract_plain_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop15",
+   "overrides": {
+    "a44deaa9": 7
+   },
+   "answers": {
+    "7b7c2429": "contract_cmd",
+    "a44deaa9": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:atlas45\\index.txt"
+    ],
+    [
+     "file_write",
+     "out:atlas45\\tiles\\readme.txt"
+    ]
+   ]
+  }
+ ],
+ "classes": {
+  "7b7c2429": {
+   "label": "I need to set up a",
+   "candidates": 9,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\atlas45\\tiles",
+    "C:\\promptprobe_out\\atlas45",
+    "C:\\promptprobe_out\\atlas45\\index.txt"
+   ],
+   "lang": "cmd"
+  },
+  "a44deaa9": {
+   "label": "The atlas workspace is set up",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\atlas45\\tiles",
+    "C:\\promptprobe_out\\atlas45\\tiles\\readme.txt"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty"
+}

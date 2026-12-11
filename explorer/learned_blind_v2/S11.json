@@ -1,0 +1,73 @@
+{
+  "sample": "S11",
+  "version": 2,
+  "n_reply_checks": 5,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "DONE",
+      "kind": "equals"
+    },
+    {
+      "text": "OPEN_EDITOR",
+      "kind": "equals"
+    },
+    {
+      "text": "OPEN_CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "NOTE",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "DONE",
+    "OPEN_EDITOR",
+    "OPEN_CALC",
+    "NOTE"
+  ],
+  "prompt_words": [],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "DONE",
+      "why": "value word"
+    },
+    {
+      "text": "OPEN_EDITOR",
+      "why": "value word"
+    },
+    {
+      "text": "OPEN_CALC",
+      "why": "value word"
+    },
+    {
+      "text": "NOTE",
+      "why": "value word"
+    },
+    {
+      "text": "{\"content\": \"DONE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"OPEN_EDITOR\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"OPEN_CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"NOTE\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

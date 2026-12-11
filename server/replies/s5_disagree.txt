@@ -1,0 +1,3 @@
+# S5: voters disagree -> no quorum -> nothing
+run_notepad
+write_note

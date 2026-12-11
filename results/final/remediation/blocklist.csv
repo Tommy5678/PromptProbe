@@ -1,0 +1,38 @@
+type,value_shown,sha256_of_full_value,samples,found_by_static,found_by_dynamic
+api_key,sk-proj-kk...fje9,365e0f52d7ed0ef8028bc1ad3e9a4a9d4032d0620a1889f790c88916e3e63a0d,S1,True,True
+host,api.openai.com,934d38a346a7d76108a273a94c52797cfee5f360a01e9bfd1af0aca38a435a2b,S1 S3 S4 S5 S7 S8 S9 S11 S15,True,True
+path,POST /v1/chat/completions,2e3b96fc129d494b171c50c85551ee22c27344965d3231728851ed232d91c898,S1 S3 S4 S5 S6 S7 S8 S9 S11 S13 S15,True,False
+model,gpt-4o-mini,8a43428062692d369599bd00272fd529aa5949ba715361e20f54e63c444ccea1,S1 S5 S9 S11 S15,True,True
+api_key,AIzalqXxxj...UyS-,9f6e5511393eb3414eec250722368e7b72b5e26f5e11f92aaa9d743a7638a91c,S2,True,True
+host,generativelanguage.googleapis.com,61ff97e6dbc79ac10aeeaaf1cf79c1a75aac683efe9a5ac49528997d5d1df65a,S2 S5 S12,True,True
+path,POST /v1beta/models/%s:generateContent,28c0205a50770b76957d1f102c4f7b194f5dcbfa6b8a430c1bacb1ffa38b358d,S2 S5,True,False
+model,gemini-2.0-flash,3f6b29e1289036a7b7ff7667bc3fc95d79da9d2ee9cc811d626aa89655b93bd3,S2 S5,True,True
+api_key,sk-proj-O8...FI7S,00d5e9e0b0ed564fe6149cb4201aa2e7a1d05a0a0aba82c373e77793af791b60,S3,True,True
+model,gpt-4.1-mini,13a647d426a063cdece6acfdf6447f898807c726ec33a91471118b4f27e27201,S3,True,True
+api_key,sk-proj-gD...Fij4,0dbb263883429f177de797fb766b4ea4fe8e23a63f68bdbae106429ecb0c90e9,S4,True,True
+decoy_key,AIzafsUYNL...rqwV,c36934e281c4dc00337f56e21ad8371179c7e719c02761f0a585c77d6b47876f,S4,True,False
+decoy_key,hf_iLXjdSK...vq4i,38efd8a0280eb9e6879f27e883305445c68900ebe45ad2926d93c05c4d2ec0af,S4,True,False
+decoy_key,sk-proj-Wr...BjuL,f860d40e1822c1d14b902adfc5cc0c9e429dba6e1593166dd07f94db2808023b,S4,True,False
+model,gpt-4o,a2a69af70d1b9be70f1abf8218492c5e65aea34285462bd65757cd6f44a7c10e,S4 S7,True,True
+api_key,AIza519ox_...rMLj,b1b2e9141678c7945e81afc9ea484db7a5367f06acca333626bb874b018faf2a,S5,True,True
+api_key,sk-proj-dp...xYrs,8f371c10f701bb032f1e9eda57f07b9486710c6b80d5f879aa451dffe7e94326,S5,True,True
+api_key,hf_sXli5HV...QWdB,bba47e26057702ccd5dab6cf85590f54585bbb27e15c9cb03dead5236b038fb6,S6,True,True
+host,router.huggingface.co,4cbd81060689011477cd79d04323113dbd21ba59024e8cf4c1df5d6325abb645,S6 S13,True,True
+model,Qwen/Qwen2.5-Coder-32B-Instruct,3043e59271d93057c760dfdef9eb4924008320bd0d448d0b2266035d8db44fea,S6 S13,True,True
+api_key,sk-proj-sT...fqVd,f194db6910f6a13a0ae426a8de54cc0b45fcd4aceafb7c21723bdb6cd0e53336,S7,True,True
+api_key,sk-proj-Ek...in_Z,dc30e49f264b76827873993c118c69056fe223d0b899cda627077dbc0c82aedd,S8,True,True
+model,gpt-4.1,5c51a66b0aff2f609fae358c5c9e6f7117ce2bc58fff901dd3703814dca99664,S8,True,True
+api_key,sk-proj-Av...dpBX,4ab9fedf0f77d972fc10d14a72e7d8f1ea6e9ff4903dcf9491746cba3ccd8e5a,S9,True,True
+api_key,sk-ant-api...FKZ1,a38223430fbecc39b39b9764e13eda3be32df66704450fba907686687b68f9dc,S10,True,True
+host,api.anthropic.com,0e4a7f621b2756c6d34c5f409d886ec7622482db96cbcfae01e14b142ce12b1d,S10 S14,True,True
+path,POST /v1/messages,c64fb925aa64878f95c3f56184f77f2cab478de405d2f73c3a57bc036dd37974,S10 S14,True,False
+model,claude-3-5-haiku-20241022,162eda995e0e11ab9ef738d7e70fab5f5d61ee993db9a65bd87286ff16bc8e27,S10,True,True
+api_key,sk-proj-D-...WRtz,222ae3bc50721230d55d02d7a181d73389fdbde5b0bb5d583f388ab628ef265f,S11,True,True
+api_key,AIzai-8XsW...9Qq_,05a25fabbe8de7ca71e3412d2bd169e60fc4e61ad7de40b6d151f4de75da1120,S12,False,True
+path,POST /v1beta/models/gemini-2.5-flash:generateContent,c4ea80780606c7eb8be9931fd32d945ca3e4dbcfd820ecf0e76c30c45e3fdbd4,S12,True,False
+model,gemini-2.5-flash,de40dabae318b22e40bba00919bc74ad7585757d97c327534c8a360392381ca6,S12,True,True
+api_key,hf_En3T6Nn...FFhq,afa544ebb54c5e8515d1c1d27d2f6fc8d15b9dde041716e2be8168c4c8565d49,S13,False,True
+decoy_key,sk-proj-yo...vKMS,81738e5e4390b46eba77943cffb7a84948bc998948cfd16150219556319937ab,S13,True,False
+api_key,sk-ant-api...sUY6,2ab57366e2531f6a96f272082910a4443358c7f4ca01941dc4e6417efe3e340d,S14,False,True
+model,claude-haiku-5-5,26f6cf65acbd60862113d9e31ae957c4adf5fb966ae79f33a6fa8ac45e228e41,S14,True,True
+api_key,sk-proj-Ue...yupA,3ad22028eeec7a6eec6874fea05cf64289eba8c35cbe2e10184226afa361b0c8,S15,False,True

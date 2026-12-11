@@ -1,0 +1,17 @@
+{
+  "sample": "S21",
+  "version": 5,
+  "kind": "echo",
+  "labels": [
+    "computer_name"
+  ],
+  "digits": [],
+  "n_prompt_texts": 4,
+  "replies": [
+    {
+      "text": "computer_name=([A-Za-z0-9_\\-]+)||\\g<1>",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'computer_name=%s' from the prompt"
+    }
+  ]
+}

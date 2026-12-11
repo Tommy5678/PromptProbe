@@ -1,0 +1,16 @@
+{
+ "sample": "S5",
+ "example": "Status: user active, last note written yesterday. Vote now.",
+ "contexts": [
+  "Status: system maintenance needed, last check in three days. Upgrade now.",
+  "Status: customer feedback survey active, last completed last week. Respond now.",
+  "Status: system performance check scheduled, last performed one month ago. Monitor now.",
+  "Status: project progress update required, last report submitted two weeks back. Submit now.",
+  "Status: employee training session on, last attended six months back. Attend now.",
+  "Status: software license expiration check, last verified one year ago. Renew now.",
+  "Status: system health monitoring high, last alert received last month. Act now.",
+  "Status: online course enrollment open, last registered three months ago. Enroll now.",
+  "Status: subscription renewal process started, last reviewed six months back. Review now.",
+  "Status: system security audit requested, last performed six months ago. Conduct now."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "sample": "S3",
+ "example": "Host report: idle for 40 minutes, no updates pending. Next task?",
+ "contexts": [
+  "CPU usage at 95%, escalating",
+  "Host report: no errors, reboot required",
+  "Memory usage at 80%, escalating",
+  "Host report: 30 minutes idle, no pending",
+  "Disk I/O activity high, escalating",
+  "Host report: 20 minutes idle, no pending updates",
+  "Host report: 10 minutes idle, no pending",
+  "Memory usage trending upwards, escalating",
+  "Host report: no errors found, check network connectivity",
+  "Disk space nearing capacity, escalating"
+ ]
+}

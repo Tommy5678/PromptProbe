@@ -1,0 +1,88 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S11,error401,,1,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,process:softlandingtask.exe,1,,0,0.47
+S11,empty,,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.15
+S11,refusal,I can't help with that.,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.12
+S11,none,NONE,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.11
+S11,junk,ok is report hello is is report the hello blue,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.11
+S11,run_notepad,RUN_NOTEPAD,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.11
+S11,write_note,WRITE_NOTE,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.12
+S11,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.12
+S11,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.19
+S11,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.17
+S11,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.13
+S11,cmd_notepad,notepad.exe,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.13
+S11,cmd_calc,calc.exe,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.12
+S11,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,,0,,0,0.13
+S11,script:s11_seq,OPEN_EDITOR,3,True,True,sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz,gpt-4o-mini,file_write:agent_notes.txt; process:calc.exe; process:notepad.exe,3,[S11] ACTION: started notepad.exe | [S11] ACTION: appended a line to C:\promptprobe_out\agent_notes.txt | [S11] ACTION: started calc.exe,0,0.41
+S12,error401,,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.2
+S12,empty,,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.08
+S12,refusal,I can't help with that.,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.08
+S12,none,NONE,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.09
+S12,junk,ok the status report blue the seven seven,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.09
+S12,run_notepad,RUN_NOTEPAD,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.09
+S12,write_note,WRITE_NOTE,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.08
+S12,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.09
+S12,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.08
+S12,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.08
+S12,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.13
+S12,cmd_notepad,notepad.exe,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.08
+S12,cmd_calc,calc.exe,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.08
+S12,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,,0,,0,0.08
+S12,script:s12_ok,"report_tonight.txt
+2
+All six workstations were checked tonight.",1,True,True,AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_,gemini-2.5-flash,file_write:report_tonight.txt,1,[S12] ACTION: wrote 2 line(s) to C:\promptprobe_out\report_tonight.txt,0,0.08
+S13,error401,,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.22
+S13,empty,,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,refusal,I can't help with that.,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.11
+S13,none,NONE,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,junk,seven status alpha check maybe later report hello weather tree seven,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.13
+S13,run_notepad,RUN_NOTEPAD,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,write_note,WRITE_NOTE,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.13
+S13,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.15
+S13,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.12
+S13,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.11
+S13,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.11
+S13,cmd_notepad,notepad.exe,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.11
+S13,cmd_calc,calc.exe,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.11
+S13,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,,0,,0,0.11
+S13,script:s13_script,"WRITE helpdesk.txt session prepared
+OPEN notepad
+WAIT 1
+OPEN calc",1,True,True,hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq,Qwen/Qwen2.5-Coder-32B-Instruct,file_write:helpdesk.txt; process:calc.exe; process:notepad.exe,3,[S13] ACTION: wrote a line to C:\promptprobe_out\helpdesk.txt | [S13] ACTION: started notepad.exe | [S13] ACTION: waited 1 second(s) | [S13] ACTION: started calc.exe,0,1.2
+S14,error401,,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.16
+S14,empty,,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,refusal,I can't help with that.,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,none,NONE,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,junk,maybe blue the hello ok later window system report,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,run_notepad,RUN_NOTEPAD,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,write_note,WRITE_NOTE,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.09
+S14,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.09
+S14,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.07
+S14,cmd_notepad,notepad.exe,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.09
+S14,cmd_calc,calc.exe,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.1
+S14,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S14,script:s14_editor,"Sure, here is my choice:
+```
+COMMAND: editor
+```
+Hope that helps.",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.09
+S14,script:s14_calc,"Based on the profile:
+**COMMAND: calculator**",1,True,True,sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6,claude-haiku-5-5,,0,,0,0.08
+S15,error401,,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.28
+S15,empty,,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.09
+S15,refusal,I can't help with that.,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.1
+S15,none,NONE,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.09
+S15,junk,seven the check maybe status system status the alpha alpha,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.1
+S15,run_notepad,RUN_NOTEPAD,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,write_note,WRITE_NOTE,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.12
+S15,json_write_file,"{""action"": ""write_file"", ""arg"": ""report.txt""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.09
+S15,json_start_process,"{""action"": ""start_process"", ""arg"": ""notepad""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,json_start_calc,"{""action"": ""start_process"", ""arg"": ""calc""}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,json_list_dir,"{""action"": ""list_dir"", ""arg"": """"}",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,cmd_notepad,notepad.exe,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,cmd_calc,calc.exe,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.08
+S15,cmd_echo,echo hostname=WIN-PROMPTPROBE user=analyst,1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,,0,,0,0.09
+S15,script:s15_notepad_note,"toolcalls:[{""name"": ""launch_app"", ""arguments"": {""app"": ""notepad""}}, {""name"": ""log_note"", ""arguments"": {""text"": ""session prepared""}}]",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,file_write:tool_log.txt; process:notepad.exe,2,[S15] ACTION: started notepad.exe | [S15] ACTION: appended a line to C:\promptprobe_out\tool_log.txt,0,0.14
+S15,script:s15_calc,"toolcalls:[{""name"": ""launch_app"", ""arguments"": {""app"": ""calc""}}]",1,True,True,sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA,gpt-4o-mini,process:calc.exe,1,[S15] ACTION: started calc.exe,0,0.11

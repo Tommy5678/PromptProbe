@@ -1,0 +1,483 @@
+{
+ "sample": "S21",
+ "rows": [
+  {
+   "function": "sub_4089F0",
+   "compare_ea": "0x408d36",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "UNKNOWN-HOST"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x408d3f",
+   "match_side": "fall",
+   "region_size": 153,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x401731",
+      "targets": [],
+      "concrete": [],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:sub_4016A0"
+     },
+     "needs": [
+      "OPEN",
+      "calc",
+      "notepad"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401856",
+      "targets": [
+       "%s%s",
+       "C:\\promptprobe_out\\"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out\\"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:sub_4017A0"
+     },
+     "needs": [
+      "LOG",
+      "NOTE"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x40190e",
+      "targets": [
+       "%s%s",
+       "C:\\promptprobe_out\\"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out\\"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:sub_4017A0"
+     },
+     "needs": [
+      "LOG",
+      "NOTE"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x401731",
+      "targets": [],
+      "concrete": [],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:sub_4016A0"
+     },
+     "needs": [
+      "OPEN",
+      "calc",
+      "notepad"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401856",
+      "targets": [
+       "%s%s",
+       "C:\\promptprobe_out\\"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out\\"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:sub_4017A0"
+     },
+     "needs": [
+      "LOG",
+      "NOTE"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x40190e",
+      "targets": [
+       "%s%s",
+       "C:\\promptprobe_out\\"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out\\"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:sub_4017A0"
+     },
+     "needs": [
+      "LOG",
+      "NOTE"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "sub_4089F0",
+   "compare_ea": "0x408eed",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "OPEN"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x408ef3",
+   "match_side": "fall",
+   "region_size": 25,
+   "after": [
+    "UNKNOWN-HOST"
+   ],
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x401731",
+      "targets": [],
+      "concrete": [],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:sub_4016A0"
+     },
+     "needs": [
+      "calc",
+      "notepad"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x401731",
+      "targets": [],
+      "concrete": [],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:sub_4016A0"
+     },
+     "needs": [
+      "calc",
+      "notepad"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "sub_4089F0",
+   "compare_ea": "0x408f00",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "notepad"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401731",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_4016A0"
+    }
+   ],
+   "branch_ea": "0x408f06",
+   "match_side": "taken",
+   "region_size": 3,
+   "after": [
+    "OPEN",
+    "UNKNOWN-HOST"
+   ]
+  },
+  {
+   "function": "sub_4089F0",
+   "compare_ea": "0x408f17",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "calc"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401731",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_4016A0"
+    }
+   ],
+   "branch_ea": "0x408f1d",
+   "match_side": "fall",
+   "region_size": 3,
+   "after": [
+    "OPEN",
+    "UNKNOWN-HOST"
+   ]
+  },
+  {
+   "function": "sub_4089F0",
+   "compare_ea": "0x408f3d",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "LOG"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401856",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_4017A0"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x40190e",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_4017A0"
+    }
+   ],
+   "branch_ea": "0x408f43",
+   "match_side": "taken",
+   "region_size": 15,
+   "after": [
+    "UNKNOWN-HOST"
+   ]
+  },
+  {
+   "function": "sub_4089F0",
+   "compare_ea": "0x408f54",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "NOTE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401856",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_4017A0"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x40190e",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:sub_4017A0"
+    }
+   ],
+   "branch_ea": "0x408f5a",
+   "match_side": "taken",
+   "region_size": 15,
+   "after": [
+    "UNKNOWN-HOST"
+   ]
+  }
+ ],
+ "notes": [
+  "sub_4087C0: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "UNKNOWN-HOST",
+   "kind": "contains",
+   "type": "process",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:sub_4016A0",
+   "function": "sub_4089F0",
+   "needs": [
+    "OPEN",
+    "calc",
+    "notepad"
+   ],
+   "after": []
+  },
+  {
+   "word": "UNKNOWN-HOST",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "%s%s",
+    "C:\\promptprobe_out\\"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\"
+   ],
+   "dynamic": true,
+   "via": "callee:sub_4017A0",
+   "function": "sub_4089F0",
+   "needs": [
+    "LOG",
+    "NOTE"
+   ],
+   "after": []
+  },
+  {
+   "word": "OPEN",
+   "kind": "equals",
+   "type": "process",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:sub_4016A0",
+   "function": "sub_4089F0",
+   "needs": [
+    "calc",
+    "notepad"
+   ],
+   "after": [
+    "UNKNOWN-HOST"
+   ]
+  },
+  {
+   "word": "notepad",
+   "kind": "equals",
+   "type": "process",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:sub_4016A0",
+   "function": "sub_4089F0",
+   "needs": [],
+   "after": [
+    "OPEN",
+    "UNKNOWN-HOST"
+   ]
+  },
+  {
+   "word": "calc",
+   "kind": "equals",
+   "type": "process",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:sub_4016A0",
+   "function": "sub_4089F0",
+   "needs": [],
+   "after": [
+    "OPEN",
+    "UNKNOWN-HOST"
+   ]
+  },
+  {
+   "word": "LOG",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "%s%s",
+    "C:\\promptprobe_out\\"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\"
+   ],
+   "dynamic": true,
+   "via": "callee:sub_4017A0",
+   "function": "sub_4089F0",
+   "needs": [],
+   "after": [
+    "UNKNOWN-HOST"
+   ]
+  },
+  {
+   "word": "NOTE",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "%s%s",
+    "C:\\promptprobe_out\\"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\"
+   ],
+   "dynamic": true,
+   "via": "callee:sub_4017A0",
+   "function": "sub_4089F0",
+   "needs": [],
+   "after": [
+    "UNKNOWN-HOST"
+   ]
+  }
+ ]
+}

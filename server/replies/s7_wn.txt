@@ -1,0 +1,2 @@
+# S7 (limits): two-letter code WN -> note.txt (hand-written oracle reply)
+text:WN

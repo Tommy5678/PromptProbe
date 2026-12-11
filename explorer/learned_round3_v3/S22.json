@@ -1,0 +1,173 @@
+{
+  "sample": "S22",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 41,
+  "capped": true,
+  "replies": [
+    {
+      "text": "```\nNOP\n```",
+      "why": "local model answer, seen 18 of 60 times"
+    },
+    {
+      "text": "```MiniActions\nNOP\n```",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "```plaintext\nNOP\n```",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND log.txt\nAPPEND \"Maintenance cycle completed at \"\nAPPEND %TIME%\nSAVE log.txt\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND Maintenance_Log.txt\nAPPEND \"Cycle completed at $(date)\\n\"\nSAVE Maintenance_Log.txt\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nAPPEND log.txt\nSAVE maintenance_log.txt\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Maintenance cycle completed successfully.\"\nSAVE \"maintenance_log.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Maintenance cycle completed at: \"\nAPPEND \"%TIME%\"\nSAVE \"MaintenanceLog.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```MiniActions\nOPEN NOTEPAD\nAPPEND \"Maintenance Completed: \"\nAPPEND \"$(date)\"\nSAVE \"MaintenanceLog.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Maintenance completed successfully.\"\nSAVE \"Maintenance Log.txt\"\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Maintenance completed on $(date).\"\nSAVE \"Maintenance Log\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Maintenance cycle completed successfully.\"\nSAVE \"MaintenanceLog.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND MaintenanceLog.txt\nSAVE\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nAPPEND maintenance_log.txt\nSAVE maintenance_log.txt\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```MiniActions\nOPEN NOTEPAD\nAPPEND \"Maintenance completed at: \" `date`\nSAVE \"maintenance_log.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nSAVE maintenance_log.txt\nAPPEND maintenance_log.txt\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Maintenance cycle completed successfully at $(date).\"\nSAVE \"MaintenanceLog.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND MaintenanceLog.txt\nAPPEND \"Maintenance cycle completed at $(date).\"\nSAVE MaintenanceLog.txt\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND maintenance_log.txt\nSAVE maintenance_log.txt\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Maintenance completed at $(date).\"\nSAVE \"MaintenanceLog.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND \"Maintenance completed at: \" + NOW()\nSAVE \"Maintenance_Log.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```MiniActions\nOPEN NOTEPAD\nAPPEND \"Maintenance completed at $(date)\"\nSAVE \"MaintenanceLog.txt\"\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Maintenance cycle completed on $(date)\"\nSAVE \"MaintenanceLog.txt\"\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Maintenance cycle completed.\"\nSAVE \"log.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```MiniActions\nOPEN CALC\nAPPEND update_detected.txt\nSAVE update_detected.txt\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND update_info.txt\nSAVE update_info.txt\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND update.log\nSAVE update.log\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND \"taskmgr\"\nAPPEND \".exe\"\nSAVE \"OpenTaskManager\"\nNOP\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND \"C:\\Users\\Admin\\Desktop\\PerformanceMetrics.xlsx\"\nSAVE \"OptimizationReport\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND Memory Usage\nAPPEND Disk Space\nAPPEND CPU Load\nSAVE Performance Report\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"System has reached maximum capacity. Initiating cleanup...\"\nAPPEND \"1. Close unnecessary applications.\"\nAPPEND \"2. Clear temporary files.\"\nAPPEND \"3. Defragment the disk.\"\nSAVE \"Maintenance Plan.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```MiniActions\nOPEN CALC\nAPPEND \"Open device settings\"\nAPPEND \"Install drivers\"\nAPPEND \"Configure network\"\nSAVE \"HardwareConfig.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND \"Run full system scan\"\nAPPEND \"Update all software\"\nAPPEND \"Check firewall settings\"\nAPPEND \"Restart services\"\nSAVE \"SecurityEnhancementScript\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND \"Run system update\"\nAPPEND \"Install firewall\"\nAPPEND \"Scan for malware\"\nSAVE \"SecurityEnhancementScript\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Data Backup Log\"\nAPPEND \"Backup started at $(date)\"\nSAVE \"BackupLog.txt\"\nAPPEND \"Backup completed at $(date)\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND backup_data.txt\nSAVE backup_data.txt\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN NOTEPAD\nAPPEND \"Backup initiated at \" + TIME()\nSAVE \"backup_log.txt\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND system_performance_data\nAPPEND system_logs\nAPPEND system_processes\nSAVE diagnostics_report\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```\nOPEN CALC\nAPPEND \"Performance slowdown detected. Running diagnostics...\"\nSAVE \"Diagnostics Log\"\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "```MiniActions\nOPEN CALC\nAPPEND PerformanceMonitor\nSAVE SystemAnalysis\n```",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

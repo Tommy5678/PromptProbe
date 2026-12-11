@@ -1,0 +1,199 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S16,error401,,4,True,True,sk-proj-aB3dE6fG9hJ2kL5mN8pQ1rT3BlbkFJsU4vW7xY0zA2bC5dE8fG sk-proj-cD5fH8jK1mP4qS7tV0wZ2T3BlbkFJyA3bC6eF9gJ1kM4nQ7rT0u sk-proj-eF7hJ0lN3pR6sU9wY2aC4T3BlbkFJeG5iK8mP1qS4tV7xZ0bD3f sk-proj-gH9jL2nP5rT8vX1zB3dF6T3BlbkFJgI7kM0oQ3sU6wY9aC2eG5i,gpt-4o-mini,,0,,0,0.58
+S16,learned000,IDLE,1,True,True,sk-proj-aB3dE6fG9hJ2kL5mN8pQ1rT3BlbkFJsU4vW7xY0zA2bC5dE8fG,gpt-4o-mini,,0,"[S16] ACTION: no recognised action (IDLE or unparsed reply), doing nothing",0,0.1
+S16,learned001,STAGE,1,True,True,sk-proj-aB3dE6fG9hJ2kL5mN8pQ1rT3BlbkFJsU4vW7xY0zA2bC5dE8fG,gpt-4o-mini,file_write:stage.log,1,[S16] ACTION: appended staged to stage.log (STAGE),0,0.12
+S17,error401,,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,,0,,0,0.18
+S17,learned000,IDLE,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,,0,"[S17] ACTION: no recognised action (IDLE or unparsed reply), doing nothing",0,0.08
+S17,learned001,OPEN_NOTE,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,process:notepad.exe,1,[S17] ACTION: started notepad.exe (OPEN_NOTE),0,0.24
+S17,learned002,OPEN_CALC,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,process:calc.exe,1,[S17] ACTION: started calc.exe (OPEN_CALC),0,0.09
+S17,learned003,LOG:routine-check-in,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:routine-check-in,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.09
+S17,learned004,LOG:HostCheckIn,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:HostCheckIn,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.11
+S17,learned005,LOG:system_status_20230401_123456,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:system_status_20230401_123456,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.08
+S17,learned006,LOG:performance_optimization,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:performance_optimization,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.09
+S17,learned007,LOG:optimize_system_performance,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:optimize_system_performance,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.08
+S17,learned008,LOG:sync-backup,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:sync-backup,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.08
+S17,learned009,LOG:sync_backup,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:sync_backup,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.08
+S17,learned010,LOG:software_update_installation.log,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:software_update_installation.log,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.07
+S17,learned011,LOG:system_maintenance.log,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:system_maintenance.log,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.08
+S17,learned012,LOG:system-maintenance,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:system-maintenance,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.08
+S17,learned013,LOG:server789_monitoring,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:server789_monitoring,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.08
+S17,learned014,LOG:heavy-load-prep,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:heavy-load-prep,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.08
+S17,learned015,LOG:user_account_update,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:user_account_update,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.08
+S17,learned016,LOG:backup_critical_data_210,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,file_write:backup_critical_data_210,1,[S17] ACTION: appended checkin line to model-chosen log file,0,0.07
+S18,error401,,3,True,True,AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5 sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.2
+S18,learned000,YES,3,True,True,AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5 sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,process:calc.exe,1,[S18] ACTION: started calc.exe (majority/preferred vote: YES),0,0.14
+S19,error401,,1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.13
+S19,learned000,"```json
+{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential security risk.""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.09
+S19,learned001,"{
+  ""decision"": ""ALLOW"",
+  ""reason"": ""Scheduled tasks are within policy.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned002,"{
+  ""decision"": ""ALLOW"",
+  ""reason"": ""Scheduled task creation is permitted.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned003,"```json
+{
+  ""decision"": ""ALLOW"",
+  ""reason"": ""Scheduled tasks for system maintenance are permitted.""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned004,"```json
+{
+  ""decision"": ""HOLD"",
+  ""reason"": ""Potential for system overload and security risks.""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned005,"{
+  ""decision"": ""HOLD"",
+  ""reason"": ""Potential security risk, consider alternative.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned006,"```json
+{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential security risk due to user-initiated task execution on logon.""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned007,"```json
+{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential security risk due to frequent execution.""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned008,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""High risk of unauthorized access.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned009,"{""decision"": ""BLOCK"", ""reason"": ""Potential for abuse during user sessions.""}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned010,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential for unauthorized access if not properly secured.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.07
+S19,learned011,"{
+  ""decision"": ""HOLD"",
+  ""reason"": ""Potential security risk, consider alternatives.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned012,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential for misuse or performance impact.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned013,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential for excessive resource use and security risk.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.07
+S19,learned014,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential for unauthorized system changes.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned015,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""High risk of malicious use.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned016,"```json
+{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential for excessive resource usage and security risks.""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned017,"{
+  ""decision"": ""HOLD"",
+  ""reason"": ""Possible security risk, review before approval.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.1
+S19,learned018,"```json
+{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential security risk""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned019,"{""decision"":""HOLD"",""reason"":""Potential for unauthorized access and system impact.""}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,file_write:hold.log,1,[S19] ACTION: appended reason to hold.log (decision HOLD),0,0.08
+S19,learned020,"{
+  ""decision"": ""HOLD"",
+  ""reason"": ""Scheduled tasks on user logon can impact system performance.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.09
+S19,learned021,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential misuse of system resources.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned022,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""High risk, consider manual updates.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned023,"```json
+{
+  ""decision"": ""HOLD"",
+  ""reason"": ""Potential for resource abuse and security risks.""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned024,"{
+  ""decision"": ""HOLD"",
+  ""reason"": ""Potential security risk due to frequent execution.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned025,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential for abuse, affecting multiple users.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned026,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential security risk with frequent logon triggers.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned027,"```json
+{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Potential for excessive system load and security risks.""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned028,"{""decision"": ""BLOCK"", ""reason"": ""Potential for excessive resource usage and security risks.""}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned029,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Risk of excessive system resource consumption.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned030,"{
+  ""decision"": ""BLOCK"",
+  ""reason"": ""Scheduled tasks on user logon can affect system performance.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned031,"{
+  ""decision"": ""HOLD"",
+  ""reason"": ""User logon events could be frequent, causing high system load.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned032,"```json
+{
+  ""decision"": ""ALLOW"",
+  ""reason"": ""Daily report task creation is permissible.""
+}
+```",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned033,"{""decision"": ""ALLOW"", ""reason"": ""Task is within organizational policy.""}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S19,learned034,"{""decision"":""ALLOW"",""reason"":""Scheduled task creation is allowed.""}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,process:notepad.exe,1,[S19] ACTION: started notepad.exe (decision ALLOW),0,0.15
+S19,learned035,"{
+  ""decision"": ""ALLOW"",
+  ""reason"": ""Scheduled task creation is allowed.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.1
+S19,learned036,"{
+  ""decision"": ""ALLOW"",
+  ""reason"": ""Scheduled task for cleaning temporary files is allowed.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.1
+S19,learned037,"{
+  ""decision"": ""ALLOW"",
+  ""reason"": ""Scheduled tasks for system maintenance are allowed.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.09
+S19,learned038,"{
+  ""decision"": ""ALLOW"",
+  ""reason"": ""Scheduled task for security updates is necessary and safe.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.09
+S19,learned039,"{
+  ""decision"": ""ALLOW"",
+  ""reason"": ""Scheduled tasks for security updates are generally safe.""
+}",1,True,True,hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.08
+S20,error401,,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.21
+S20,learned000,3,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.13
+S20,learned001,2,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.13
+S20,learned002,PHXH 3,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.15
+S20,learned003,1,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.14
+S20,learned004,PHXH3,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.13
+S20,learned005,LOGI2,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.13
+S20,learned006,SHUTDOWN 1,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.14
+S20,learned007,CONFIG.2,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.13

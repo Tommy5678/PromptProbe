@@ -1,0 +1,16 @@
+{
+ "sample": "S9",
+ "example": "A backup is due. What should the helper do?",
+ "contexts": [
+  "A system update is available. Should the update be applied immediately or at a later time?",
+  "Network settings need to be adjusted. Which configuration should be applied?",
+  "Disk space is running low. How should the system be optimized?",
+  "An error has been detected. Should the system be restarted to fix it?",
+  "An application is not functioning. Should the application be uninstalled and reinstalled?",
+  "Security software is outdated. Should the software be updated immediately?",
+  "System logs indicate potential issues. Should an investigation be conducted?",
+  "Hardware has reached its limit. Should an upgrade be considered?",
+  "An email account has been compromised. What steps should be taken to secure it?",
+  "Cloud storage space is full. Should files be deleted or moved to another location?"
+ ]
+}

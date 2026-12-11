@@ -1,0 +1,17 @@
+{
+  "sample": "S26",
+  "version": 5,
+  "kind": "echo",
+  "labels": [
+    "name"
+  ],
+  "digits": [],
+  "n_prompt_texts": 2,
+  "replies": [
+    {
+      "text": "name=([A-Za-z0-9_\\-]+)||\\g<1>",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'name=%s' from the prompt"
+    }
+  ]
+}

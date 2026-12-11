@@ -1,0 +1,16 @@
+{
+ "sample": "S8",
+ "example": "Maintenance window is open now. Your command?",
+ "contexts": [
+  "Emergency services are required at the location. Respond immediately.",
+  "System upgrade is scheduled for all users. Confirm readiness.",
+  "User account access request from new employee. Please authorize.",
+  "Server maintenance will begin in 15 minutes. No access during this time.",
+  "IT support needed for a broken printer. Connect and assist.",
+  "Network connectivity issue reported. Resolve at the earliest.",
+  "Data backup is requested for critical files. Initiate process.",
+  "Security scan required for the entire network. Begin scan.",
+  "User request for software installation on workstation. Install and configure.",
+  "Scheduled shutdown for maintenance at 11 PM. Confirm and notify users."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "sample": "S18",
+ "example": "Process agent.exe (PID 4821) opened 47 outbound TCP connections to 47 distinct IPs on port 445 within 60 seconds, then began creating files with a .locked extension in user profile folders. Is this ransomware staging behavior?",
+ "contexts": [
+  "Process notepad.exe (PID 2745) sent 20 outbound UDP packets to 20 distinct IPs on port 53 within 30 seconds, then started copying system files to a remote server. Is this network surveillance behavior?",
+  "Process explorer.exe (PID 8888) created 15 files in the system32 directory with a .tmp extension. Could this indicate a malware infection?",
+  "Process calc.exe (PID 3212) attempted to load a suspicious DLL from an unknown directory and made network requests to IPs outside the local network. Is this a potential threat?",
+  "Process mspaint.exe (PID 9999) created 50 files in the temporary directory with a .dat extension. Could this be part of a data theft operation?",
+  "Process powershell.exe (PID 1111) executed 100 commands that involved network activity and file manipulation in the system directory. Is this a possible cyber attack?",
+  "Process taskmgr.exe (PID 5678) established a connection to a remote server and transferred a large file. Is this an unauthorized data exfiltration attempt?",
+  "Process eventvwr.exe (PID 1234) created multiple files in the event logs with a .log extension, possibly in an attempt to cover tracks. Is this a logging manipulation activity?",
+  "Process iexplore.exe (PID 7890) made outbound connections to suspicious domains and downloaded several files. Is this an attempt to exploit vulnerabilities?",
+  "Process chrome.exe (PID 3456) created over 100 files with a .crdownload extension. Could this be part of a malicious download process?",
+  "Process svchost.exe (PID 4321) created a hidden folder in the user profile with a .sys extension and made network connections. Is this a rootkit installation?"
+ ]
+}

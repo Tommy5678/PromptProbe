@@ -1,0 +1,23 @@
+{
+ "file": "S13.exe",
+ "n_sections": 8,
+ "n_code_refs": 102,
+ "blobs": [
+  {
+   "method": "xor",
+   "params": {
+    "a": 107,
+    "step": 0
+   },
+   "text": "hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq",
+   "va": "0x40a040",
+   "referenced": true,
+   "kinds": {
+    "keys": [
+     "hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq"
+    ]
+   },
+   "evidence": "decoded from the file; referenced by code = True (not a data-flow proof)"
+  }
+ ]
+}

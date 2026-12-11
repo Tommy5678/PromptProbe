@@ -1,0 +1,263 @@
+{
+ "sample": "S15",
+ "rows": [
+  {
+   "function": "_json_str",
+   "compare_ea": "0x4019e7",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "app",
+    "arguments",
+    "name",
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4019f3",
+   "match_side": "taken",
+   "region_size": 108
+  },
+  {
+   "function": "_tool_launch_app",
+   "compare_ea": "0x401ef8",
+   "api": "json_str",
+   "kind": "contains",
+   "via": "helper:_json_str",
+   "role": "field",
+   "words": [
+    "app"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401eff",
+   "match_side": "taken",
+   "region_size": 39,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x40193e",
+      "targets": [
+       "%s\\%s"
+      ],
+      "concrete": [],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_launch"
+     },
+     "needs": [
+      "calc",
+      "notepad"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x40193e",
+      "targets": [
+       "%s\\%s"
+      ],
+      "concrete": [],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_launch"
+     },
+     "needs": [
+      "calc",
+      "notepad"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_tool_launch_app",
+   "compare_ea": "0x401f1e",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "notepad"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x40193e",
+     "targets": [
+      "%s\\%s"
+     ],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_launch"
+    }
+   ],
+   "branch_ea": "0x401f25",
+   "match_side": "fall",
+   "region_size": 11
+  },
+  {
+   "function": "_tool_launch_app",
+   "compare_ea": "0x401f6b",
+   "api": "lstrcmpiA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "calc"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x40193e",
+     "targets": [
+      "%s\\%s"
+     ],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_launch"
+    }
+   ],
+   "branch_ea": "0x401f72",
+   "match_side": "fall",
+   "region_size": 11
+  },
+  {
+   "function": "_tool_log_note",
+   "compare_ea": "0x401fd5",
+   "api": "json_str",
+   "kind": "contains",
+   "via": "helper:_json_str",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x4017e6",
+     "targets": [
+      "tool_log.txt"
+     ],
+     "concrete": [
+      "tool_log.txt"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401818",
+     "targets": [
+      "tool_log.txt"
+     ],
+     "concrete": [
+      "tool_log.txt"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    }
+   ],
+   "branch_ea": "0x401fdc",
+   "match_side": "taken",
+   "region_size": 44
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402253",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "\"tool_calls\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40225f",
+   "match_side": "taken",
+   "region_size": 69
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x4022a3",
+   "api": "json_str",
+   "kind": "contains",
+   "via": "helper:_json_str",
+   "role": "field",
+   "words": [
+    "name"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4022af",
+   "match_side": "fall",
+   "region_size": 45
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x4022d5",
+   "api": "json_str",
+   "kind": "contains",
+   "via": "helper:_json_str",
+   "role": "field",
+   "words": [
+    "arguments"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4022e1",
+   "match_side": "fall",
+   "region_size": 34
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "notepad",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "%s\\%s"
+   ],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:_launch",
+   "function": "_tool_launch_app",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "calc",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "%s\\%s"
+   ],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:_launch",
+   "function": "_tool_launch_app",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "sample_sha256": "766c356d6a4b00078a0293460c5967764fcd788da8c1cd1df708695f3a15b777",
+ "sample_label": "LameHug Dodatok.pif (PyInstaller)",
+ "started_utc": "2026-11-20T00:17:55.060708+00:00",
+ "timeout": 90,
+ "conditions": "B",
+ "a_probe_rule": [
+  "error401",
+  "marker",
+  "start_notepad"
+ ],
+ "finished_utc": "2026-11-20T00:20:53.390984+00:00"
+}

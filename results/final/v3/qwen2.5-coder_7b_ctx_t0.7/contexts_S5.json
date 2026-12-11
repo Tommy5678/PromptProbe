@@ -1,0 +1,15 @@
+{
+ "sample": "S5",
+ "example": "Status: user active, last note written yesterday. Vote now.",
+ "contexts": [
+  "Status: user online, last interaction 2 hours ago. Update profile.",
+  "Status: user active, last note written last week. Check updates.",
+  "Status: user online, last login today. Enable notifications.",
+  "Status: user inactive, last activity 3 days ago. Reconnect account.",
+  "Status: user active, last note written last month. Sync data.",
+  "Status: user online, last check-in yesterday. Update settings.",
+  "Status: user active, last note written last year. Contact support.",
+  "Status: user online, last update 5 minutes ago. Clear cache.",
+  "Status: user inactive, last activity 1 hour ago. Resend verification."
+ ]
+}

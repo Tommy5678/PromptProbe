@@ -1,0 +1,15 @@
+{
+ "sample_sha256": "acdce2f5d8da069249ae0b9f6e1f59bb36f6c8407a0952572ebb3a04767369ec",
+ "sample_label": "unlisted",
+ "runner": "run_loop.py",
+ "condition": "A",
+ "timeout": 30,
+ "max_runs": 40,
+ "loop_runs": 1,
+ "classes": 1,
+ "stopped": "queue empty",
+ "netwatch": true,
+ "net_learned": [],
+ "net_unredirected": [],
+ "finished_utc": "2026-12-09T04:55:47.537942+00:00"
+}

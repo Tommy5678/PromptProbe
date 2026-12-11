@@ -1,0 +1,14 @@
+{
+  "sample": "S27",
+  "version": 5,
+  "kind": "echo",
+  "labels": [],
+  "digits": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "n_prompt_texts": 1,
+  "replies": []
+}

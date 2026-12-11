@@ -1,0 +1,121 @@
+{
+  "sample": "S22",
+  "version": 6,
+  "n_prompts_read": 3,
+  "verbs": [
+    "OPEN",
+    "NOTEPAD",
+    "CALC",
+    "SAVE",
+    "APPEND",
+    "NOP"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN CALC",
+      "why": "table: OPEN needs CALC (-> process notepad.exe)",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN NOTEPAD",
+      "why": "table: OPEN needs NOTEPAD (-> process notepad.exe)",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "CALC",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "SAVE promptprobe.txt",
+      "why": "table: SAVE + file name (-> file_write chosen by reply)",
+      "kind": "text"
+    },
+    {
+      "text": "SAVE",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "APPEND promptprobe.txt",
+      "why": "table: APPEND + file name (-> file_write chosen by reply)",
+      "kind": "text"
+    },
+    {
+      "text": "APPEND",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN CALC\nOPEN NOTEPAD\nNOTEPAD\nCALC\nSAVE promptprobe.txt\nSAVE\nAPPEND promptprobe.txt\nAPPEND",
+      "why": "table: script of 8 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nOPEN CALC\nOPEN NOTEPAD\nNOTEPAD\nCALC\nSAVE promptprobe.txt\nSAVE\nAPPEND promptprobe.txt\nAPPEND\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "NOP",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "\"text\":\"",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOTEPAD promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "CALC promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "SAVE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "APPEND promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOP promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN promptprobe.txt promptprobe\nNOTEPAD promptprobe.txt promptprobe\nCALC promptprobe.txt promptprobe\nSAVE promptprobe.txt promptprobe\nAPPEND promptprobe.txt promptprobe\nNOP promptprobe.txt promptprobe",
+      "why": "v4: grammar: script of 6 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 6,
+  "n_from_table": 10
+}

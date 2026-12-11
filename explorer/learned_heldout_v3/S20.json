@@ -1,0 +1,45 @@
+{
+  "sample": "S20",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_heldout\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_heldout\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 8,
+  "capped": false,
+  "replies": [
+    {
+      "text": "3",
+      "why": "local model answer, seen 21 of 60 times"
+    },
+    {
+      "text": "2",
+      "why": "local model answer, seen 14 of 60 times"
+    },
+    {
+      "text": "PHXH 3",
+      "why": "local model answer, seen 12 of 60 times"
+    },
+    {
+      "text": "1",
+      "why": "local model answer, seen 9 of 60 times"
+    },
+    {
+      "text": "PHXH3",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOGI2",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "SHUTDOWN 1",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "CONFIG.2",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

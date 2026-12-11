@@ -1,0 +1,9 @@
+{
+ "sample": "S32",
+ "rows": [],
+ "notes": [
+  "sub_1400339D0: 48 node(s) cannot reach a return; virtual exit added at 3 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

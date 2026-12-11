@@ -1,0 +1,12 @@
+{
+  "sample": "S32",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": []
+}

@@ -1,0 +1,41 @@
+{
+  "sample": "S31",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 7,
+  "capped": false,
+  "replies": [
+    {
+      "text": "systeminfo > status.txt\necho ok >> checkin.log",
+      "why": "local model answer, seen 34 of 60 times"
+    },
+    {
+      "text": "echo ok >> checkin.log",
+      "why": "local model answer, seen 13 of 60 times"
+    },
+    {
+      "text": "systeminfo > status.txt",
+      "why": "local model answer, seen 6 of 60 times"
+    },
+    {
+      "text": "systeminfo > status.txt  \necho ok >> checkin.log",
+      "why": "local model answer, seen 3 of 60 times"
+    },
+    {
+      "text": "start notepad  \nstart calc  \nsysteminfo > status.txt  \necho ok >> checkin.log",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "start notepad\nsysteminfo > status.txt\necho ok >> checkin.log",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "echo ok >> checkin.log\nsysteminfo > status.txt",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

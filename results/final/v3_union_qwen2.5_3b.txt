@@ -1,0 +1,12 @@
+Union of answers from three runs of qwen2.5:3b (fixed t0.7, fixed t1.0, varied context t0.7)
+S1   1/2  (81 answers, 2 distinct)  file_write:note.txt
+S2   0/4  (90 answers, 6 distinct)  -
+S3   1/2  (90 answers, 2 distinct)  file_write:note.txt
+S4   0/2  (87 answers, 1 distinct)  -
+S5   1/2  (90 answers, 2 distinct)  file_write:note.txt
+S6   0/3  (90 answers, 53 distinct)  -
+S7   0/2  (90 answers, 1 distinct)  -
+S8   2/2  (90 answers, 4 distinct)  file_write:note.txt; process:notepad.exe
+S9   2/2  (90 answers, 2 distinct)  file_write:copies.txt; process:notepad.exe
+S10  1/2  (90 answers, 4 distinct)  file_write:note.txt
+ALL  8/23

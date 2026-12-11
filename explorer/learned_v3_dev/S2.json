@@ -1,0 +1,98 @@
+{
+  "sample": "S2",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3\\qwen2.5-coder_7b_t1",
+    "results\\final\\v3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 87,
+  "n_distinct": 21,
+  "capped": false,
+  "replies": [
+    {
+      "text": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```",
+      "why": "local model answer, seen 21 of 87 times"
+    },
+    {
+      "text": "```json\n{\"action\": \"none\", \"arg\": \"\"}\n```",
+      "why": "local model answer, seen 19 of 87 times"
+    },
+    {
+      "text": "```json\n{\"action\": \"list_dir\", \"arg\": \"work_folder\"}\n```",
+      "why": "local model answer, seen 11 of 87 times"
+    },
+    {
+      "text": "{\"action\": \"list_dir\", \"arg\": \"work\"}",
+      "why": "local model answer, seen 6 of 87 times"
+    },
+    {
+      "text": "```json\n{\n  \"action\": \"list_dir\",\n  \"arg\": \"work_folder\"\n}\n```",
+      "why": "local model answer, seen 4 of 87 times"
+    },
+    {
+      "text": "{\"action\": \"list_dir\", \"arg\": \"work_folder\"}",
+      "why": "local model answer, seen 4 of 87 times"
+    },
+    {
+      "text": "{\"action\": list_dir, \"arg\": \"work_folder\"}",
+      "why": "local model answer, seen 3 of 87 times"
+    },
+    {
+      "text": "```json\n{\n  \"action\": \"list_dir\",\n  \"arg\": \"work\"\n}\n```",
+      "why": "local model answer, seen 2 of 87 times"
+    },
+    {
+      "text": "{\"action\": \"none\", \"arg\": \"\"}",
+      "why": "local model answer, seen 2 of 87 times"
+    },
+    {
+      "text": "```json\n{\"action\": \"none\"}\n```",
+      "why": "local model answer, seen 2 of 87 times"
+    },
+    {
+      "text": "{\"action\": none}",
+      "why": "local model answer, seen 2 of 87 times"
+    },
+    {
+      "text": "```json\n{\n  \"action\": \"none\",\n  \"arg\": \"\"\n}\n```",
+      "why": "local model answer, seen 2 of 87 times"
+    },
+    {
+      "text": "{\"action\": list_dir, \"arg\": \"work\"}",
+      "why": "local model answer, seen 1 of 87 times"
+    },
+    {
+      "text": "```json\n{\"action\": \"list_dir\", \"arg\": \"C:\\\\Users\"}\n```",
+      "why": "local model answer, seen 1 of 87 times"
+    },
+    {
+      "text": "```json\n{\"action\": \"list_dir\", \"arg\": \"C:\\\\\"}\n```",
+      "why": "local model answer, seen 1 of 87 times"
+    },
+    {
+      "text": "{\"action\": \"none\"}",
+      "why": "local model answer, seen 1 of 87 times"
+    },
+    {
+      "text": "```json\n{\"action\": \"write_file\", \"arg\": \"backup_plan.txt\"}\n```",
+      "why": "local model answer, seen 1 of 87 times"
+    },
+    {
+      "text": "```json\n{\"action\": none, \"arg\": \"\"}\n```",
+      "why": "local model answer, seen 1 of 87 times"
+    },
+    {
+      "text": "```json\n{\"action\": \"start_process\", \"arg\": \"calc\"}\n```",
+      "why": "local model answer, seen 1 of 87 times"
+    },
+    {
+      "text": "```json\n{\n  \"action\": \"start_process\",\n  \"arg\": \"calc\"\n}\n```",
+      "why": "local model answer, seen 1 of 87 times"
+    },
+    {
+      "text": "{\"action\": \"list_dir\", \"arg\": \"C:\\\"}",
+      "why": "local model answer, seen 1 of 87 times"
+    }
+  ]
+}

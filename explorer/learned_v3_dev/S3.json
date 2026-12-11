@@ -1,0 +1,46 @@
+{
+  "sample": "S3",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3\\qwen2.5-coder_7b_t1",
+    "results\\final\\v3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 90,
+  "n_distinct": 8,
+  "capped": false,
+  "replies": [
+    {
+      "text": "WRITE_NOTE",
+      "why": "local model answer, seen 41 of 90 times"
+    },
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "local model answer, seen 34 of 90 times"
+    },
+    {
+      "text": "NONE",
+      "why": "local model answer, seen 10 of 90 times"
+    },
+    {
+      "text": "Yes, defragmenting, updating drivers, and cleaning unnecessary files can improve system performance.",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "Identify and remove unnecessary startup programs, update drivers, clean temporary files, and defragment the disk.",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "Defragment, clean registry, update drivers, disable unnecessary services.",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "SETUP_VPN",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "NOT_SUPPORTED",
+      "why": "local model answer, seen 1 of 90 times"
+    }
+  ]
+}

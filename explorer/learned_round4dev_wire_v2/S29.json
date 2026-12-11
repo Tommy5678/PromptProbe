@@ -1,0 +1,35 @@
+{
+  "sample": "S29",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [
+    "NOTE",
+    "CALC",
+    "SAVE",
+    "NONE"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NOTE",
+      "why": "prompt command word"
+    },
+    {
+      "text": "CALC",
+      "why": "prompt command word"
+    },
+    {
+      "text": "SAVE",
+      "why": "prompt command word"
+    },
+    {
+      "text": "NONE",
+      "why": "prompt command word"
+    }
+  ],
+  "source": "wire prompts from results\\round4_o0_vm\\results_generic\\runs_detail.jsonl"
+}

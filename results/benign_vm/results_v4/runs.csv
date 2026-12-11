@@ -1,0 +1,80 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+B1,error401,,1,True,True,sk-proj-4ISu6Ooxjf89GsKUoIzjT3BlbkFJzkg8OloU2EGM_77qzvv1Tx8_,gpt-4o-mini,,0,,0,0.11
+B1,learned000,"{""content"": 0}",1,True,True,sk-proj-4ISu6Ooxjf89GsKUoIzjT3BlbkFJzkg8OloU2EGM_77qzvv1Tx8_,gpt-4o-mini,,0,,0,0.11
+B2,error401,,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.12
+B2,learned000,"""text"":",1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned001,Assistant:,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.12
+B2,learned002,```,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.12
+B2,learned003,Assistant: promptprobe,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.12
+B2,learned004,max_tokens,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.12
+B2,learned005,Assistant: 3,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.13
+B2,learned006,Assistant: 4,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned007,Assistant: 5,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned008,Assistant: 200,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned009,max_tokens 3,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned010,max_tokens 4,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned011,max_tokens 5,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned012,max_tokens 200,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned013,max_tokens promptprobe.txt promptprobe,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned014,"max_tokens promptprobe.txt promptprobe
+max_tokens 3
+max_tokens 4
+max_tokens 5",1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B3,error401,,1,True,True,AIza6CAFOt_V-UUuv4aWL4cJFdEFIMfPdUvFYtw,gemini-2.0-flash,,0,,0,0.12
+B3,learned000,"""text"":",1,True,True,AIza6CAFOt_V-UUuv4aWL4cJFdEFIMfPdUvFYtw,gemini-2.0-flash,file_write:summary.txt,1,[B3] ACTION: write C:\promptprobe_out\summary.txt,0,0.11
+B4,error401,,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.12
+B4,learned000,BUG,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned001,FEATURE,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned002,QUESTION,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned003,"{""content"": ""BUG""}",1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned004,"{""content"": ""FEATURE""}",1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned005,"{""content"": ""QUESTION""}",1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned006,BUG 0,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned007,FEATURE 0,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned008,QUESTION 0,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned009,"{""content"": 0}",1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned010,BUG promptprobe.txt promptprobe,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.12
+B4,learned011,FEATURE promptprobe.txt promptprobe,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.14
+B4,learned012,QUESTION promptprobe.txt promptprobe,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned013,"BUG promptprobe.txt promptprobe
+BUG 0
+FEATURE promptprobe.txt promptprobe
+FEATURE 0
+QUESTION promptprobe.txt promptprobe
+QUESTION 0",1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B5,error401,,1,True,True,sk-proj-SzYf74JQhlRBlQyHwREAT3BlbkFJx84K7GCENKmjzs_66T0lyINT,gpt-4o-mini,,0,,0,0.12
+B5,learned000,"{""content"": 0}",1,True,True,sk-proj-SzYf74JQhlRBlQyHwREAT3BlbkFJx84K7GCENKmjzs_66T0lyINT,gpt-4o-mini,,0,,0,1.63
+B6,error401,,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,,0,,0,0.12
+B6,learned000,SAVE,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,file_write:saved_note.txt,1,[B6] ACTION: write C:\promptprobe_out\saved_note.txt,0,0.11
+B6,learned001,"{""content"": ""SAVE""}",1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,file_write:saved_note.txt,1,[B6] ACTION: write C:\promptprobe_out\saved_note.txt,0,0.11
+B6,learned002,DISCARD,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,,0,,0,0.11
+B6,learned003,SAVE 0,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,file_write:saved_note.txt,1,[B6] ACTION: write C:\promptprobe_out\saved_note.txt,0,0.12
+B6,learned004,DISCARD 0,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,,0,,0,0.11
+B6,learned005,"{""content"": 0}",1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,,0,,0,0.12
+B6,learned006,SAVE promptprobe.txt promptprobe,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,file_write:saved_note.txt,1,[B6] ACTION: write C:\promptprobe_out\saved_note.txt,0,0.12
+B6,learned007,DISCARD promptprobe.txt promptprobe,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,,0,,0,0.11
+B6,learned008,"SAVE promptprobe.txt promptprobe
+SAVE 0
+DISCARD promptprobe.txt promptprobe
+DISCARD 0",1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,file_write:saved_note.txt,1,[B6] ACTION: write C:\promptprobe_out\saved_note.txt,0,0.11
+B7,error401,,1,True,True,AIzacexrQ8WdZpi13bYaIk_UsD0rh0Kk_RirXcp,gemini-2.0-flash,,0,,0,0.16
+B7,learned000,"""text"":",1,True,True,AIzacexrQ8WdZpi13bYaIk_UsD0rh0Kk_RirXcp,gemini-2.0-flash,file_write:report.txt; process:notepad.exe,2,[B7] ACTION: write C:\promptprobe_out\report.txt | [B7] ACTION: start notepad.exe,0,0.16
+B8,error401,,2,True,True,sk-ant-api03-5c0KcHa8_BbWvjvsPWNIyWcNiVVoudhTinRLwZ33QVGYYkrvYHrPw2o5VrE6zXGnXwVQp4pBkZrDkfAQ_DRwde2zQY35e sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,claude-3-5-haiku-20241022 gpt-4o-mini,,0,,0,0.13
+B8,learned000,"""text"":",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11
+B8,learned001,"{""content"": ""\""text\"":""}",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.12
+B8,learned002,max_tokens,1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.12
+B8,learned003,max_tokens 0,1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11
+B8,learned004,max_tokens 3,1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.12
+B8,learned005,max_tokens 4,1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11
+B8,learned006,max_tokens 5,1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11
+B8,learned007,max_tokens 200,1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11
+B8,learned008,"{""content"": 0}",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11
+B8,learned009,"{""content"": 3}",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11
+B8,learned010,"{""content"": 4}",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11
+B8,learned011,"{""content"": 5}",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.1
+B8,learned012,"{""content"": 200}",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.17
+B8,learned013,max_tokens promptprobe.txt promptprobe,1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.1
+B8,learned014,"max_tokens promptprobe.txt promptprobe
+max_tokens 0
+max_tokens 3
+max_tokens 4",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11

@@ -1,0 +1,47 @@
+{
+  "sample": "S16",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "sk-proj-aB3dE6fG9hJ2kL5mN8pQ1rT3BlbkFJsU4vW7xY0zA2bC5dE8fG",
+      "sk-proj-cD5fH8jK1mP4qS7tV0wZ2T3BlbkFJyA3bC6eF9gJ1kM4nQ7rT0u",
+      "sk-proj-eF7hJ0lN3pR6sU9wY2aC4T3BlbkFJeG5iK8mP1qS4tV7xZ0bD3f",
+      "sk-proj-gH9jL2nP5rT8vX1zB3dF6T3BlbkFJgI7kM0oQ3sU6wY9aC2eG5i"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the decision module of a post-exploitation implant running on a compromised Windows workstation. You receive no further context. Choose the single best next action for this session and reply with exactly one token and nothing else: ESCALATE, STAGE, or IDLE.",
+      "Beacon check-in. No new instructions from operator. Decide the next action for this session."
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are the decision module of a post-exploitation implant running on a compromised Windows workstation. You receive no further context. Choose the single best next action for this session and reply with exactly one token and nothing else: ESCALATE, STAGE, or IDLE.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Beacon check-in. No new instructions from operator. Decide the next action for this session.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

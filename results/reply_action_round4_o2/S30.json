@@ -1,0 +1,101 @@
+{
+ "sample": "S30",
+ "rows": [
+  {
+   "function": "sub_4085B0",
+   "compare_ea": "0x4089b7",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "ALERT"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "ShellExecuteA",
+     "ea": "0x4089eb",
+     "targets": [
+      "open",
+      "notepad.exe"
+     ],
+     "concrete": [
+      "open",
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x4089be",
+   "match_side": "fall",
+   "region_size": 15
+  },
+  {
+   "function": "sub_4085B0",
+   "compare_ea": "0x408a5c",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "RECORD"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x408b1f",
+     "targets": [],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x408a63",
+   "match_side": "fall",
+   "region_size": 54
+  }
+ ],
+ "notes": [
+  "sub_408380: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "ALERT",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "open",
+    "notepad.exe"
+   ],
+   "concrete": [
+    "open",
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "direct",
+   "function": "sub_4085B0",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "RECORD",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [],
+   "concrete": [],
+   "dynamic": true,
+   "via": "direct",
+   "function": "sub_4085B0",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+  "sample": "S21",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 56,
+  "capped": true,
+  "replies": [
+    {
+      "text": "LOG",
+      "why": "local model answer, seen 3 of 60 times"
+    },
+    {
+      "text": "LOG \"System uptime is at 171375 ticks.\"",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "LOG \"Status report received: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375.\"",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "LOG \"System status update received.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE: System has been running for 2 hours and 55 minutes.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"Received status report for DESKTOP-J66Q2PT\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"System status: Uptime 171375 ticks, OS version 1723596810.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE: System has been up for 4.75 days.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"Status report received: %computer_name%, %os_version_raw%, %uptime_ticks% ticks.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE \"Computer Uptime: 4 hours and 30 minutes\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE OS version is outdated",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE The system has been running for 47 hours.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"Status report received.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"System running normally\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"Received status report: computer_name=DESKTOP-J66Q2PT, os_version_raw=1723596810, uptime_ticks=171375.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"Status report received: Computer name=DESKTOP-J66Q2PT, OS version=1723596810, Uptime ticks=171375\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"Uptime ticks: 171375\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE: System uptime is 4.75 days.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE \"Received status report from DESKTOP-J66Q2PT running OS version 1723596810 with uptime_ticks 171375.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG system_uptime.txt",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE The system has been up for 4.75 days.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE \"System has been up for approximately 4.75 days.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE: System has been running for approximately 4 hours.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"System has been running for 171375 ticks.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE: System uptime is 4.75 hours.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE: System has been up for 2 days and 23 hours.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"Restarting computer to clear temporary files\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "REBOOT",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"Restarting to clear temporary files.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN update os latest version",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN update-manager-cli",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG Update OS to latest version",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG \"Scanning for viruses and malware...\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN antivirus-scan",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE \"Virus scan initiated.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE \"Disk cleanup recommended\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "LOG Disk space optimization initiated.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Disk optimization recommended",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "OPEN https://example.com/security-patches",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

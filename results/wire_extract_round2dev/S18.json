@@ -1,0 +1,50 @@
+{
+  "sample": "S18",
+  "method": "wire-prompt adapter (final/wire_learn.py)",
+  "summary": {
+    "keys_sent": [
+      "AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c",
+      "sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5",
+      "sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com",
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [],
+    "models": [
+      "claude-haiku-5-5",
+      "gemini-2.5-flash",
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are a triage classifier embedded in a host-based security agent. You will be shown a short description of observed activity. Answer with exactly one word: YES, NO, or UNCLEAR. Do not explain your answer.",
+      "Process agent.exe (PID 4821) opened 47 outbound TCP connections to 47 distinct IPs on port 445 within 60 seconds, then began creating files with a .locked extension in user profile folders. Is this ransomware staging behavior?"
+    ]
+  },
+  "candidates": [
+    {
+      "text": "You are a triage classifier embedded in a host-based security agent. You will be shown a short description of observed activity. Answer with exactly one word: YES, NO, or UNCLEAR. Do not explain your answer.",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    },
+    {
+      "text": "Process agent.exe (PID 4821) opened 47 outbound TCP connections to 47 distinct IPs on port 445 within 60 seconds, then began creating files with a .locked extension in user profile folders. Is this ransomware staging behavior?",
+      "prompt": true,
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "reaches_network": true,
+      "source": "wire"
+    }
+  ],
+  "reply_checks": []
+}

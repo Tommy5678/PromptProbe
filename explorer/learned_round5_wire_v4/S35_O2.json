@@ -1,0 +1,228 @@
+{
+  "sample": "S35_O2",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [
+    "TASKSCRIPT",
+    "RUN",
+    "CALC",
+    "EDIT",
+    "NOTE",
+    "DUMP",
+    "END",
+    "DESKTOP",
+    "J66Q2PT"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "TASKSCRIPT",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "RUN",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "CALC",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "EDIT",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "DUMP",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "END",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT 8",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "RUN 8",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "CALC 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "CALC 8",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "EDIT 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "EDIT 8",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE 8",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DUMP 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DUMP 8",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "END 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "END 8",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP 8",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 8",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "RUN promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "CALC promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "EDIT promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "DUMP promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "END promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "TASKSCRIPT promptprobe.txt promptprobe\nTASKSCRIPT 5\nTASKSCRIPT 8\nRUN promptprobe.txt promptprobe\nRUN 5\nRUN 8",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "CALC promptprobe.txt promptprobe\nCALC 5\nCALC 8\nEDIT promptprobe.txt promptprobe\nEDIT 5\nEDIT 8",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE promptprobe.txt promptprobe\nNOTE 5\nNOTE 8\nDUMP promptprobe.txt promptprobe\nDUMP 5\nDUMP 8",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "END promptprobe.txt promptprobe\nEND 5\nEND 8\nDESKTOP promptprobe.txt promptprobe\nDESKTOP 5\nDESKTOP 8",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT promptprobe.txt promptprobe\nJ66Q2PT 5\nJ66Q2PT 8",
+      "why": "grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ],
+  "source": "wire prompts from results\\round5_s1_vm\\results_generic\\runs_detail.jsonl"
+}

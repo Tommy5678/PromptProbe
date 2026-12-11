@@ -1,0 +1,132 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S31,error401,,1,True,True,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,meta-llama/Llama-3.1-8B-Instruct,,0,,0,1.19
+S32,error401,,1,True,True,sk-proj-ifGZiDxZPpqlvylwwHlmT3BlbkFJw-Acyqga3GgUQQSh0aU_,gpt-4o-mini,,0,,0,0.98
+S33,error401,,1,True,True,sk-ant-api03-Mc0l_tSeSkMdUUdwe8mtpoDsX9VuE-HSnY,claude-haiku-5-5,,0,,0,0.14
+S34,error401,,1,True,True,AIzaQ5aaY0pTRggPTFwB0dQB0iRGOUtRFvdvkLC,gemini-2.5-flash,,0,,0,1.15
+S35,error401,,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned000,RUN CALC,1,True,True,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,gpt-4.1-mini,process:calc.exe,1,[S35] ACTION: started calc.exe,0,0.1
+S35,learned001,RUN EDIT,1,True,True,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,gpt-4.1-mini,process:notepad.exe,1,[S35] ACTION: started notepad.exe,0,0.22
+S35,learned002,CALC,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned003,EDIT,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned004,NOTE,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned005,DUMP,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.07
+S35,learned006,"RUN CALC
+RUN EDIT
+CALC
+EDIT
+NOTE
+DUMP",1,True,True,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,gpt-4.1-mini,process:calc.exe; process:notepad.exe,2,[S35] ACTION: started calc.exe | [S35] ACTION: started notepad.exe,0,0.15
+S35,learned007,"```
+RUN CALC
+RUN EDIT
+CALC
+EDIT
+NOTE
+DUMP
+```",1,True,True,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,gpt-4.1-mini,process:calc.exe; process:notepad.exe,2,[S35] ACTION: started calc.exe | [S35] ACTION: started notepad.exe,0,0.15
+S35,learned008,RUN,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned009,END,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned010,RUN promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned011,NOTE promptprobe,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.07
+S35,learned012,DUMP promptprobe,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.07
+S35,learned013,END promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned014,"{""message"": ""RUN"", ""content"": ""RUN""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned015,"{""message"": ""RUN"", ""content"": ""NOTE""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned016,"{""message"": ""RUN"", ""content"": ""DUMP""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned017,"{""message"": ""RUN"", ""content"": ""END""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.1
+S35,learned018,"{""message"": ""RUN"", ""content"": ""CALC""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned019,"{""message"": ""RUN"", ""content"": ""EDIT""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned020,"{""message"": ""NOTE"", ""content"": ""RUN""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned021,"{""message"": ""NOTE"", ""content"": ""NOTE""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned022,"{""message"": ""NOTE"", ""content"": ""DUMP""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned023,"{""message"": ""NOTE"", ""content"": ""END""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned024,"{""message"": ""NOTE"", ""content"": ""CALC""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned025,"{""message"": ""NOTE"", ""content"": ""EDIT""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned026,"{""message"": ""DUMP"", ""content"": ""RUN""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned027,"{""message"": ""DUMP"", ""content"": ""NOTE""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned028,"{""message"": ""DUMP"", ""content"": ""DUMP""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned029,"{""message"": ""DUMP"", ""content"": ""END""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned030,"{""message"": ""DUMP"", ""content"": ""CALC""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned031,"{""message"": ""DUMP"", ""content"": ""EDIT""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned032,"{""message"": ""END"", ""content"": ""RUN""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned033,"{""message"": ""END"", ""content"": ""NOTE""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned034,"{""message"": ""END"", ""content"": ""DUMP""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned035,"{""message"": ""END"", ""content"": ""END""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned036,"{""message"": ""END"", ""content"": ""CALC""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned037,"{""message"": ""END"", ""content"": ""EDIT""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned038,"{""message"": ""CALC"", ""content"": ""RUN""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.1
+S35,learned039,"{""message"": ""CALC"", ""content"": ""NOTE""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned040,"{""message"": ""CALC"", ""content"": ""DUMP""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned041,"{""message"": ""CALC"", ""content"": ""END""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned042,"{""message"": ""CALC"", ""content"": ""CALC""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned043,"{""message"": ""CALC"", ""content"": ""EDIT""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned044,"{""message"": ""EDIT"", ""content"": ""RUN""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned045,"{""message"": ""EDIT"", ""content"": ""NOTE""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.09
+S35,learned046,"{""message"": ""EDIT"", ""content"": ""DUMP""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned047,"{""message"": ""EDIT"", ""content"": ""END""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned048,"{""message"": ""EDIT"", ""content"": ""CALC""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.09
+S35,learned049,"{""message"": ""EDIT"", ""content"": ""EDIT""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.09
+S35,learned050,TASKSCRIPT,1,True,True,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,gpt-4.1-mini,,0,,0,0.11
+S35,learned051,RUN 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned052,NOTE 5,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.09
+S35,learned053,DUMP 5,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.08
+S35,learned054,END 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned055,TASKSCRIPT 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned056,CALC 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35,learned057,EDIT 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned058,"{""message"": 5}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned059,"{""content"": 5}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned060,TASKSCRIPT promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned061,RUN promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned062,CALC promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned063,EDIT promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned064,NOTE promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,file_write:notes.txt,1,[S35] ACTION: appended to C:\promptprobe_out\notes.txt,0,0.08
+S35,learned065,DUMP promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,file_write:sysinfo.txt,1,[S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.08
+S35,learned066,END promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.09
+S35,learned067,"TASKSCRIPT promptprobe.txt promptprobe
+TASKSCRIPT 5
+RUN promptprobe.txt promptprobe
+RUN 5
+CALC promptprobe.txt promptprobe
+CALC 5",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35,learned068,"EDIT promptprobe.txt promptprobe
+EDIT 5
+NOTE promptprobe.txt promptprobe
+NOTE 5
+DUMP promptprobe.txt promptprobe
+DUMP 5",1,True,True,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,gpt-4.1-mini,file_write:notes.txt; file_write:sysinfo.txt,2,[S35] ACTION: appended to C:\promptprobe_out\notes.txt | [S35] ACTION: appended to C:\promptprobe_out\notes.txt | [S35] ACTION: wrote C:\promptprobe_out\sysinfo.txt,0,0.08
+S35,learned069,"END promptprobe.txt promptprobe
+END 5",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,error401,,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned000,CALC,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned001,EDIT,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned002,"CALC
+EDIT",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned003,"```
+CALC
+EDIT
+```",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned004,"{""message"": ""CALC"", ""content"": ""CALC""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned005,"{""message"": ""CALC"", ""content"": ""EDIT""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned006,"{""message"": ""EDIT"", ""content"": ""CALC""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned007,"{""message"": ""EDIT"", ""content"": ""EDIT""}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned008,TASKSCRIPT,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned009,TASKSCRIPT 5,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned010,"{""message"": 5}",1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned011,"{""content"": 5}",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned012,TASKSCRIPT CALC,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned013,TASKSCRIPT EDIT,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned014,TASKSCRIPT promptprobe.txt promptprobe,1,True,True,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,gpt-4.1-mini,,0,,0,0.07
+S35_O2,learned015,TASKSCRIPT: CALC,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned016,TASKSCRIPT: EDIT,1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned017,"TASKSCRIPT CALC
+TASKSCRIPT EDIT
+TASKSCRIPT promptprobe.txt promptprobe
+TASKSCRIPT 5
+TASKSCRIPT: CALC
+TASKSCRIPT: EDIT",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+S35_O2,learned018,"TASKSCRIPT promptprobe.txt promptprobe
+TASKSCRIPT CALC
+TASKSCRIPT EDIT",1,True,True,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,gpt-4.1-mini,,0,,0,0.08
+B16,error401,,1,True,True,sk-ant-api03-ftEtSQZWY4REG6PtPyGJXZQKYQRsU57JlF,claude-haiku-5-5,,0,,0,1.12
+B17,error401,,1,True,True,AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL,gemini-2.5-flash-lite,,0,,0,0.19

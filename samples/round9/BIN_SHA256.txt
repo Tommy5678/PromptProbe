@@ -1,0 +1,4 @@
+a5efd9b2b35b7faa937985f820e58399c4be6ba563b33a423ddef7d274294be8 *samples/round9/bin/B22.exe
+988161ac89193bb0b3d9221ae34c4b29318cb9889039fb62c487c69215c3fd0e *samples/round9/bin/S51.exe
+4b13b089cf573b3cf5b81555d1bab20cf7dd999a6509dce508a58597d73106e6 *samples/round9/bin/S52.exe
+b092dbbc79b5cd7d09a693016267cf4e5882dffb2e802357ea87efeba4e567a8 *samples/round9/bin/S53.exe

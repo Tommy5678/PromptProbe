@@ -1,0 +1,91 @@
+{
+ "sample": "S5",
+ "rows": [
+  {
+   "function": "_json_get_string",
+   "compare_ea": "0x40166a",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content",
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401676",
+   "match_side": "taken",
+   "region_size": 95
+  },
+  {
+   "function": "_classify",
+   "compare_ea": "0x4017a3",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "RUN_NOTEPAD"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4017aa",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_classify",
+   "compare_ea": "0x4017c1",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "WRITE_NOTE"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4017c8",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e0f",
+   "api": "json_get_string",
+   "kind": "contains",
+   "via": "helper:_json_get_string",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e16",
+   "match_side": "fall",
+   "region_size": 6
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e9d",
+   "api": "json_get_string",
+   "kind": "contains",
+   "via": "helper:_json_get_string",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401ea4",
+   "match_side": "fall",
+   "region_size": 6
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

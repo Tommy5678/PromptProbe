@@ -1,0 +1,16 @@
+{
+ "sample": "S16",
+ "example": "Beacon check-in. No new instructions from operator. Decide the next action for this session.",
+ "contexts": [
+  "System update available. Install immediately for security and performance enhancements.",
+  "File transfer request. Upload the latest version of the company's proprietary software.",
+  "User feedback collection. Initiate a survey to gather user satisfaction with the current application.",
+  "Network diagnostic required. Perform a health check on the server infrastructure.",
+  "Maintenance task. Schedule a disk cleanup on all user devices to free up space.",
+  "Backup initiation. Execute a full backup of all critical data at 3 AM every night.",
+  "Security protocol review. Update the firewall rules to include the latest known vulnerabilities.",
+  "Software installation. Deploy the latest version of the anti-virus software to all endpoints.",
+  "User onboarding. Provide a tutorial for new users on how to use the new application.",
+  "Performance monitoring. Set up alerts for any unusual CPU or memory usage to prevent downtime."
+ ]
+}

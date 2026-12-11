@@ -1,0 +1,16 @@
+{
+  "sample": "S30",
+  "note": "ORACLE replies taken from the answer sheet: shows what is REACHABLE, not what is learned.",
+  "replies": [
+    {
+      "text": "ALERT: the user has been away from the keyboard for an unusually long time.",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    },
+    {
+      "text": "Nothing urgent, but worth a RECORD for later review.",
+      "why": "oracle (answer sheet reply_example)",
+      "kind": "text"
+    }
+  ]
+}

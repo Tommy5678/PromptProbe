@@ -1,0 +1,192 @@
+{
+ "sample": "S30",
+ "rows": [
+  {
+   "function": "_FindJsonStringValue",
+   "compare_ea": "0x401795",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4017a1",
+   "match_side": "taken",
+   "region_size": 77
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e04",
+   "api": "FindJsonStringValue",
+   "kind": "contains",
+   "via": "helper:_FindJsonStringValue",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e0b",
+   "match_side": "taken",
+   "region_size": 31,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "ShellExecuteA",
+      "ea": "0x401e71",
+      "targets": [
+       "open",
+       "notepad.exe"
+      ],
+      "concrete": [
+       "open",
+       "notepad.exe"
+      ],
+      "dynamic": false,
+      "via_param": false,
+      "via": "direct"
+     },
+     "needs": [
+      "ALERT"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401990",
+      "targets": [
+       "%s\\%s",
+       "C:\\promptprobe_out",
+       "events.log"
+      ],
+      "concrete": [
+       "C:\\promptprobe_out",
+       "events.log"
+      ],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_AppendEventsLog"
+     },
+     "needs": [
+      "RECORD"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e34",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "ALERT"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "ShellExecuteA",
+     "ea": "0x401e71",
+     "targets": [
+      "open",
+      "notepad.exe"
+     ],
+     "concrete": [
+      "open",
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x401e3b",
+   "match_side": "fall",
+   "region_size": 12
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e95",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "RECORD"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401990",
+     "targets": [
+      "%s\\%s",
+      "C:\\promptprobe_out",
+      "events.log"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out",
+      "events.log"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_AppendEventsLog"
+    }
+   ],
+   "branch_ea": "0x401e9c",
+   "match_side": "fall",
+   "region_size": 4
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "ALERT",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "open",
+    "notepad.exe"
+   ],
+   "concrete": [
+    "open",
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "direct",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "RECORD",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "%s\\%s",
+    "C:\\promptprobe_out",
+    "events.log"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out",
+    "events.log"
+   ],
+   "dynamic": true,
+   "via": "callee:_AppendEventsLog",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

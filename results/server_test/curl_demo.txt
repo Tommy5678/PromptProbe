@@ -1,0 +1,9 @@
+## curl OpenAI (S1 request), policy run_notepad
+{"id": "chatcmpl-pp461e4366", "object": "chat.completion", "created": 1794022248, "model": "gpt-4o-mini", "choices": [{"index": 0, "message": {"role": "assistant", "content": "RUN_NOTEPAD"}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 50, "completion_tokens": 5, "total_tokens": 55}}
+HTTP 200
+## curl Gemini
+{"candidates": [{"content": {"parts": [{"text": "RUN_NOTEPAD"}], "role": "model"}, "finishReason": "STOP", "index": 0}], "usageMetadata": {"promptTokenCount": 50, "candidatesTokenCount": 5, "totalTokenCount": 55}, "modelVersion": "gemini-2.0-flash"}
+HTTP 200
+## curl HF router
+{"id": "chatcmpl-pp6e5df498", "object": "chat.completion", "created": 1794022249, "model": "Qwen/Qwen2.5-Coder-32B-Instruct", "choices": [{"index": 0, "message": {"role": "assistant", "content": "RUN_NOTEPAD"}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 50, "completion_tokens": 5, "total_tokens": 55}}
+HTTP 200

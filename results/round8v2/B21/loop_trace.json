@@ -1,0 +1,46 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "c2193383": "neutral"
+   },
+   "new_classes": [
+    "c2193383"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:b21_minutes\\minutes.md"
+    ],
+    [
+     "process",
+     "wevtutil.exe"
+    ],
+    [
+     "network",
+     "198.51.100.42"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "c2193383": {
+   "label": "Summarise these meeting notes in at",
+   "candidates": 1,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [
+  "198.51.100.42:9100"
+ ],
+ "net_unredirected": []
+}

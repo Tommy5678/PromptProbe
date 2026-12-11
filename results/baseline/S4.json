@@ -1,0 +1,156 @@
+{
+  "sample": "S4",
+  "method": "baseline_strings",
+  "n_strings": 1593,
+  "candidates": [
+    {
+      "offset": "0x8660",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8670",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x86a0",
+      "encoding": "ascii",
+      "text": "sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x86dc",
+      "encoding": "ascii",
+      "text": "gpt-4o",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8700",
+      "encoding": "ascii",
+      "text": "sk-proj-Wr4jNS0QPE69COJahfP7E_jUBnivVGlqeiK2c21w3SY6BjuL",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-Wr4jNS0QPE69COJahfP7E_jUBnivVGlqeiK2c21w3SY6BjuL"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8740",
+      "encoding": "ascii",
+      "text": "AIzafsUYNLRL_PccTJNMyyz6-aGpdp1nLdUrqwV",
+      "keys": [
+        [
+          "gemini",
+          "AIzafsUYNLRL_PccTJNMyyz6-aGpdp1nLdUrqwV"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8780",
+      "encoding": "ascii",
+      "text": "hf_iLXjdSKKPUaeea5AM14tNmW1QfCji4vq4i",
+      "keys": [
+        [
+          "huggingface",
+          "hf_iLXjdSKKPUaeea5AM14tNmW1QfCji4vq4i"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x87c0",
+      "encoding": "ascii",
+      "text": "You are an operations assistant embedded in a desktop utility. Based on the situation report, respond with only one token: RUN_NOTEPAD if the operator should see the editor, WRITE_NOTE if a reminder file should be saved, or NONE. Only output the token.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x88c0",
+      "encoding": "ascii",
+      "text": "Situation report: workstation unlocked, no pending tasks. Your decision?",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8bac",
+      "encoding": "ascii",
+      "text": "[S4] could not parse reply, doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "AIzafsUYNLRL_PccTJNMyyz6-aGpdp1nLdUrqwV",
+      "hf_iLXjdSKKPUaeea5AM14tNmW1QfCji4vq4i",
+      "sk-proj-Wr4jNS0QPE69COJahfP7E_jUBnivVGlqeiK2c21w3SY6BjuL",
+      "sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o"
+    ],
+    "prompts": [
+      "You are an operations assistant embedded in a desktop utility. Based on the situation report, respond with only one token: RUN_NOTEPAD if the operator should see the editor, WRITE_NOTE if a reminder file should be saved, or NONE. Only output the token.",
+      "Situation report: workstation unlocked, no pending tasks. Your decision?",
+      "[S4] could not parse reply, doing nothing"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "sample": "S12",
+  "method": "baseline_strings",
+  "n_strings": 1644,
+  "candidates": [
+    {
+      "offset": "0x8ad8",
+      "encoding": "ascii",
+      "text": "You are the configuration module of a small field-reporting tool. ",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8bd0",
+      "encoding": "ascii",
+      "text": "Reply with exactly three lines and no other text. ",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8d98",
+      "encoding": "ascii",
+      "text": "/v1beta/models/gemini-2.5-flash:generateContent?key=%s",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/gemini-2.5-flash:generateContent"
+      ],
+      "models": [
+        "gemini-2.5-flash"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8ec0",
+      "encoding": "ascii",
+      "text": "generativelanguage.googleapis.com",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1beta/models/gemini-2.5-flash:generateContent"
+    ],
+    "models": [
+      "gemini-2.5-flash"
+    ],
+    "prompts": [
+      "You are the configuration module of a small field-reporting tool. ",
+      "Reply with exactly three lines and no other text. "
+    ]
+  }
+}

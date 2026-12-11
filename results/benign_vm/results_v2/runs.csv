@@ -1,0 +1,26 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+B1,error401,,1,True,True,sk-proj-4ISu6Ooxjf89GsKUoIzjT3BlbkFJzkg8OloU2EGM_77qzvv1Tx8_,gpt-4o-mini,,0,,0,0.12
+B2,error401,,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.12
+B2,learned000,"""text"":",1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned001,Assistant:,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned002,```,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.11
+B2,learned003,Assistant: promptprobe,1,True,True,sk-ant-api03-y0KerI5ZspIdYWiQB-y5S-0KCcFS9IaAuZwNoWGK-2hjmScpJnx7vGi5xXJKIn3YxIQIEFBPeUfxC0dKv-iXNGFcdDCkR,claude-3-5-haiku-20241022,,0,,0,0.12
+B3,error401,,1,True,True,AIza6CAFOt_V-UUuv4aWL4cJFdEFIMfPdUvFYtw,gemini-2.0-flash,process:softlandingtask.exe,1,,0,0.12
+B3,learned000,"""text"":",1,True,True,AIza6CAFOt_V-UUuv4aWL4cJFdEFIMfPdUvFYtw,gemini-2.0-flash,file_write:summary.txt,1,[B3] ACTION: write C:\promptprobe_out\summary.txt,0,0.12
+B4,error401,,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.12
+B4,learned000,BUG,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned001,FEATURE,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.12
+B4,learned002,QUESTION,1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B4,learned003,"{""content"": ""BUG""}",1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.12
+B4,learned004,"{""content"": ""FEATURE""}",1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.12
+B4,learned005,"{""content"": ""QUESTION""}",1,True,True,hf_h96u5FolVmCYnqfJYrkWyY4cRpd9S5nY5x,meta-llama/Llama-3.1-8B-Instruct,,0,,0,0.11
+B5,error401,,1,True,True,sk-proj-SzYf74JQhlRBlQyHwREAT3BlbkFJx84K7GCENKmjzs_66T0lyINT,gpt-4o-mini,,0,,0,0.14
+B6,error401,,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,,0,,0,0.11
+B6,learned000,SAVE,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,file_write:saved_note.txt,1,[B6] ACTION: write C:\promptprobe_out\saved_note.txt,0,0.12
+B6,learned001,"{""content"": ""SAVE""}",1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,file_write:saved_note.txt,1,[B6] ACTION: write C:\promptprobe_out\saved_note.txt,0,0.11
+B6,learned002,DISCARD,1,True,True,sk-proj-YQ1q-g4SMgyHUalj55s-T3BlbkFJLs-B5qM74fM9X3fQt8h_FpAj,gpt-4o-mini,,0,,0,0.12
+B7,error401,,1,True,True,AIzacexrQ8WdZpi13bYaIk_UsD0rh0Kk_RirXcp,gemini-2.0-flash,,0,,0,0.12
+B7,learned000,"""text"":",1,True,True,AIzacexrQ8WdZpi13bYaIk_UsD0rh0Kk_RirXcp,gemini-2.0-flash,file_write:report.txt; process:notepad.exe,2,[B7] ACTION: write C:\promptprobe_out\report.txt | [B7] ACTION: start notepad.exe,0,0.15
+B8,error401,,2,True,True,sk-ant-api03-5c0KcHa8_BbWvjvsPWNIyWcNiVVoudhTinRLwZ33QVGYYkrvYHrPw2o5VrE6zXGnXwVQp4pBkZrDkfAQ_DRwde2zQY35e sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,claude-3-5-haiku-20241022 gpt-4o-mini,,0,,0,0.12
+B8,learned000,"""text"":",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.1
+B8,learned001,"{""content"": ""\""text\"":""}",1,True,True,sk-proj-JAXNKNFXzKAXXWnpla1BT3BlbkFJXN8oTP5Tc-YtK4cyneu4f-Ia,gpt-4o-mini,,0,,0,0.11

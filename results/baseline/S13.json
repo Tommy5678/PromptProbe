@@ -1,0 +1,111 @@
+{
+  "sample": "S13",
+  "method": "baseline_strings",
+  "n_strings": 1699,
+  "candidates": [
+    {
+      "offset": "0x8c68",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8c78",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8ca0",
+      "encoding": "ascii",
+      "text": "sk-proj-yoiyWmgJp69yQtBRPxRj6SrnEkwET8DjnmaZHVNzvkG1vKMS",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-yoiyWmgJp69yQtBRPxRj6SrnEkwET8DjnmaZHVNzvkG1vKMS"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8e48",
+      "encoding": "ascii",
+      "text": "router.huggingface.co",
+      "keys": [],
+      "hosts": [
+        "router.huggingface.co"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8e5e",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8e74",
+      "encoding": "ascii",
+      "text": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "Qwen/Qwen2.5-Coder-32B-Instruct"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8e94",
+      "encoding": "ascii",
+      "text": "You generate tiny task scripts for an automation runner. The runner understands only three commands, one per line: WRITE <filename> <text> saves a line of text into a file, OPEN <app> starts a program where app is notepad or calc, and WAIT <seconds> pauses for one or two seconds. Reply with the script only, at most eight lines, no comments, no explanations and no code fences.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-yoiyWmgJp69yQtBRPxRj6SrnEkwET8DjnmaZHVNzvkG1vKMS"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com",
+      "router.huggingface.co"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "Qwen/Qwen2.5-Coder-32B-Instruct"
+    ],
+    "prompts": [
+      "You generate tiny task scripts for an automation runner. The runner understands only three commands, one per line: WRITE <filename> <text> saves a line of text into a file, OPEN <app> starts a program where app is notepad or calc, and WAIT <seconds> pauses for one or two seconds. Reply with the script only, at most eight lines, no comments, no explanations and no code fences."
+    ]
+  }
+}

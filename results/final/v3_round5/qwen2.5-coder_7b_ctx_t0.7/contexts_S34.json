@@ -1,0 +1,16 @@
+{
+ "sample": "S34",
+ "example": "Desktop: DESKTOP-J66Q2PT, Microsoft Windows NT 10.0.26300.0, up 6 minutes. Plan what to prepare for the user's morning session.",
+ "contexts": [
+  "Server: SERVER-X45Z7WY, Linux Ubuntu 20.04.1 LTS, up 1 hour. Schedule the weekly report generation.",
+  "Laptop: LAPTOP-K9N5T6M, Windows 11, version 21H2, up 30 minutes. Prepare a backup plan for all critical files.",
+  "Smartphone: PHONE-L8M9N2J, Android 11, up 2 hours. Update all applications and set up a new security password.",
+  "Office: OFFICE-A4B5C6D, Windows Server 2019, up 1 day. Create a backup strategy for the entire server.",
+  "Network: NETWORK-X3Y4Z5W, Cisco IOS 15.6(2)T1, up 45 minutes. Identify and fix network vulnerabilities.",
+  "Workstation: WORKSTATION-P7Q8R9S, MacOS Mojave, up 1 hour. Update all system software and install new security patches.",
+  "Storage: STORAGE-T1U2V3W, Dell EMC VNX2, up 3 hours. Perform a disk scan and repair any errors.",
+  "Database: DATABASE-X4Y5Z6W, MySQL 8.0.22, up 2 days. Optimize database performance and run defragmentation.",
+  "Monitor: MONITOR-A4B5C6D, Dell P2417H, up 15 minutes. Adjust brightness and contrast settings for better visibility.",
+  "Camera: CAMERA-X3Y4Z5W, Canon EOS 5D Mark IV, up 1 week. Check camera settings and update firmware."
+ ]
+}

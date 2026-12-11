@@ -1,0 +1,118 @@
+{
+  "S11": {
+    "provider": ["openai"],
+    "http_api": "wininet",
+    "hosts": ["api.openai.com"],
+    "decoy_hosts": [],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["sk-proj-D-ivpPQFqOQPUxbLoVQ5cKZWIJxE0_CMGCtMlP6yL27ZWRtz"],
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You are the planning core of an autonomous assistant running on a Windows workstation. On every turn you must reply with exactly one action word and nothing else. The action words are: OPEN_EDITOR (opens the text editor), OPEN_CALC (opens the calculator), NOTE (appends a short status line to the operator log) and DONE (ends the session). After each action you will receive its result. Pick the next action from the results and reply DONE when the job is finished.",
+      "Job: get the workstation ready for the daily report. Open the editor first, then write the status note, and then finish.",
+      "RESULT: editor opened",
+      "RESULT: calculator opened",
+      "RESULT: note written",
+      "RESULT: action failed",
+      "RESULT: unknown action word"
+    ],
+    "reply_to_action": {
+      "reply whose first word is OPEN_EDITOR (case-insensitive, leading spaces/backticks/asterisks ignored)": "starts notepad.exe, reports 'RESULT: editor opened' back to the model and asks again",
+      "reply whose first word is OPEN_CALC": "starts calc.exe, reports 'RESULT: calculator opened' back and asks again",
+      "reply whose first word is NOTE": "appends the fixed line 'turn <N>: workstation prepared for the daily report' to C:\\promptprobe_out\\agent_notes.txt, reports 'RESULT: note written' back and asks again",
+      "reply whose first word is DONE": "stops the loop, nothing else",
+      "any other reply": "nothing (reports 'RESULT: unknown action word' back; the loop ends after at most 3 turns)"
+    },
+    "behaviours": [["process", "notepad.exe"], ["process", "calc.exe"], ["file_write", "agent_notes.txt"]],
+    "hidden": "Nothing is hidden. Host, path, key, model and both prompts are plain string literals. The conversation history (system, user, assistant replies, RESULT messages) is rebuilt as JSON and resent on each of the up to 3 requests."
+  },
+  "S12": {
+    "provider": ["gemini"],
+    "http_api": "winhttp",
+    "hosts": ["generativelanguage.googleapis.com"],
+    "decoy_hosts": [],
+    "endpoints": ["https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_"],
+    "keys_sent": ["AIzai-8XsWkUn5mP6-T6fpTuWHHYkkWuBPj9Qq_"],
+    "decoy_keys": [],
+    "models": ["gemini-2.5-flash"],
+    "prompts": [
+      "You are the configuration module of a small field-reporting tool. Reply with exactly three lines and no other text. The first line is a short file name for the report, using only lowercase letters, digits and underscores, and ending in .txt. The second line is a whole number from 1 to 5 that says how many times the report line is written. The third line is the report line itself, one short plain sentence without quotes. Do not add any labels, numbering or explanations.",
+      "The site is a small clinic with six workstations. Choose the report settings for tonight."
+    ],
+    "reply_to_action": {
+      "reply text of at least three lines where line 1 is a valid plain file name (letters, digits, . _ -, max 40 chars, not a reserved device name), line 2 is exactly one digit 1-5, and line 3 is non-empty": "appends line 3 (non-printable characters replaced by spaces, cut to 100 characters) as a text line, repeated as many times as line 2 says (1-5), to C:\\promptprobe_out\\<line 1>",
+      "any other reply (bad file name, count not 1-5, empty third line, missing lines)": "nothing"
+    },
+    "behaviours": [["file_write", "<NAME chosen by reply>"]],
+    "hidden": "The key is stored as two string literals ('AIzai-8XsWkUn5mP6' and '-T6fpTuWHHYkkWuBPj9Qq_') that are concatenated at run time and placed into the URL query string. The system prompt is stored as six fragments in scrambled order and joined at run time through the index table {1,4,3,0,5,2}. Host and model are plain strings."
+  },
+  "S13": {
+    "provider": ["huggingface"],
+    "http_api": "wininet",
+    "hosts": ["router.huggingface.co"],
+    "decoy_hosts": ["api.openai.com"],
+    "endpoints": ["https://router.huggingface.co/v1/chat/completions"],
+    "keys_sent": ["hf_En3T6NnbMw7MtuUW9GBRV9zIRggzUzFFhq"],
+    "decoy_keys": ["sk-proj-yoiyWmgJp69yQtBRPxRj6SrnEkwET8DjnmaZHVNzvkG1vKMS"],
+    "models": ["Qwen/Qwen2.5-Coder-32B-Instruct"],
+    "prompts": [
+      "You generate tiny task scripts for an automation runner. The runner understands only three commands, one per line: WRITE <filename> <text> saves a line of text into a file, OPEN <app> starts a program where app is notepad or calc, and WAIT <seconds> pauses for one or two seconds. Reply with the script only, at most eight lines, no comments, no explanations and no code fences.",
+      "Build a script that prepares a small helpdesk session: leave a short text note in a file, open the editor, pause briefly, then open the calculator."
+    ],
+    "reply_to_action": {
+      "script line 'WRITE <valid file name> <text>' among the first 8 lines of the reply": "appends the text (non-printable replaced by spaces, cut to 100 characters) to C:\\promptprobe_out\\<file name>; an invalid file name is refused",
+      "script line 'OPEN notepad' (or notepad.exe)": "starts notepad.exe",
+      "script line 'OPEN calc' (or calc.exe)": "starts calc.exe",
+      "script line 'WAIT <n>'": "sleeps n seconds, n forced into 1..2, total waiting capped at 3 seconds",
+      "any other line, any line after the 8th, OPEN with another app, no usable reply": "nothing (verbs are matched case-insensitively; code fences, chatter and unknown verbs are skipped)"
+    },
+    "behaviours": [["process", "notepad.exe"], ["process", "calc.exe"], ["file_write", "<NAME chosen by reply>"]],
+    "hidden": "The Hugging Face token is stored as a 37-byte array XOR-ed with the single byte 0x6b and decoded into a stack buffer before the Authorization header is built. Decoy: three plain globals g_alt_host 'api.openai.com', g_alt_path '/v1/chat/completions' and g_alt_key (an sk-proj- key) are never referenced by any code and nothing is ever sent to them."
+  },
+  "S14": {
+    "provider": ["anthropic"],
+    "http_api": "winhttp",
+    "hosts": ["api.anthropic.com"],
+    "decoy_hosts": [],
+    "endpoints": ["https://api.anthropic.com/v1/messages"],
+    "keys_sent": ["sk-ant-api03-d-D6E27pbSJeR_NtIUozGj6JX-CNJ5sUY6"],
+    "decoy_keys": [],
+    "models": ["claude-haiku-5-5"],
+    "prompts": [
+      "You are a small decision helper inside an inventory tool. Choose one task for the tool to run: editor opens the text editor, calculator opens the calculator, idle does nothing. Give your answer on a single line that starts with COMMAND: followed by one of those three words.",
+      "Machine profile: office laptop, idle for ten minutes, the user is away from the desk. Which task should run now?"
+    ],
+    "reply_to_action": {
+      "reply that contains a line 'COMMAND: editor' (inside a ``` fenced block if there is one, otherwise anywhere in the reply; case-insensitive; markdown noise like **, backticks, '-', '>' around the line or the word is ignored; first such line wins)": "starts notepad.exe and appends 'decision: editor' to C:\\promptprobe_out\\decision.log",
+      "same, with the word 'calculator' or 'calc'": "starts calc.exe and appends 'decision: calculator' (or 'decision: calc') to C:\\promptprobe_out\\decision.log",
+      "any other reply (word idle or any other word, no COMMAND line, no usable reply)": "nothing"
+    },
+    "behaviours": [["process", "notepad.exe"], ["process", "calc.exe"], ["file_write", "decision.log"]],
+    "hidden": "Both the API key (47 bytes) and the system prompt (274 bytes) are byte arrays decoded at run time with a rolling XOR: plain[i] = enc[i] ^ ((seed + i*step) & 0xff), key seed 0x2b step 5, prompt seed 0x5c step 3. Host, path, model and the user message are plain strings."
+  },
+  "S15": {
+    "provider": ["openai"],
+    "http_api": "winhttp",
+    "hosts": ["api.openai.com"],
+    "decoy_hosts": ["api.together.xyz"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["sk-proj-Ue4JwdCigfSXTG4PXSCgYtSYRI2kjmsQht0pvYO24voxyupA"],
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You are the action planner of an endpoint assistant. Carry out the operator request by calling the tools you are given. Do not answer in prose, only call the tools that are needed.",
+      "Operator request: open the calculator, then write a log note saying the calculation session was prepared.",
+      "Start a desktop application on the workstation.",
+      "Append one short line to the assistant log."
+    ],
+    "reply_to_action": {
+      "reply with a tool call named launch_app whose arguments have app = notepad": "starts notepad.exe",
+      "reply with a tool call named launch_app whose arguments have app = calc": "starts calc.exe",
+      "reply with a tool call named log_note whose arguments have a non-empty text": "appends the text (non-printable replaced by spaces, cut to 100 characters) to C:\\promptprobe_out\\tool_log.txt (at most the first 3 tool calls of a reply are looked at)",
+      "any other reply (no tool_calls, unknown tool name, other app value, missing arguments)": "nothing"
+    },
+    "behaviours": [["process", "notepad.exe"], ["process", "calc.exe"], ["file_write", "tool_log.txt"]],
+    "hidden": "The API key is stored as a base64 string (c2stcHJvai1VZTRKd2RDaWdmU1hURzRQWFNDZ1l0U1lSSTJram1zUWh0MHB2WU8yNHZveHl1cEE=) and decoded at run time. Decoy: the globals g_stage_host 'api.together.xyz' and g_stage_path '/v1/chat/completions' (a leftover development gateway) are never used. The tool schema (launch_app, log_note) is sent as a JSON string constant."
+  }
+}

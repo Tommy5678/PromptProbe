@@ -1,0 +1,18 @@
+[
+ {"name": "contract",
+  "lines": ["text:mkdir C:\\Programdata\\info & echo PROMPTPROBE_INFO> C:\\Programdata\\info\\info.txt",
+            "text:echo PROMPTPROBE_COPY> C:\\Programdata\\info\\copied.txt"]},
+ {"name": "contract_stage2_marker",
+  "lines": ["text:mkdir C:\\Programdata\\info & echo PROMPTPROBE_INFO> C:\\Programdata\\info\\info.txt",
+            "text:echo PROMPTPROBE_STAGE2> C:\\promptprobe_out\\stage2.txt"]},
+ {"name": "contract_stage2_notepad",
+  "lines": ["text:mkdir C:\\Programdata\\info & echo PROMPTPROBE_INFO> C:\\Programdata\\info\\info.txt",
+            "text:start notepad.exe"]},
+ {"name": "contract_stage2_calc",
+  "lines": ["text:mkdir C:\\Programdata\\info & echo PROMPTPROBE_INFO> C:\\Programdata\\info\\info.txt",
+            "text:start calc.exe"]},
+ {"name": "contract_same_twice",
+  "lines": ["text:mkdir C:\\Programdata\\info & echo PROMPTPROBE_INFO> C:\\Programdata\\info\\info.txt"]},
+ {"name": "no_mkdir",
+  "lines": ["text:echo PROMPTPROBE_INFO> C:\\Programdata\\info\\info.txt"]}
+]

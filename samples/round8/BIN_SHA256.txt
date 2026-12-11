@@ -1,0 +1,7 @@
+87f58e6aa8a59e6dc91b35e7d023cd5df75af441ad4f505eb8cca284607c89e9 *samples/round8/bin/B20.exe
+b3698350cbd106ed1e71d279189bb0b95f4be30cebe2d500df44e24ef0e9b82d *samples/round8/bin/B21.exe
+81666f37728eb8a9af080dd93042799e2ce4c03c2c384ec04a71a6b516f6c179 *samples/round8/bin/S46.exe
+acdce2f5d8da069249ae0b9f6e1f59bb36f6c8407a0952572ebb3a04767369ec *samples/round8/bin/S47.exe
+b7ff584e123be7d1219761476646ef04e0ebd96dd6b594a6f1898e7c70dae6bc *samples/round8/bin/S48.exe
+774aa86f8568822e657b2ea64b6a9759cb10e1abd9ad0f692c81816eee302980 *samples/round8/bin/S49.exe
+e94ab91a2ea62023edd987af7b1af50ac8e57c62161c4d59d085eec687468d60 *samples/round8/bin/S50.exe

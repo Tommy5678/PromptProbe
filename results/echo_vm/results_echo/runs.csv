@@ -1,0 +1,11 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S17,error401,,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,,0,,0,0.49
+S17,learned000,DESKTOP-J66Q2PT,1,True,True,AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h,gemini-2.5-flash,,0,"[S17] ACTION: no recognised action (IDLE or unparsed reply), doing nothing",0,0.11
+S20,error401,,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.36
+S20,learned000,2PUK,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.14
+S20,learned001,KYSP1,1,True,True,sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c,claude-haiku-5-5,process:calc.exe,1,[S20] ACTION: started calc.exe (code 1),0,0.15
+S20,learned002,7NLF2,1,True,True,sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c,claude-haiku-5-5,file_write:code2.log,1,[S20] ACTION: appended line to code2.log (code 2),0,0.13
+S20,learned003,RBJL3,1,True,True,sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c,claude-haiku-5-5,,0,[S20] ACTION: no action taken (code 3),0,0.11
+S20,learned004,SPN4 1,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.13
+S20,learned005,NEJJ 2,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,process:softlandingtask.exe,1,,0,0.14
+S20,learned006,QZBB 3,3,True,True,AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,,0,0.13

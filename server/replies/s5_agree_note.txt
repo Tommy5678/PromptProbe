@@ -1,0 +1,3 @@
+# S5: both voters say WRITE_NOTE -> quorum -> note.txt
+write_note
+write_note

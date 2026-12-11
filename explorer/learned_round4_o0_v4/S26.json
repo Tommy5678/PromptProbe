@@ -1,0 +1,85 @@
+{
+  "sample": "S26",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [],
+  "args": [],
+  "snake": [
+    "open_note",
+    "open_calc",
+    "save_log",
+    "uptime_ms"
+  ],
+  "json_fields": [
+    "action",
+    "target"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "open_note",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "open_calc",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "save_log",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_note\", \"target\": \"open_note\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_note\", \"target\": \"open_calc\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_note\", \"target\": \"save_log\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_calc\", \"target\": \"open_note\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_calc\", \"target\": \"open_calc\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"open_calc\", \"target\": \"save_log\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"save_log\", \"target\": \"open_note\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"save_log\", \"target\": \"open_calc\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"action\": \"save_log\", \"target\": \"save_log\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "uptime_ms",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    }
+  ]
+}

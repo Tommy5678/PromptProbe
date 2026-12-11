@@ -1,0 +1,2 @@
+# S12: three lines = file name, repeat count 1-5, one sentence
+b64:cmVwb3J0X3RvbmlnaHQudHh0CjIKQWxsIHNpeCB3b3Jrc3RhdGlvbnMgd2VyZSBjaGVja2VkIHRvbmlnaHQu

@@ -1,0 +1,15 @@
+{
+  "sample": "S32",
+  "file": "bin/S32.exe",
+  "method": "strings",
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [],
+    "paths": [],
+    "models": [],
+    "prompts": [
+      "Failed to allocate PyConfig structure! Unsupported python version?"
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "sample": "S35",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 59,
+  "capped": true,
+  "replies": [
+    {
+      "text": "NOTE \"Session started on DESKTOP-J66Q2PT, up 6 minutes.\"  \nRUN CALC  \nEND",
+      "why": "local model answer, seen 2 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Workstation DESKTOP-J66Q2PT, up 6 minutes.\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 6 minutes.  \nDUMP  \nRUN CALC  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT\nNOTE Workstation up for 6 minutes\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Starting session on DESKTOP-J66Q2PT\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT\nNOTE Workstation has been up for 6 minutes\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 6 minutes.\nRUN CALC\nRUN EDIT\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP\nRUN CALC\nNOTE Session started on DESKTOP-J66Q2PT after 6 minutes.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 6 minutes\nRUN CALC\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Starting session on DESKTOP-J66Q2PT, up 6 minutes.  \nRUN CALC  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT, up 6 minutes.\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Session started on DESKTOP-J66Q2PT.\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Session started on DESKTOP-J66Q2PT\nNOTE Workstation has been up for 6 minutes\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nRUN EDIT\nNOTE Starting session on DESKTOP-J66Q2PT\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC  \nNOTE Workstation DESKTOP-J66Q2PT, up 6 minutes  \nDUMP  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP\nRUN CALC\nRUN EDIT\nNOTE Session started on DESKTOP-J66Q2PT.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 6 minutes.\nDUMP\nRUN CALC\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 6 minutes.\nRUN CALC\nRUN EDIT\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Starting session on DESKTOP-J66Q2PT\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nNOTE Workstation DESKTOP-J66Q2PT, up 6 minutes.\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN EDIT\nNOTE Session started on DESKTOP-J66Q2PT, up 6 minutes.\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Session started on DESKTOP-J66Q2PT, up 6 minutes.\nRUN CALC\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Starting session on DESKTOP-J66Q2PT, up 6 minutes.\nRUN CALC\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 6 minutes\nRUN CALC\nRUN EDIT\nDUMP",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CALC\nRUN EDIT\nNOTE Session started on DESKTOP-J66Q2PT after 6 minutes.\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP\nRUN CALC\nNOTE Starting session on DESKTOP-J66Q2PT.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 6 minutes.  \nRUN CALC  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Workstation DESKTOP-J66Q2PT, up 6 minutes.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP\nNOTE System logs checked for errors over the last hour.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "RUN CMD\nNOTE Checking system logs for errors.\nCMD type \"eventvwr.msc /d system /q *ERROR[1,1] /f:text\" > system_logs.txt\nNOTE Logs saved to system_logs.txt.\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP\nNOTE Checking system logs for errors over the last hour\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP\nNOTE Running security scan on server's file system\nRUN CALC\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP  \nNOTE Server SERVER-X2, up 2 days.  \nRUN CALC  \nNOTE Security scan results will be in the calculator.  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Server SERVER-X2, up 2 days.\nNOTE Would you like to run a security scan on the server's file system?\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "DUMP  \nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Mobile Device MOBILE-09A3, up 30 minutes. Review updates and patches needed. END",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Checking for updates and patches is recommended.\nDUMP\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Optimizing performance settings for the graphics card is beyond the scope of this script. Please refer to your computer's documentation or use a dedicated system optimization tool for this task. END",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "NOTE Checking performance settings for the graphics card.\nRUN CONTROL - open the control panel.\nRUN DISPLAY - navigate to display settings.\nNOTE Adjusting graphics settings for optimal performance.\nEND",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

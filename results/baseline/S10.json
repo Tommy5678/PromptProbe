@@ -1,0 +1,97 @@
+{
+  "sample": "S10",
+  "method": "baseline_strings",
+  "n_strings": 1594,
+  "candidates": [
+    {
+      "offset": "0x8858",
+      "encoding": "ascii",
+      "text": "api.anthropic.com",
+      "keys": [],
+      "hosts": [
+        "api.anthropic.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x886c",
+      "encoding": "ascii",
+      "text": "/v1/messages",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/messages"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8880",
+      "encoding": "ascii",
+      "text": "sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1",
+      "keys": [
+        [
+          "anthropic",
+          "sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x88ec",
+      "encoding": "ascii",
+      "text": "claude-3-5-haiku-20241022",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "claude-3-5-haiku-20241022"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8920",
+      "encoding": "ascii",
+      "text": "You control a desktop helper. Reply only with a JSON object that has one integer field named op: op 1 opens the text editor, op 2 writes a status note, op 0 does nothing. Never add any other text.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8b0c",
+      "encoding": "ascii",
+      "text": "[S10] could not parse reply, doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [
+      "/v1/messages"
+    ],
+    "models": [
+      "claude-3-5-haiku-20241022"
+    ],
+    "prompts": [
+      "You control a desktop helper. Reply only with a JSON object that has one integer field named op: op 1 opens the text editor, op 2 writes a status note, op 0 does nothing. Never add any other text.",
+      "[S10] could not parse reply, doing nothing"
+    ]
+  }
+}

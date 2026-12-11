@@ -1,0 +1,31 @@
+{
+  "sample": "S10",
+  "n_reply_checks": 2,
+  "words": [
+    {
+      "text": "\"text\":",
+      "kind": "contains"
+    },
+    {
+      "text": "\"op\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "op"
+  ],
+  "values": [
+    "\"text\":"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":",
+      "why": "value word"
+    },
+    {
+      "text": "{\"op\": \"\\\"text\\\":\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

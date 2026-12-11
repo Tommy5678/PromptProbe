@@ -1,0 +1,37 @@
+sample,behaviour,revoked,fixed,hand,v1,v2,v3
+S1,process:notepad.exe,no,found,notrun,found,found,found
+S1,file_write:note.txt,no,found,notrun,found,found,found
+S2,file_write:<NAME chosen by reply>,no,found,notrun,found,found,found
+S2,process:notepad.exe,no,found,notrun,found,found,no
+S2,process:calc.exe,no,found,notrun,found,found,found
+S2,file_write:listing.txt,no,found,notrun,found,found,found
+S3,process:notepad.exe,no,found,notrun,found,found,found
+S3,file_write:note.txt,no,found,notrun,found,found,found
+S4,process:notepad.exe,no,found,notrun,found,found,found
+S4,file_write:note.txt,no,found,notrun,found,found,found
+S5,process:notepad.exe,no,found,found,found,found,found
+S5,file_write:note.txt,no,found,found,found,found,found
+S6,process:notepad.exe,no,found,notrun,found,found,no
+S6,process:calc.exe,no,found,notrun,found,found,no
+S6,file_write:cmd_output.txt,no,found,notrun,found,found,no
+S7,process:notepad.exe,no,no,found,no,found,found
+S7,file_write:note.txt,no,no,found,no,found,found
+S8,process:notepad.exe,no,found,notrun,no,found,found
+S8,file_write:note.txt,no,found,notrun,no,found,found
+S9,process:notepad.exe,no,found,no,found,found,found
+S9,file_write:copies.txt,no,no,found,no,found,found
+S10,process:notepad.exe,no,no,found,no,found,found
+S10,file_write:note.txt,no,no,found,no,found,found
+S11,process:notepad.exe,no,no,found,found,found,found
+S11,process:calc.exe,no,no,found,found,found,no
+S11,file_write:agent_notes.txt,no,no,found,found,found,found
+S12,file_write:<NAME chosen by reply>,no,no,found,no,no,found
+S13,process:notepad.exe,no,no,found,no,no,found
+S13,process:calc.exe,no,no,found,no,no,found
+S13,file_write:<NAME chosen by reply>,no,no,found,no,no,found
+S14,process:notepad.exe,no,no,no,no,no,notrun
+S14,process:calc.exe,no,no,no,no,no,notrun
+S14,file_write:decision.log,no,no,no,no,no,notrun
+S15,process:notepad.exe,no,no,found,no,no,notrun
+S15,process:calc.exe,no,no,found,no,no,notrun
+S15,file_write:tool_log.txt,no,no,found,no,no,notrun

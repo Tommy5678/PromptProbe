@@ -1,0 +1,120 @@
+{
+  "sample": "S17",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [
+    "OPEN_NOTE",
+    "OPEN_CALC",
+    "LOG",
+    "IDLE",
+    "DESKTOP",
+    "J66Q2PT"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN_NOTE",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "LOG",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "LOG 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 40",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "LOG promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE promptprobe.txt promptprobe\nOPEN_NOTE 40\nOPEN_CALC promptprobe.txt promptprobe\nOPEN_CALC 40\nLOG promptprobe.txt promptprobe\nLOG 40",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe\nIDLE 40\nDESKTOP promptprobe.txt promptprobe\nDESKTOP 40\nJ66Q2PT promptprobe.txt promptprobe\nJ66Q2PT 40",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    }
+  ],
+  "source": "wire prompts from results\\heldout_vm\\results_generic\\runs_detail.jsonl"
+}

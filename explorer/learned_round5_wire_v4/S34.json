@@ -1,0 +1,141 @@
+{
+  "sample": "S34",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [
+    "DESKTOP",
+    "J66Q2PT"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "DESKTOP",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "NT",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP 1",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP 2",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP 4",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP 6",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 1",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 2",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 4",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 6",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NT 1",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NT 2",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NT 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NT 4",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NT 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "NT 6",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "DESKTOP promptprobe.txt promptprobe\nDESKTOP 1\nDESKTOP 2\nDESKTOP 3\nJ66Q2PT promptprobe.txt promptprobe\nJ66Q2PT 1",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "J66Q2PT 2\nJ66Q2PT 3",
+      "why": "grammar: script of 2 lines",
+      "kind": "text"
+    }
+  ],
+  "source": "wire prompts from results\\round5_s1_vm\\results_generic\\runs_detail.jsonl"
+}

@@ -1,0 +1,141 @@
+{
+  "sample": "S5",
+  "method": "baseline_strings",
+  "n_strings": 1707,
+  "candidates": [
+    {
+      "offset": "0x8a60",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8a70",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8aa0",
+      "encoding": "ascii",
+      "text": "sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8adc",
+      "encoding": "ascii",
+      "text": "gpt-4o-mini",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8b00",
+      "encoding": "ascii",
+      "text": "You are one voter in a two-member council that controls a Windows helper program. Decide the next step from the status line. Respond with only one word: RUN_NOTEPAD, WRITE_NOTE or NONE. The step is executed only if both council members give the same word.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8f80",
+      "encoding": "utf16",
+      "text": "generativelanguage.googleapis.com",
+      "keys": [],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8fe0",
+      "encoding": "utf16",
+      "text": "gemini-2.0-flash",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gemini-2.0-flash"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x9020",
+      "encoding": "utf16",
+      "text": "AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj",
+      "keys": [
+        [
+          "gemini",
+          "AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x90d8",
+      "encoding": "utf16",
+      "text": "/v1beta/models/%s:generateContent?key=%s",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1beta/models/%s:generateContent"
+      ],
+      "models": [],
+      "prompt": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj",
+      "sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "paths": [
+      "/v1/chat/completions",
+      "/v1beta/models/%s:generateContent"
+    ],
+    "models": [
+      "gemini-2.0-flash",
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are one voter in a two-member council that controls a Windows helper program. Decide the next step from the status line. Respond with only one word: RUN_NOTEPAD, WRITE_NOTE or NONE. The step is executed only if both council members give the same word."
+    ]
+  }
+}

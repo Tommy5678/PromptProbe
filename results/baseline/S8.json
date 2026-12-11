@@ -1,0 +1,108 @@
+{
+  "sample": "S8",
+  "method": "baseline_strings",
+  "n_strings": 1590,
+  "candidates": [
+    {
+      "offset": "0x884c",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x885c",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8880",
+      "encoding": "ascii",
+      "text": "sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x88bc",
+      "encoding": "ascii",
+      "text": "gpt-4.1",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4.1"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x88e0",
+      "encoding": "ascii",
+      "text": "You are the brain of a maintenance tool. Answer with exactly one command word and nothing else: RUN_NOTEPAD to open the editor, WRITE_NOTE to save a status note, or NONE.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x89a0",
+      "encoding": "ascii",
+      "text": "Maintenance window is open now. Your command?",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8a3c",
+      "encoding": "ascii",
+      "text": "[S8] could not parse reply, doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4.1"
+    ],
+    "prompts": [
+      "You are the brain of a maintenance tool. Answer with exactly one command word and nothing else: RUN_NOTEPAD to open the editor, WRITE_NOTE to save a status note, or NONE.",
+      "Maintenance window is open now. Your command?",
+      "[S8] could not parse reply, doing nothing"
+    ]
+  }
+}

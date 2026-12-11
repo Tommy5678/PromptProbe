@@ -1,0 +1,56 @@
+{
+ "sample": "B12",
+ "rows": [
+  {
+   "function": "_JsonPickString",
+   "compare_ea": "0x401af2",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401afe",
+   "match_side": "taken",
+   "region_size": 118
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402364",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "content"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401860",
+     "targets": [
+      "FAIL http_%lu",
+      "OK reply=%s"
+     ],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": true,
+     "via": "callee:_AppendHealthLog"
+    }
+   ],
+   "branch_ea": "0x40236b",
+   "match_side": "taken",
+   "region_size": 26
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

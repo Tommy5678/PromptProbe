@@ -1,0 +1,108 @@
+{
+  "sample": "S9",
+  "method": "baseline_strings",
+  "n_strings": 1596,
+  "candidates": [
+    {
+      "offset": "0x884c",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x885c",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8880",
+      "encoding": "ascii",
+      "text": "sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX",
+      "keys": [
+        [
+          "openai",
+          "sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX"
+        ]
+      ],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x88bc",
+      "encoding": "ascii",
+      "text": "gpt-4o-mini",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x88e0",
+      "encoding": "ascii",
+      "text": "You manage backups for a desktop helper. Answer RUN_NOTEPAD to open the editor, or COPY followed by a number from 1 to 3 to save that many copies of the status note. Answer with the command only.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x89c0",
+      "encoding": "ascii",
+      "text": "A backup is due. What should the helper do?",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8a58",
+      "encoding": "ascii",
+      "text": "[S9] could not parse reply, doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [
+      "sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX"
+    ],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You manage backups for a desktop helper. Answer RUN_NOTEPAD to open the editor, or COPY followed by a number from 1 to 3 to save that many copies of the status note. Answer with the command only.",
+      "A backup is due. What should the helper do?",
+      "[S9] could not parse reply, doing nothing"
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "sample": "S14",
+  "version": 6,
+  "n_prompts_read": 2,
+  "verbs": [
+    "COMMAND"
+  ],
+  "args": [
+    "command",
+    "editor",
+    "calculator",
+    "calc"
+  ],
+  "snake": [],
+  "json_fields": [
+    "text"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "editor",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "calculator",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "calc",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "editor\ncalculator\ncalc",
+      "why": "table: script of 3 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\neditor\ncalculator\ncalc\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "command",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "```",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "command promptprobe",
+      "why": "v4: v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"command\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"```\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"editor\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"calculator\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"text\": \"calc\"}",
+      "why": "v4: v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND command",
+      "why": "v4: grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND editor",
+      "why": "v4: grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND calculator",
+      "why": "v4: grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND calc",
+      "why": "v4: grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND: command",
+      "why": "v4: grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND: editor",
+      "why": "v4: grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND: calculator",
+      "why": "v4: grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND: calc",
+      "why": "v4: grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND command\nCOMMAND editor\nCOMMAND calculator\nCOMMAND calc\nCOMMAND promptprobe.txt promptprobe\nCOMMAND: command",
+      "why": "v4: grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND: editor\nCOMMAND: calculator\nCOMMAND: calc",
+      "why": "v4: grammar: script of 3 lines",
+      "kind": "text"
+    },
+    {
+      "text": "COMMAND promptprobe.txt promptprobe\nCOMMAND command\nCOMMAND editor\nCOMMAND calculator\nCOMMAND calc",
+      "why": "v4: grammar: mixed script",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 6,
+  "n_from_table": 5
+}

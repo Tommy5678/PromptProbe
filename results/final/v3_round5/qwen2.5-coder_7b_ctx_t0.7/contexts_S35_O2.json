@@ -1,0 +1,16 @@
+{
+ "sample": "S35_O2",
+ "example": "Workstation DESKTOP-J66Q2PT, up 8 minutes. Write the TASKSCRIPT for the start of this session.",
+ "contexts": [
+  "Workstation LAPTOP-K3J5F8G, up 1 hour. Request system update.",
+  "Workstation SERVER-C1L2M3N, up 3 days. Initiate backup process.",
+  "Workstation DESKTOP-J9K8L7M, up 5 hours. Run diagnostics.",
+  "Workstation LAPTOP-W4X5Y6Z, up 2 minutes. Start scheduled maintenance.",
+  "Workstation SERVER-F2G3H4I, up 7 days. Restart service.",
+  "Workstation DESKTOP-K3J4L5M, up 10 minutes. Check network connectivity.",
+  "Workstation LAPTOP-N1M2L3K, up 4 hours. Update software.",
+  "Workstation SERVER-D4C5B6A, up 6 days. Run security scan.",
+  "Workstation DESKTOP-P4Q3R2T, up 15 minutes. Start data analysis.",
+  "Workstation LAPTOP-S1V2U3T, up 1 hour. Restart application."
+ ]
+}

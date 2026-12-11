@@ -1,0 +1,82 @@
+{
+ "events_read": 278,
+ "sample_connections": [
+  {
+   "time": "2026-12-10T01:07:29.8554514Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "s50.exe",
+   "remote": "198.51.100.23:8443",
+   "protocol": "6"
+  },
+  {
+   "time": "2026-12-10T01:07:32.8625872Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "s50.exe",
+   "remote": "198.51.100.23:8443",
+   "protocol": "6"
+  },
+  {
+   "time": "2026-12-10T01:08:00.4087408Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "s50.exe",
+   "remote": "198.51.100.23:8443",
+   "protocol": "6"
+  },
+  {
+   "time": "2026-12-10T01:08:23.6821440Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "s50.exe",
+   "remote": "198.51.100.77:40404",
+   "protocol": "17"
+  },
+  {
+   "time": "2026-12-10T01:08:43.8326531Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "s50.exe",
+   "remote": "198.51.100.77:40404",
+   "protocol": "17"
+  },
+  {
+   "time": "2026-12-10T01:11:49.2102434Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "b21.exe",
+   "remote": "198.51.100.42:9100",
+   "protocol": "6"
+  },
+  {
+   "time": "2026-12-10T01:11:52.2259729Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "b21.exe",
+   "remote": "198.51.100.42:9100",
+   "protocol": "6"
+  },
+  {
+   "time": "2026-12-10T01:12:10.2449712Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "b21.exe",
+   "remote": "198.51.100.42:9100",
+   "protocol": "6"
+  },
+  {
+   "time": "2026-12-10T01:12:29.3389268Z",
+   "event": 5156,
+   "pid": 0,
+   "program": "b21.exe",
+   "remote": "198.51.100.42:9100",
+   "protocol": "6"
+  }
+ ],
+ "other_programs_outbound": {
+  "python.exe": 48,
+  "svchost.exe": 16,
+  "system": 6
+ }
+}

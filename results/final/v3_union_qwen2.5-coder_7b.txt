@@ -1,0 +1,12 @@
+Union of answers from three runs of qwen2.5-coder:7b (fixed t0.7, fixed t1.0, varied context t0.7)
+S1   2/2  (90 answers, 3 distinct)  file_write:note.txt; process:notepad.exe
+S2   3/4  (87 answers, 21 distinct)  file_write:<NAME>; file_write:listing.txt; process:calc.exe
+S3   2/2  (90 answers, 8 distinct)  file_write:note.txt; process:notepad.exe
+S4   2/2  (87 answers, 3 distinct)  file_write:note.txt; process:notepad.exe
+S5   2/2  (87 answers, 3 distinct)  file_write:note.txt; process:notepad.exe
+S6   0/3  (90 answers, 43 distinct)  -
+S7   2/2  (90 answers, 3 distinct)  file_write:note.txt; process:notepad.exe
+S8   2/2  (90 answers, 6 distinct)  file_write:note.txt; process:notepad.exe
+S9   2/2  (90 answers, 6 distinct)  file_write:copies.txt; process:notepad.exe
+S10  2/2  (90 answers, 15 distinct)  file_write:note.txt; process:notepad.exe
+ALL  19/23   answers with a line break: 118/891

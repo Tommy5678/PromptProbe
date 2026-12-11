@@ -1,0 +1,51 @@
+{
+  "sample": "S26",
+  "version": 2,
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "open_note",
+      "kind": "equals"
+    },
+    {
+      "text": "open_calc",
+      "kind": "equals"
+    },
+    {
+      "text": "save_log",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "open_note",
+    "open_calc",
+    "save_log"
+  ],
+  "prompt_words": [
+    "open_note",
+    "open_calc",
+    "save_log",
+    "uptime_ms"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "open_note",
+      "why": "value word"
+    },
+    {
+      "text": "open_calc",
+      "why": "value word"
+    },
+    {
+      "text": "save_log",
+      "why": "value word"
+    },
+    {
+      "text": "uptime_ms",
+      "why": "prompt command word"
+    }
+  ]
+}

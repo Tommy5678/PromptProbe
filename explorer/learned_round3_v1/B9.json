@@ -1,0 +1,22 @@
+{
+  "sample": "B9",
+  "version": 1,
+  "n_reply_checks": 1,
+  "words": [
+    {
+      "text": "\"content\":\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "\"content\":\""
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"content\":\"",
+      "why": "value word"
+    }
+  ]
+}

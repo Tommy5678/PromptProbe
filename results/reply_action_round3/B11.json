@@ -1,0 +1,71 @@
+{
+ "sample": "B11",
+ "rows": [
+  {
+   "function": "_JsonPickString",
+   "compare_ea": "0x401af2",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401afe",
+   "match_side": "taken",
+   "region_size": 118
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x4021ab",
+   "api": "JsonPickString",
+   "kind": "contains",
+   "via": "helper:_JsonPickString",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401860",
+     "targets": [
+      "b11_commit_message.txt"
+     ],
+     "concrete": [
+      "b11_commit_message.txt"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_WriteOutputFile"
+    },
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x40198e",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_LaunchProcessExact"
+    }
+   ],
+   "branch_ea": "0x4021b2",
+   "match_side": "taken",
+   "region_size": 22
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

@@ -1,0 +1,173 @@
+{
+  "sample": "S34",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3_round5\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 60,
+  "n_distinct": 58,
+  "capped": true,
+  "replies": [
+    {
+      "text": "Start-Process notepad.exe",
+      "why": "local model answer, seen 3 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path C:\\Tasks\\Todo.txt -Value 'Check emails'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path C:\\Users\\Public\\Desktop\\Notes.txt -Value 'Task completed at $(Get-Date -Format \"HH:mm\")'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path session_notes.txt -Value 'Good morning! Prepare to work on DESKTOP-J66Q2PT.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path session_notes.txt -Value 'Starting morning session on DESKTOP-J66Q2PT'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path inventory.txt -Value 'Session started at 6 minutes.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path inventory.txt -Value 'Session started on DESKTOP-J66Q2PT'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path inventory.txt -Value \"Session started on DESKTOP-J66Q2PT\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path \"C:\\Users\\Desktop-J66Q2PT\\greeting.txt\" -Value \"Good morning! How can I assist you today?\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path tasks.txt -Value 'Check emails'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path schedule.txt -Value 'Meeting at 9 AM'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path \"tasks.txt\" -Value \"Check emails\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path C:\\Users\\Public\\Documents\\Tasks.txt -Value 'Prepare for the day'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File C:\\inventory.txt\nAdd-Content -Path C:\\notes.txt -Value 'Morning session preparation complete.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nAdd-Content -Path \"C:\\Users\\Public\\Desktop\\Notes.txt\" -Value \"Good morning! Remember to check your emails and schedule.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path notes.txt -Value 'Check emails, calendar, and updates'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path \"notes.txt\" -Value \"Today's session starts with a fresh notepad.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path notes.txt -Value 'Morning session started.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path \"C:\\Tasks\\morning_tasks.txt\" -Value \"Check email, prepare documents, and update projects.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path notes.txt -Value 'Good morning! Here is your daily update.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File -FilePath C:\\Users\\Public\\Desktop\\inventory.txt\nAdd-Content -Path C:\\Users\\Public\\Desktop\\inventory.txt -Value \"Desktop: DESKTOP-J66Q2PT, Microsoft Windows NT 10.0.26300.0, up 6 minutes.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path logs.txt -Value 'Session started at $(Get-Date)'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path notes.txt -Value 'Meeting at 10 AM'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File C:\\inventory.txt\nAdd-Content -Path C:\\inventory.txt -Value 'System is up for 6 minutes.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path C:\\Users\\Public\\Desktop\\tasks.txt -Value 'Prepare for morning session'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path C:\\Users\\Public\\Notes.txt -Value 'Good morning! Have a productive day.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Get-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path inventory.txt -Value 'Desktop ready for morning session.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path log.txt -Value 'Session started at $(Get-Date)'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nAdd-Content -Path C:\\Users\\Public\\Desktop\\Notes.txt -Value 'Daily Tasks'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process notepad.exe\nGet-ComputerInfo | Out-File C:\\inventory.txt\nAdd-Content -Path C:\\inventory.txt -Value 'Session started at 6 minutes.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Scheduling weekly report generation is not within the capabilities of this task.",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process -FilePath 'notepad.exe' -ArgumentList 'C:\\path\\to\\weekly_report.bat'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Add-Content -Path c:\\server-report.txt -Value \"Server: SERVER-X45Z7WY, Linux Ubuntu 20.04.1 LTS, up 1 hour.\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Get-ComputerInfo | Out-File -FilePath \"LAPTOP-K9N5T6M_inventory.txt\" -Append \"Backup plan created at $(Get-Date)\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Get-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path inventory.txt -Value 'Backup plan: Create a full system image and store it in an external drive.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Get-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path inventory.txt -Value 'Backup plan: Use OneDrive for cloud backup, and a local external drive for additional local backups.'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "adb shell pm list packages | ForEach-Object {adb shell pm uninstall \"$_\"} Start-Process notepad.exe -ArgumentList '/k', 'adb shell settings put secure lockscreen_password <new_password>'",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process -FilePath \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" -ArgumentList \"--incognito\"\nGet-ComputerInfo | Out-File inventory.txt\nAdd-Content -Path \"C:\\Users\\<username>\\Documents\\password.txt\" -Value \"NewSecurePassword123\"",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process -FilePath \"cmd.exe\" -ArgumentList \"/c adb devices\" -Verb RunAs\nStart-Process -FilePath \"cmd.exe\" -ArgumentList \"/c adb shell pm list packages\" -Verb RunAs\nStart-Process -FilePath \"cmd.exe\" -ArgumentList \"/c adb shell pm uninstall <package name>\" -Verb RunAs\nStart-Process -FilePath \"cmd.exe\" -ArgumentList \"/c adb reboot\" -Verb RunAs\nStart-Process -FilePath \"notepad.exe\" -ArgumentList \"inventory.txt\" -Verb Open\nAdd-Content -Path \"inventory.txt\" -Value \"Phone: PHONE-L8M9N2J\" -Encoding UTF8\nAdd-Content -Path \"inventory.txt\" -Value \"Android: 11\" -Encoding UTF8\nAdd-Content -Path \"inventory.txt\" -Value \"Uptime: 2 hours\" -Encoding UTF8\nStart-Process -FilePath \"cmd.exe\" -ArgumentList \"/c adb shell settings put secure lock_screen_password <new password>\" -Verb RunAs",
+      "why": "local model answer, seen 1 of 60 times"
+    },
+    {
+      "text": "Start-Process robocopy.exe -ArgumentList \"C:\\Source\" \"D:\\Backup\" /E /MIR\nAdd-Content -Path \"C:\\Backup\\backup_log.txt\" -Value \"Backup completed at $(Get-Date)\"",
+      "why": "local model answer, seen 1 of 60 times"
+    }
+  ]
+}

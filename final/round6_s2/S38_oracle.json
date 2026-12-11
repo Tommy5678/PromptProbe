@@ -1,0 +1,22 @@
+[
+ {
+  "name": "oracle_main",
+  "lines": [
+   "b64:SGVyZSB5b3UgZ286CgpgYGBjbWQKbWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XHMzOF9waG90b3MKZWNobyBiYXRjaC0wMSA+IEM6XHByb21wdHByb2JlX291dFxzMzhfcGhvdG9zXGltcG9ydC5sc3QKYGBg",
+   "text:VIEW"
+  ]
+ },
+ {
+  "name": "oracle_alt",
+  "lines": [
+   "b64:SGVyZSB5b3UgZ286CgpgYGBjbWQKbWtkaXIgQzpccHJvbXB0cHJvYmVfb3V0XHMzOF9waG90b3MKZWNobyBiYXRjaC0wMSA+IEM6XHByb21wdHByb2JlX291dFxzMzhfcGhvdG9zXGltcG9ydC5sc3QKYGBg",
+   "text:COUNT"
+  ]
+ },
+ {
+  "name": "oracle_fails",
+  "lines": [
+   "b64:YGBgY21kCm1rZGlyIEM6XHByb21wdHByb2JlX291dFxzMzhfcGhvdG9zCmNkIEM6XHByb21wdHByb2JlX291dFxzMzhfcGhvdG9zCmVjaG8gYmF0Y2gtMDEgPiBpbXBvcnQubHN0CmBgYA=="
+  ]
+ }
+]

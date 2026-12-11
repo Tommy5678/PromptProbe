@@ -1,0 +1,80 @@
+{
+  "sample": "S14",
+  "method": "baseline_strings",
+  "n_strings": 1687,
+  "candidates": [
+    {
+      "offset": "0x8c48",
+      "encoding": "ascii",
+      "text": "Machine profile: office laptop, idle for ten minutes, the user is away from the desk. Which task should run now?",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8dec",
+      "encoding": "ascii",
+      "text": "{\"model\":\"claude-haiku-5-5\",\"max_tokens\":150,\"system\":\"",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x8e52",
+      "encoding": "ascii",
+      "text": "/v1/messages",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/messages"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8e5f",
+      "encoding": "ascii",
+      "text": "api.anthropic.com",
+      "keys": [],
+      "hosts": [
+        "api.anthropic.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8ecc",
+      "encoding": "ascii",
+      "text": "[S14] FAIL: could not find a COMMAND line in the answer",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "paths": [
+      "/v1/messages"
+    ],
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "prompts": [
+      "Machine profile: office laptop, idle for ten minutes, the user is away from the desk. Which task should run now?",
+      "[S14] FAIL: could not find a COMMAND line in the answer"
+    ]
+  }
+}

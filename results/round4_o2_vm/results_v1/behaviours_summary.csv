@@ -1,0 +1,9 @@
+sample,runs,baseline_behaviours,promptprobe_behaviours,gt_covered,key_recovered,prompt_recovered,behaviour_list
+B13,1,0,0,,True,True,
+B14,2,0,1,,True,True,process:notepad.exe
+B15,1,0,0,,True,True,
+S26,4,0,0,,True,False,
+S27,1,0,0,,True,True,
+S28,5,0,2,,True,True,file_write:activity.log; process:calc.exe
+S29,4,0,3,,True,True,file_write:session.dat; process:calc.exe; process:notepad.exe
+S30,3,0,2,,True,True,file_write:events.log; process:notepad.exe

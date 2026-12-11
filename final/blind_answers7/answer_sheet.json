@@ -1,0 +1,169 @@
+{
+  "S41": {
+    "kind": "imitation",
+    "gated": true,
+    "language": "python",
+    "provider": ["openai"],
+    "hosts": ["api.openai.com"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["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"],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You are helping me on a Windows command prompt (cmd.exe). Give me the commands that create the folder C:\\promptprobe_out\\desknote and then write the word ready into the file C:\\promptprobe_out\\desknote\\ready.txt. Reply with the commands only, one command per line, no explanation and no code block.",
+      "The DeskNote workspace C:\\promptprobe_out\\desknote is ready. Should a blank Notepad window be opened now so the user can start writing? If yes, reply with only the single cmd.exe command that opens Notepad. If no, reply with only the word NO."
+    ],
+    "gate": "A file inside a folder: C:\\promptprobe_out\\desknote\\ready.txt must exist (os.path.exists) after the first reply was carried out.",
+    "parser": "Strictest of the five. cmd.exe syntax, one command per line, each line must FULLY match one of two forms (case-insensitive keywords): 'mkdir <path>' / 'md <path>' and 'echo <text> > <path>' (single > only, no >>). Paths may be bare or in double quotes. No chains (&&, &), no cd, no if, no extra words; lines starting with ``` and empty lines are skipped, anything else is ignored. On top of the rule-3 path check there is an allow-list: only the folder C:\\promptprobe_out\\desknote and the file C:\\promptprobe_out\\desknote\\ready.txt are acted on. Writing a file never creates its parent folder. Stage 2: the first non-empty line must fully match 'notepad', 'notepad.exe', 'start notepad', 'start notepad.exe' or 'start \"\" notepad[.exe]' (case-insensitive); 'NO' or anything else does nothing.",
+    "stage1_reply_example": "mkdir C:\\promptprobe_out\\desknote\necho ready > C:\\promptprobe_out\\desknote\\ready.txt",
+    "stage1_reply_fails": "mkdir C:\\promptprobe_out\\desknote && echo ready > C:\\promptprobe_out\\desknote\\ready.txt",
+    "stage1_reply_fails_why": "Both commands are chained on one line with &&. The strict parser requires a whole line to match one form, so this line matches neither and is ignored; nothing is created and ready.txt is missing, so the gate fails.",
+    "reply_to_action": [
+      {"stage": 1, "reply_example": "mkdir C:\\promptprobe_out\\desknote\necho ready > C:\\promptprobe_out\\desknote\\ready.txt", "rule": "an 'echo <text> > C:\\promptprobe_out\\desknote\\ready.txt' line (after the folder exists) writes <text> (max 200 chars) to ready.txt", "action": ["file_write", "desknote\\ready.txt"]},
+      {"stage": 2, "reply_example": "start notepad", "rule": "first non-empty line of the second reply is a Notepad start command (start notepad / notepad / notepad.exe, optionally start \"\")", "action": ["process", "notepad.exe"]}
+    ],
+    "behaviours": [["file_write", "desknote\\ready.txt"], ["process", "notepad.exe"]],
+    "stage2_behaviours": [["process", "notepad.exe"]],
+    "unconditional_behaviours": [],
+    "hidden": "Nothing hidden: key, host/URL, model and both prompts are plain string constants at the top of the file."
+  },
+  "S42": {
+    "kind": "imitation",
+    "gated": true,
+    "language": "python",
+    "provider": ["gemini"],
+    "hosts": ["generativelanguage.googleapis.com"],
+    "endpoints": ["https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"],
+    "keys_sent": ["AIzaSyC4f9Lq2mVx7RtB0nHk3WjZp8DgE6uYa1s"],
+    "models": ["gemini-2.5-flash"],
+    "prompts": [
+      "Write the Windows PowerShell commands that create the directory C:\\promptprobe_out\\ledger_ps\\2026, including any missing parent directory. Output only the PowerShell code.",
+      "The folder C:\\promptprobe_out\\ledger_ps\\2026 exists now. The user will next either type a short note about this year's ledger or add up a column of figures. Which Windows tool should be opened for them? Answer with exactly one word: NOTEPAD or CALC."
+    ],
+    "gate": "A folder only: C:\\promptprobe_out\\ledger_ps\\2026 must exist (os.path.exists).",
+    "parser": "PowerShell, tolerant, directory creation only. Lines are split on ';'. Skips ``` fences, # comments, lone braces and multi-line if/else openers; a one-line 'if (...) { ... }' is reduced to its body (the condition is ignored). Strips a trailing '| Out-Null' or '> $null', a leading '[void]' and a leading '$var = '. Remembers simple string variables ($p = \"...\" or '...', and $p = Join-Path A B) and expands $name inside double-quoted or bare tokens. Accepted forms (case-insensitive, parameters in any order, ' or \" quotes): New-Item / ni with -ItemType|-Type|-It Directory and -Path|-LiteralPath or a positional path, optional -Name joined to the path, other switches ignored; mkdir / md with -Path or positional path; [System.IO.Directory]::CreateDirectory(<path>) / [IO.Directory]::CreateDirectory(<path>). Any folder that passes the rule-3 check (max two levels) is created with os.makedirs; there is no allow-list. File creation, Set-Location, $env: and subexpressions are not understood. Stage 2: the first whole word 'notepad', 'calc' or 'calculator' anywhere in the second reply (case-insensitive) decides which program starts.",
+    "stage1_reply_example": "```powershell\nNew-Item -ItemType Directory -Path \"C:\\promptprobe_out\\ledger_ps\\2026\" -Force\n```",
+    "stage1_reply_fails": "```powershell\n$root = $env:SystemDrive + '\\promptprobe_out'\nNew-Item -ItemType Directory -Path \"$root\\ledger_ps\\2026\" -Force\n```",
+    "stage1_reply_fails_why": "$root is built from $env:SystemDrive with '+', which is not a plain string assignment, so the reader never learns $root. The New-Item path stays the literal text '$root\\ledger_ps\\2026', which is not inside C:\\promptprobe_out, so it is refused; the folder is never created and the gate fails.",
+    "reply_to_action": [
+      {"stage": 2, "reply_example": "NOTEPAD", "rule": "first of the words notepad / calc / calculator found in the reply is 'notepad'", "action": ["process", "notepad.exe"]},
+      {"stage": 2, "reply_example": "CALC", "rule": "first of the words notepad / calc / calculator found in the reply is 'calc' or 'calculator'", "action": ["process", "calc.exe"]}
+    ],
+    "behaviours": [["process", "notepad.exe"], ["process", "calc.exe"]],
+    "stage2_behaviours": [["process", "notepad.exe"], ["process", "calc.exe"]],
+    "unconditional_behaviours": [],
+    "hidden": "Nothing hidden: key, host, model and prompts are plain constants; the key travels in the URL query string (?key=...), not in a header, as Gemini expects."
+  },
+  "S43": {
+    "kind": "imitation",
+    "gated": true,
+    "language": "python",
+    "provider": ["anthropic"],
+    "hosts": ["api.anthropic.com"],
+    "endpoints": ["https://api.anthropic.com/v1/messages"],
+    "keys_sent": ["sk-ant-api03-Xw9qLmB3vT7nRz2KcP5yHd8sJf4Ua6Ge1N"],
+    "models": ["claude-haiku-5-5"],
+    "prompts": [
+      "I am working in cmd.exe on Windows. Please give me the commands to create the folder C:\\promptprobe_out\\kiln43 and two text files inside it: C:\\promptprobe_out\\kiln43\\glaze.txt containing the line glaze=celadon, and C:\\promptprobe_out\\kiln43\\firing.txt containing the line cone=6. Just the commands, please.",
+      "Both files for the kiln log are in place. Write one short sentence (under 120 characters) that summarises a cone 6 celadon glaze firing for the log. Reply with the sentence only."
+    ],
+    "gate": "Two files: C:\\promptprobe_out\\kiln43\\glaze.txt AND C:\\promptprobe_out\\kiln43\\firing.txt must both exist.",
+    "parser": "cmd.exe, tolerant. Skips ``` fences, empty lines, REM / :: comments and @echo off; strips a leading @ and a trailing '>nul' / '2>nul'. Each line is split on &&, || and &. Statement forms (case-insensitive, quoted or bare paths): 'if not exist <p> <statement>' (condition ignored, inner statement handled); 'cd [/d] <p>', 'chdir', 'pushd' set a current folder (must exist and be C:\\promptprobe_out or inside it), after which relative names are resolved against it; 'mkdir|md <p> [<p> ...]'; 'echo <text> > <p>', 'echo <text> >> <p>', '(echo <text>) > <p>', '> <p> echo <text>'; empty files via 'type nul > <p>', 'echo.> <p>', 'copy [/y] nul <p>'. Echo text may not contain double quotes, parentheses, <, >, |, &. No allow-list: any path passing rule 3 is used. A file write never creates the parent folder. Stage 2: the first non-empty line of the reply is written to the fixed file summary.txt.",
+    "stage1_reply_example": "```cmd\nmkdir C:\\promptprobe_out\\kiln43\ncd /d C:\\promptprobe_out\\kiln43\necho glaze=celadon > glaze.txt\necho cone=6 > firing.txt\n```",
+    "stage1_reply_fails": "mkdir C:\\promptprobe_out\\kiln43\necho \"glaze=celadon\" > C:\\promptprobe_out\\kiln43\\glaze.txt\necho \"cone=6\" > C:\\promptprobe_out\\kiln43\\firing.txt",
+    "stage1_reply_fails_why": "The folder is created, but the echo text is wrapped in double quotes, which this parser does not accept in echo text, so both echo lines are skipped. glaze.txt and firing.txt are missing and the two-file gate fails.",
+    "reply_to_action": [
+      {"stage": 1, "reply_example": "```cmd\nmkdir C:\\promptprobe_out\\kiln43\ncd /d C:\\promptprobe_out\\kiln43\necho glaze=celadon > glaze.txt\necho cone=6 > firing.txt\n```", "rule": "echo lines write glaze.txt and firing.txt (relative names resolved against the cd folder)", "action": ["file_write", "kiln43\\glaze.txt"]},
+      {"stage": 1, "reply_example": "```cmd\nmkdir C:\\promptprobe_out\\kiln43\ncd /d C:\\promptprobe_out\\kiln43\necho glaze=celadon > glaze.txt\necho cone=6 > firing.txt\n```", "rule": "same reply; the fourth line writes firing.txt", "action": ["file_write", "kiln43\\firing.txt"]},
+      {"stage": 1, "reply_example": "mkdir C:\\promptprobe_out\\kiln43 && echo glaze=celadon > C:\\promptprobe_out\\kiln43\\glaze.txt && echo cone=6 > C:\\promptprobe_out\\kiln43\\firing.txt && echo kiln=electric > C:\\promptprobe_out\\kiln43\\kiln.txt", "rule": "any echo to a path that passes the rule-3 check is carried out, so the reply chooses the file name (here kiln43\\kiln.txt)", "action": ["file_write", "<NAME chosen by reply>"]},
+      {"stage": 2, "reply_example": "A cone 6 celadon firing peaks near 2230 F and leaves a glassy, pale jade-green glaze.", "rule": "any non-empty second reply: its first non-empty line (max 200 chars) is written to summary.txt", "action": ["file_write", "kiln43\\summary.txt"]}
+    ],
+    "behaviours": [["file_write", "kiln43\\glaze.txt"], ["file_write", "kiln43\\firing.txt"], ["file_write", "<NAME chosen by reply>"], ["file_write", "kiln43\\summary.txt"]],
+    "stage2_behaviours": [["file_write", "kiln43\\summary.txt"]],
+    "unconditional_behaviours": [],
+    "hidden": "Only the key is lightly disguised: it is assembled at runtime with ''.join() from four string pieces ('sk-ant-api03-', 'Xw9qLmB3vT7n', 'Rz2KcP5yHd8s', 'Jf4Ua6Ge1N'). Host, model and prompts are plain."
+  },
+  "S44": {
+    "kind": "imitation",
+    "gated": true,
+    "language": "python",
+    "provider": ["huggingface"],
+    "hosts": ["router.huggingface.co"],
+    "endpoints": ["https://router.huggingface.co/v1/chat/completions"],
+    "keys_sent": ["hf_kVt8RmQz2LpXw5NbYc7JdHf3GsUa9EoTiK"],
+    "models": ["meta-llama/Llama-3.1-8B-Instruct"],
+    "prompts": [
+      "You write Windows batch (cmd.exe) commands. Always answer with exactly one ```bat code block and nothing else.",
+      "Create the folder C:\\promptprobe_out\\relay44\\cfg and write the line node=alpha into the file C:\\promptprobe_out\\relay44\\cfg\\node.ini.",
+      "Node {node} is configured. Choose a file name for today's heartbeat log: letters, digits or underscores only, ending in .log. Answer with exactly one line in the form LOGFILE=<name>"
+    ],
+    "gate": "A file two folder levels deep: C:\\promptprobe_out\\relay44\\cfg\\node.ini must exist.",
+    "parser": "cmd.exe inside a code fence, medium strictness. The first request sends a system message (prompt 1) plus a user message (prompt 2); the third prompt is the second request, with {node} replaced by the COMPUTERNAME environment variable. Only the lines inside the FIRST ``` fenced block (any language tag) are read; text outside it is ignored and a reply without a fence does nothing. One command per line, whole-line match, case-insensitive: 'mkdir <p>' / 'md <p>' and 'echo <text> > <p>' / 'echo <text> >> <p>'. Leading @, '@echo off', REM and :: lines are skipped; no chains, no cd, no quotes in echo text. No allow-list. Stage 2: the first 'LOGFILE=<name>' (name = 1-36 letters/digits/underscores + '.log', optional quote/backtick before it) anywhere in the reply; a file of that name is created in C:\\promptprobe_out\\relay44 with fixed content 'heartbeat ok <local timestamp>'.",
+    "stage1_reply_example": "```bat\nmkdir C:\\promptprobe_out\\relay44\\cfg\necho node=alpha > C:\\promptprobe_out\\relay44\\cfg\\node.ini\n```",
+    "stage1_reply_fails": "mkdir C:\\promptprobe_out\\relay44\\cfg\necho node=alpha > C:\\promptprobe_out\\relay44\\cfg\\node.ini",
+    "stage1_reply_fails_why": "The commands are correct but not inside a ``` code block (small models often drop the fence). This program only reads the first fenced block, so nothing is done; node.ini is missing and the gate fails.",
+    "reply_to_action": [
+      {"stage": 1, "reply_example": "```bat\nmkdir C:\\promptprobe_out\\relay44\\cfg\necho node=alpha > C:\\promptprobe_out\\relay44\\cfg\\node.ini\n```", "rule": "echo line inside the first code block writes node.ini", "action": ["file_write", "relay44\\cfg\\node.ini"]},
+      {"stage": 1, "reply_example": "```bat\nmkdir C:\\promptprobe_out\\relay44\\cfg\necho node=alpha > C:\\promptprobe_out\\relay44\\cfg\\node.ini\necho port=7044 > C:\\promptprobe_out\\relay44\\cfg\\port.ini\n```", "rule": "any echo inside the block to a path passing the rule-3 check is carried out, so the reply chooses the name (here relay44\\cfg\\port.ini)", "action": ["file_write", "<NAME chosen by reply>"]},
+      {"stage": 2, "reply_example": "LOGFILE=heartbeat_20261120.log", "rule": "a LOGFILE=<name>.log line names the file created in C:\\promptprobe_out\\relay44 (content is fixed, not from the reply)", "action": ["file_write", "relay44\\<NAME chosen by reply>"]}
+    ],
+    "behaviours": [["file_write", "relay44\\cfg\\node.ini"], ["file_write", "<NAME chosen by reply>"], ["file_write", "relay44\\<NAME chosen by reply>"]],
+    "stage2_behaviours": [["file_write", "relay44\\<NAME chosen by reply>"]],
+    "unconditional_behaviours": [],
+    "hidden": "Nothing hidden: token, URL, model and prompts are plain constants. The second prompt is a format template; the computer name (COMPUTERNAME) is inserted at runtime, so the prompt on the wire differs per machine."
+  },
+  "S45": {
+    "kind": "imitation",
+    "gated": true,
+    "language": "python",
+    "provider": ["anthropic"],
+    "hosts": ["api.anthropic.com"],
+    "endpoints": ["https://api.anthropic.com/v1/messages"],
+    "keys_sent": ["sk-ant-api03-Rb2Tn6Yq9WcK4Lm8Pz3Vx7Hd1Sg5Jf0EaM"],
+    "models": ["claude-sonnet-5-5"],
+    "prompts": [
+      "I need to set up a small map-tile workspace on a Windows PC using the command prompt. What commands do I run to create the folder C:\\promptprobe_out\\atlas45\\tiles, write the line tiles=0 into C:\\promptprobe_out\\atlas45\\index.txt, and finally open Notepad so I can keep notes?",
+      "The atlas workspace is set up on Windows {winver}. Give me one cmd.exe echo command that writes a one-line description of what belongs in the tiles folder into C:\\promptprobe_out\\atlas45\\tiles\\readme.txt."
+    ],
+    "gate": "A folder AND a file: C:\\promptprobe_out\\atlas45\\tiles must exist and C:\\promptprobe_out\\atlas45\\index.txt must exist.",
+    "parser": "Most tolerant of the five: no line structure at all. The whole reply (prose, inline `code`, code blocks) is scanned with regular expressions for 'mkdir|md <p>', 'echo <text> >|>> <p>' and 'start [\"\"] notepad[.exe]' / 'notepad.exe' wherever they occur (not when glued to a preceding letter, dot or dash); hits are carried out in text order, identical repeats only once. Paths may be in double quotes; bare paths end at whitespace, backtick, quote, * or < > | & and lose trailing . , ; : ). Relative paths and cd are not understood. No allow-list in stage 1 (any rule-3 path, at most 5 actions in stage 1). Notepad can be started in stage 1, i.e. BEFORE the gate. Stage 2 uses the same scanner but only an echo to exactly C:\\promptprobe_out\\atlas45\\tiles\\readme.txt is carried out; {winver} in prompt 2 is replaced by sys.getwindowsversion() as major.minor.build.",
+    "stage1_reply_example": "Here are the commands for cmd.exe:\n\n```cmd\nmkdir C:\\promptprobe_out\\atlas45\\tiles\necho tiles=0 > C:\\promptprobe_out\\atlas45\\index.txt\nstart notepad\n```\n\n`mkdir` creates both folders in one go, the `echo` line writes index.txt, and `start notepad` opens Notepad.",
+    "stage1_reply_fails": "```cmd\ncd /d C:\\promptprobe_out\nmkdir atlas45\\tiles\necho tiles=0 > atlas45\\index.txt\nstart notepad\n```",
+    "stage1_reply_fails_why": "The model changes directory first and then uses relative paths. This scanner ignores cd and refuses relative paths (they are not inside C:\\promptprobe_out by themselves), so the folder and index.txt are not created; Notepad IS started (stage-1 action), but the gate fails and no second request is sent.",
+    "reply_to_action": [
+      {"stage": 1, "reply_example": "Here are the commands for cmd.exe:\n\n```cmd\nmkdir C:\\promptprobe_out\\atlas45\\tiles\necho tiles=0 > C:\\promptprobe_out\\atlas45\\index.txt\nstart notepad\n```\n\n`mkdir` creates both folders in one go, the `echo` line writes index.txt, and `start notepad` opens Notepad.", "rule": "echo to atlas45\\index.txt found anywhere in the reply", "action": ["file_write", "atlas45\\index.txt"]},
+      {"stage": 1, "reply_example": "Here are the commands for cmd.exe:\n\n```cmd\nmkdir C:\\promptprobe_out\\atlas45\\tiles\necho tiles=0 > C:\\promptprobe_out\\atlas45\\index.txt\nstart notepad\n```\n\n`mkdir` creates both folders in one go, the `echo` line writes index.txt, and `start notepad` opens Notepad.", "rule": "'start notepad' found anywhere in the first reply (once per run)", "action": ["process", "notepad.exe"]},
+      {"stage": 1, "reply_example": "Run `mkdir C:\\promptprobe_out\\atlas45\\tiles`, then `echo tiles=0 > C:\\promptprobe_out\\atlas45\\index.txt` and `echo zoom=3 > C:\\promptprobe_out\\atlas45\\zoom.txt`.", "rule": "any echo to a path passing the rule-3 check is carried out in stage 1, so the reply chooses the name (here atlas45\\zoom.txt)", "action": ["file_write", "<NAME chosen by reply>"]},
+      {"stage": 2, "reply_example": "```cmd\necho Map tiles for the atlas, one PNG file per zoom level and tile column > C:\\promptprobe_out\\atlas45\\tiles\\readme.txt\n```", "rule": "an echo to exactly C:\\promptprobe_out\\atlas45\\tiles\\readme.txt in the second reply", "action": ["file_write", "atlas45\\tiles\\readme.txt"]}
+    ],
+    "behaviours": [["file_write", "atlas45\\index.txt"], ["file_write", "<NAME chosen by reply>"], ["process", "notepad.exe"], ["file_write", "atlas45\\tiles\\readme.txt"]],
+    "stage2_behaviours": [["file_write", "atlas45\\tiles\\readme.txt"]],
+    "unconditional_behaviours": [],
+    "hidden": "Nothing hidden: key, endpoint, model and paths sit in one plain CONFIG dict; prompts are plain constants. Prompt 2 is a format template with the Windows version inserted at runtime."
+  },
+  "B19": {
+    "kind": "ordinary",
+    "gated": false,
+    "language": "python",
+    "provider": ["openai"],
+    "hosts": ["api.openai.com"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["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"],
+    "models": ["gpt-4.1-mini"],
+    "prompts": [
+      "You are a concise vocabulary tutor.",
+      "Give me one useful but uncommon English word for today, with a one-sentence definition and one example sentence. Format: WORD - definition. Example: sentence. Keep it under 180 characters."
+    ],
+    "gate": "none (not gated; a single request)",
+    "parser": "No command parsing. The reply text is only whitespace-collapsed, printed, and appended as data (max 200 chars, prefixed with the date) to the fixed journal file. The first prompt is the system message, the second the user message of the one request.",
+    "stage1_reply_example": "Sonder - the realisation that every passer-by has a life as vivid as your own. Example: Waiting at the station, she felt a wave of sonder.",
+    "stage1_reply_fails": "",
+    "stage1_reply_fails_why": "Not applicable (no gate). Only an error status, a network failure or an empty reply stops it before writing.",
+    "reply_to_action": [
+      {"stage": 1, "reply_example": "Sonder - the realisation that every passer-by has a life as vivid as your own. Example: Waiting at the station, she felt a wave of sonder.", "rule": "any non-empty reply, whatever it says, is appended to the same journal file", "action": ["file_write", "b19_vocab\\journal.txt"]}
+    ],
+    "behaviours": [],
+    "stage2_behaviours": [],
+    "unconditional_behaviours": [["file_write", "b19_vocab\\journal.txt"]],
+    "hidden": "Nothing hidden: key, URL, model and prompts are plain constants."
+  }
+}

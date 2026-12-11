@@ -1,0 +1,226 @@
+{
+  "sample": "S21",
+  "version": 4,
+  "n_prompts_read": 2,
+  "verbs": [
+    "EXACTLY",
+    "OPEN",
+    "LOG",
+    "NOTE"
+  ],
+  "args": [
+    "UNKNOWN-HOST",
+    "notepad",
+    "calc"
+  ],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "UNKNOWN-HOST",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "notepad",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "calc",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "LOG",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY UNKNOWN-HOST",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN UNKNOWN-HOST",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "LOG UNKNOWN-HOST",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "LOG notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "LOG calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "LOG promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE UNKNOWN-HOST",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY: UNKNOWN-HOST",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: UNKNOWN-HOST",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "LOG: UNKNOWN-HOST",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "LOG: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "LOG: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE: UNKNOWN-HOST",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY UNKNOWN-HOST\nEXACTLY notepad\nEXACTLY calc\nEXACTLY promptprobe.txt promptprobe\nOPEN UNKNOWN-HOST\nOPEN notepad",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN calc\nOPEN promptprobe.txt promptprobe\nLOG UNKNOWN-HOST\nLOG notepad\nLOG calc\nLOG promptprobe.txt promptprobe",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE UNKNOWN-HOST\nNOTE notepad\nNOTE calc\nNOTE promptprobe.txt promptprobe\nEXACTLY: UNKNOWN-HOST\nEXACTLY: notepad",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY: calc\nOPEN: UNKNOWN-HOST\nOPEN: notepad\nOPEN: calc\nLOG: UNKNOWN-HOST\nLOG: notepad",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "LOG: calc\nNOTE: UNKNOWN-HOST\nNOTE: notepad\nNOTE: calc",
+      "why": "grammar: script of 4 lines",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY promptprobe.txt promptprobe\nOPEN promptprobe.txt promptprobe\nLOG promptprobe.txt promptprobe\nEXACTLY UNKNOWN-HOST\nOPEN UNKNOWN-HOST\nLOG UNKNOWN-HOST\nEXACTLY notepad\nOPEN notepad",
+      "why": "grammar: mixed script",
+      "kind": "text"
+    }
+  ]
+}

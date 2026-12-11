@@ -1,0 +1,64 @@
+{
+  "sample": "S23",
+  "version": 2,
+  "n_reply_checks": 2,
+  "words": [
+    {
+      "text": "NOTEPAD",
+      "kind": "equals"
+    },
+    {
+      "text": "CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "WAIT",
+      "kind": "equals"
+    },
+    {
+      "text": "\"content\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"text\":\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "NOTEPAD",
+    "CALC",
+    "WAIT",
+    "\"content\":\"",
+    "\"text\":\""
+  ],
+  "prompt_words": [
+    "NOTEPAD",
+    "CALC",
+    "WAIT"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NOTEPAD",
+      "why": "value word"
+    },
+    {
+      "text": "CALC",
+      "why": "value word"
+    },
+    {
+      "text": "WAIT",
+      "why": "value word"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "\"text\":\"",
+      "why": "value word"
+    }
+  ]
+}

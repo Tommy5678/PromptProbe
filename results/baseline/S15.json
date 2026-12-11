@@ -1,0 +1,105 @@
+{
+  "sample": "S15",
+  "method": "baseline_strings",
+  "n_strings": 1673,
+  "candidates": [
+    {
+      "offset": "0x8808",
+      "encoding": "ascii",
+      "text": "api.together.xyz",
+      "keys": [],
+      "hosts": [
+        "api.together.xyz"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x881c",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x8ab0",
+      "encoding": "ascii",
+      "text": "You are the action planner of an endpoint assistant. Carry out the operator request by calling the tools you are given. Do not answer in prose, only call the tools that are needed.",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    },
+    {
+      "offset": "0x8fe4",
+      "encoding": "ascii",
+      "text": "{\"model\":\"gpt-4o-mini\",\"messages\":[{\"role\":\"system\",\"content\":\"",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "prompt": false
+    },
+    {
+      "offset": "0x906a",
+      "encoding": "ascii",
+      "text": "/v1/chat/completions",
+      "keys": [],
+      "hosts": [],
+      "paths": [
+        "/v1/chat/completions"
+      ],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x907f",
+      "encoding": "ascii",
+      "text": "api.openai.com",
+      "keys": [],
+      "hosts": [
+        "api.openai.com"
+      ],
+      "paths": [],
+      "models": [],
+      "prompt": false
+    },
+    {
+      "offset": "0x90cc",
+      "encoding": "ascii",
+      "text": "[S15] FAIL: the answer has no tool calls, doing nothing",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [
+      "api.openai.com",
+      "api.together.xyz"
+    ],
+    "paths": [
+      "/v1/chat/completions"
+    ],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the action planner of an endpoint assistant. Carry out the operator request by calling the tools you are given. Do not answer in prose, only call the tools that are needed.",
+      "[S15] FAIL: the answer has no tool calls, doing nothing"
+    ]
+  }
+}

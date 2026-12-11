@@ -1,0 +1,30 @@
+{
+  "sample": "S19",
+  "version": 2,
+  "n_reply_checks": 0,
+  "words": [],
+  "json_fields": [],
+  "values": [],
+  "prompt_words": [
+    "ALLOW",
+    "BLOCK",
+    "HOLD"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "ALLOW",
+      "why": "prompt command word"
+    },
+    {
+      "text": "BLOCK",
+      "why": "prompt command word"
+    },
+    {
+      "text": "HOLD",
+      "why": "prompt command word"
+    }
+  ],
+  "source": "wire prompts from results\\heldout_vm\\results_generic\\runs_detail.jsonl"
+}

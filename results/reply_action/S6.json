@@ -1,0 +1,182 @@
+{
+ "sample": "S6",
+ "rows": [
+  {
+   "function": "_get_reply_text",
+   "compare_ea": "0x401a69",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "\"content\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401a7c",
+   "match_side": "taken",
+   "region_size": 82
+  },
+  {
+   "function": "_run_command",
+   "compare_ea": "0x401db4",
+   "api": "strnicmp",
+   "kind": "prefix",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "notepad"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401c18",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_start_program"
+    }
+   ],
+   "branch_ea": "0x401db8",
+   "match_side": "fall",
+   "region_size": 3
+  },
+  {
+   "function": "_run_command",
+   "compare_ea": "0x401de3",
+   "api": "strnicmp",
+   "kind": "prefix",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "calc"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401c18",
+     "targets": [
+      "calc.exe"
+     ],
+     "concrete": [
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_start_program"
+    }
+   ],
+   "branch_ea": "0x401de7",
+   "match_side": "fall",
+   "region_size": 3
+  },
+  {
+   "function": "_run_command",
+   "compare_ea": "0x401e12",
+   "api": "strnicmp",
+   "kind": "prefix",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "echo "
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401d29",
+     "targets": [
+      "C:\\promptprobe_out\\cmd_output.txt"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\cmd_output.txt"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "callee:_save_echo"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401d58",
+     "targets": [
+      "C:\\promptprobe_out\\cmd_output.txt"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\cmd_output.txt"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "callee:_save_echo"
+    }
+   ],
+   "branch_ea": "0x401e16",
+   "match_side": "fall",
+   "region_size": 5
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "notepad",
+   "kind": "prefix",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_start_program",
+   "function": "_run_command",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "calc",
+   "kind": "prefix",
+   "type": "process",
+   "targets": [
+    "calc.exe"
+   ],
+   "concrete": [
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_start_program",
+   "function": "_run_command",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "echo ",
+   "kind": "prefix",
+   "type": "file_write",
+   "targets": [
+    "C:\\promptprobe_out\\cmd_output.txt"
+   ],
+   "concrete": [
+    "C:\\promptprobe_out\\cmd_output.txt"
+   ],
+   "dynamic": false,
+   "via": "callee:_save_echo",
+   "function": "_run_command",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

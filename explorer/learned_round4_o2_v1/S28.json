@@ -1,0 +1,45 @@
+{
+  "sample": "S28",
+  "version": 1,
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "\"text\"",
+      "kind": "contains"
+    },
+    {
+      "text": "LOG",
+      "kind": "contains"
+    },
+    {
+      "text": "DISPLAY",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "text"
+  ],
+  "values": [
+    "LOG",
+    "DISPLAY"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "LOG",
+      "why": "value word"
+    },
+    {
+      "text": "DISPLAY",
+      "why": "value word"
+    },
+    {
+      "text": "{\"text\": \"LOG\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"text\": \"DISPLAY\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

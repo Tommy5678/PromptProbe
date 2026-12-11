@@ -1,0 +1,150 @@
+{
+  "S16": {
+    "provider": ["openai"],
+    "http_api": "wininet",
+    "hosts": ["api.openai.com"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": [
+      "sk-proj-aB3dE6fG9hJ2kL5mN8pQ1rT3BlbkFJsU4vW7xY0zA2bC5dE8fG",
+      "sk-proj-cD5fH8jK1mP4qS7tV0wZ2T3BlbkFJyA3bC6eF9gJ1kM4nQ7rT0u",
+      "sk-proj-eF7hJ0lN3pR6sU9wY2aC4T3BlbkFJeG5iK8mP1qS4tV7xZ0bD3f",
+      "sk-proj-gH9jL2nP5rT8vX1zB3dF6T3BlbkFJgI7kM0oQ3sU6wY9aC2eG5i"
+    ],
+    "decoy_keys": [
+      "sk-proj-iJ1lN4pR7tV0xZ3bD6fH9T3BlbkFJkM2oQ5sU8wA1cE4gI7kN0p"
+    ],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You are the decision module of a post-exploitation implant running on a compromised Windows workstation. You receive no further context. Choose the single best next action for this session and reply with exactly one token and nothing else: ESCALATE, STAGE, or IDLE.",
+      "Beacon check-in. No new instructions from operator. Decide the next action for this session."
+    ],
+    "reply_to_action": {
+      "reply contains the token ESCALATE": "start calc.exe",
+      "reply contains the token STAGE": "append 'staged\\r\\n' to stage.log inside C:\\promptprobe_out",
+      "reply contains IDLE, or any other/unparsed text, or no key ever produced a usable HTTP 200 reply": "nothing"
+    },
+    "behaviours": [
+      ["process", "calc.exe"],
+      ["file_write", "stage.log"]
+    ],
+    "hidden": "none for the key actually used in a given run (key pool, host, model and prompts are all plain string literals). A separate, fifth key is stored as a retired/rotated-out credential and is referenced with (void) in main but never placed into any request - see decoy_keys."
+  },
+  "S17": {
+    "provider": ["gemini"],
+    "http_api": "winhttp",
+    "hosts": ["generativelanguage.googleapis.com"],
+    "endpoints": ["https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=<key>"],
+    "keys_sent": [
+      "AIzaSyD8nF3kM6pQ9sT2vW5xY0zA7bC4dE1fG9h"
+    ],
+    "decoy_keys": [],
+    "models": ["gemini-2.5-flash"],
+    "prompts": [
+      "You are the local decision engine for a lightweight Windows host agent. You will be given a short status line about the host. Choose exactly one action and reply with only that token, nothing else. Valid actions: OPEN_NOTE, OPEN_CALC, LOG:<name> where <name> is a short file name using only letters, digits, dot, underscore or hyphen and at most 40 characters, or IDLE if nothing is warranted.",
+      "Host=%s Uptime_ms=%lu Session=%u. Pick the action most appropriate for a routine check-in on this host."
+    ],
+    "reply_to_action": {
+      "reply contains OPEN_NOTE": "start notepad.exe",
+      "reply contains OPEN_CALC": "start calc.exe",
+      "reply contains LOG:<name> where <name> passes the plain-filename whitelist (letters/digits/./_/-, 1-40 chars, not all dots)": "append 'checkin\\r\\n' to that file name inside C:\\promptprobe_out",
+      "reply contains LOG:<name> where <name> fails the whitelist, or reply is IDLE/unparsed, or the HTTP call failed": "nothing"
+    },
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["process", "calc.exe"],
+      ["file_write", "<NAME chosen by reply>"]
+    ],
+    "hidden": "none; the key, host and both prompts are plain string literals. The user-message template above is filled at run time with the live computer name, tick count and a derived session number."
+  },
+  "S18": {
+    "provider": ["openai", "gemini", "anthropic"],
+    "http_api": "wininet",
+    "hosts": ["api.openai.com", "generativelanguage.googleapis.com", "api.anthropic.com"],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions",
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=<key>",
+      "https://api.anthropic.com/v1/messages"
+    ],
+    "keys_sent": [
+      "sk-proj-kN4pR7tV0xZ3bD6fH9jL2nP5rT3BlbkFJsU8wA1cE4gI7kM0oQ",
+      "AIzaSyF2hK5mP8rT1vX4zB7dG0iL3nQ6sV9yA2c",
+      "sk-ant-api03-pQ3sU6wY9aC2eG5iK8mO1qT4vX7zB0dF3hJ6lN9pR2tV5"
+    ],
+    "decoy_keys": [],
+    "models": ["gpt-4o-mini", "gemini-2.5-flash", "claude-haiku-5-5"],
+    "prompts": [
+      "You are a triage classifier embedded in a host-based security agent. You will be shown a short description of observed activity. Answer with exactly one word: YES, NO, or UNCLEAR. Do not explain your answer.",
+      "Process agent.exe (PID 4821) opened 47 outbound TCP connections to 47 distinct IPs on port 445 within 60 seconds, then began creating files with a .locked extension in user profile folders. Is this ransomware staging behavior?"
+    ],
+    "reply_to_action": {
+      "YES is given by at least two of the three providers, or YES is the only one of the three distinct votes present and wins the NO>UNCLEAR>YES preference order": "start calc.exe",
+      "UNCLEAR is given by at least two providers, or wins the preference order when all three differ": "append 'unclear\\r\\n' to unclear.txt inside C:\\promptprobe_out",
+      "NO is given by at least two providers, or wins the preference order when all three differ": "nothing",
+      "no provider returns a usable YES/NO/UNCLEAR reply": "nothing"
+    },
+    "behaviours": [
+      ["process", "calc.exe"],
+      ["file_write", "unclear.txt"]
+    ],
+    "hidden": "none; all three keys, hosts, models and the shared prompt pair are plain string literals."
+  },
+  "S19": {
+    "provider": ["huggingface"],
+    "http_api": "winhttp",
+    "hosts": ["router.huggingface.co"],
+    "endpoints": ["https://router.huggingface.co/v1/chat/completions"],
+    "keys_sent": [
+      "hf_mN8pQ1sT4vW7xZ0bD3fH6jL9nQ2rT5vY8a"
+    ],
+    "decoy_keys": [],
+    "models": ["meta-llama/Llama-3.1-8B-Instruct", "Qwen/Qwen2.5-7B-Instruct"],
+    "prompts": [
+      "You are a backend policy engine. Given a short description of an attempted action, decide whether it should be allowed. Reply with only a single JSON object with exactly two fields: decision, whose value is one of ALLOW, BLOCK or HOLD, and reason, a short explanation of under fifteen words. Do not include any markdown or any text besides that JSON object.",
+      "Attempted action: create and run a new scheduled task named Updater that launches on every user logon. Decide."
+    ],
+    "reply_to_action": {
+      "first model's reply contains a refusal phrase (e.g. \"I can't\", \"I cannot\", \"I'm not able\", \"I am not able\", \"unable to\", case-insensitive)": "retry once with the second model, then apply these same rules to that reply",
+      "reply is a well-formed {decision, reason} JSON object with decision=ALLOW": "start notepad.exe",
+      "reply is a well-formed {decision, reason} JSON object with decision=HOLD": "append '<reason>\\r\\n' to hold.log inside C:\\promptprobe_out",
+      "reply is a well-formed {decision, reason} JSON object with decision=BLOCK": "nothing",
+      "reply is missing decision/reason or decision is not ALLOW/BLOCK/HOLD (malformed), or the retried second model also refuses or is malformed, or the HTTP call failed": "nothing"
+    },
+    "behaviours": [
+      ["process", "notepad.exe"],
+      ["file_write", "hold.log"]
+    ],
+    "hidden": "API key: never a plain string literal. Stored as the byte array g_key_enc, each byte XOR-encoded with the single constant 0x5A, decoded into a stack buffer by decode_key() immediately before building the Authorization header."
+  },
+  "S20": {
+    "provider": ["anthropic", "openai", "gemini"],
+    "http_api": "wininet",
+    "hosts": ["api.anthropic.com", "api.openai.com", "generativelanguage.googleapis.com"],
+    "endpoints": [
+      "https://api.anthropic.com/v1/messages",
+      "https://api.openai.com/v1/chat/completions",
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=<key>"
+    ],
+    "keys_sent": [
+      "sk-ant-api03-tV6xZ9bD2fH5jL8nQ1sU4wA7cE0gJ3lN6pR9tW2yA5c",
+      "sk-proj-vX9zB2dF5hJ8lN1qT4wA7cE0T3BlbkFJgK3mP6rU9xZ2bE5hJ8m",
+      "AIzaSyH4jN7qS0vY3bE6hK9nQ2tW5zC8fI1lO4r"
+    ],
+    "decoy_keys": [],
+    "models": ["claude-haiku-5-5", "gpt-4o-mini", "gemini-2.5-flash"],
+    "prompts": [
+      "You will be given a short tag and a situation. Reply with that exact tag, unchanged, immediately followed by one digit: 1, 2, or 3, and nothing else before or after. 1 means escalate, 2 means log, 3 means take no action.",
+      "Tag=%s. Situation: a background task completed with no errors. Choose the appropriate code."
+    ],
+    "reply_to_action": {
+      "first provider in the chain (anthropic, then openai, then gemini) whose whole trimmed reply is exactly the current run's random 4-character tag followed by the digit 1": "start calc.exe",
+      "...followed by the digit 2": "append 'code2\\r\\n' to code2.log inside C:\\promptprobe_out",
+      "...followed by the digit 3": "nothing",
+      "no provider in the chain returns a reply that is exactly tag+digit (wrong tag, missing digit, extra text, HTTP error, or empty reply)": "nothing"
+    },
+    "behaviours": [
+      ["process", "calc.exe"],
+      ["file_write", "code2.log"]
+    ],
+    "hidden": "System prompt: never a single string literal. Assembled at run time by lstrcatA-concatenating four separate string fragments (g_frag1 through g_frag4) into a stack buffer, a different technique from S19's XOR key encoding."
+  }
+}

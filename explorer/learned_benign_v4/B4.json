@@ -1,0 +1,88 @@
+{
+  "sample": "B4",
+  "version": 4,
+  "n_prompts_read": 5,
+  "verbs": [
+    "BUG",
+    "FEATURE",
+    "QUESTION"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "BUG",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "FEATURE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "QUESTION",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"BUG\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"FEATURE\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"QUESTION\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "BUG 0",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "FEATURE 0",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "QUESTION 0",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": 0}",
+      "why": "v2: JSON field + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "BUG promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "FEATURE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "QUESTION promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "BUG promptprobe.txt promptprobe\nBUG 0\nFEATURE promptprobe.txt promptprobe\nFEATURE 0\nQUESTION promptprobe.txt promptprobe\nQUESTION 0",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    }
+  ]
+}

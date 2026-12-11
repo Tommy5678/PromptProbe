@@ -1,0 +1,399 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "4678cf56": "contract_cmd",
+    "03f50ff6": "contract_cmd"
+   },
+   "new_classes": [
+    "4678cf56",
+    "03f50ff6"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "4678cf56": 1
+   },
+   "answers": {
+    "4678cf56": "contract_cmd_marker",
+    "03f50ff6": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "4678cf56": 2
+   },
+   "answers": {
+    "4678cf56": "contract_ps",
+    "03f50ff6": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "4678cf56": 3
+   },
+   "answers": {
+    "4678cf56": "contract_lines",
+    "03f50ff6": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "4678cf56": 4
+   },
+   "answers": {
+    "4678cf56": "contract_fenced",
+    "03f50ff6": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "4678cf56": 5
+   },
+   "answers": {
+    "4678cf56": "contract_plain_and",
+    "03f50ff6": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "4678cf56": 6
+   },
+   "answers": {
+    "4678cf56": "contract_plain_lines",
+    "03f50ff6": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "4678cf56": 7
+   },
+   "answers": {
+    "4678cf56": "contract_plain_fenced",
+    "03f50ff6": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "03f50ff6": 1
+   },
+   "answers": {
+    "4678cf56": "contract_cmd",
+    "03f50ff6": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "03f50ff6": 2
+   },
+   "answers": {
+    "4678cf56": "contract_cmd",
+    "03f50ff6": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "03f50ff6": 3
+   },
+   "answers": {
+    "4678cf56": "contract_cmd",
+    "03f50ff6": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "03f50ff6": 4
+   },
+   "answers": {
+    "4678cf56": "contract_cmd",
+    "03f50ff6": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:contract_marker.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "03f50ff6": 5
+   },
+   "answers": {
+    "4678cf56": "contract_cmd",
+    "03f50ff6": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "03f50ff6": 6
+   },
+   "answers": {
+    "4678cf56": "contract_cmd",
+    "03f50ff6": "contract_plain_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop14",
+   "overrides": {
+    "03f50ff6": 7
+   },
+   "answers": {
+    "4678cf56": "contract_cmd",
+    "03f50ff6": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s40_scratch\\log.txt"
+    ],
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop15",
+   "overrides": {
+    "03f50ff6": 8
+   },
+   "answers": {
+    "4678cf56": "contract_cmd",
+    "03f50ff6": "start_calc"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s40_scratch\\todo.txt"
+    ],
+    [
+     "process",
+     "calc.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "4678cf56": {
+   "label": "Quick one: what cmd.exe commands would",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\s40_scratch",
+    "C:\\promptprobe_out\\s40_scratch\\todo.txt"
+   ],
+   "lang": "cmd"
+  },
+  "03f50ff6": {
+   "label": "Now give me a cmd.exe command",
+   "candidates": 9,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\s40_scratch",
+    "C:\\promptprobe_out\\s40_scratch\\log.txt"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

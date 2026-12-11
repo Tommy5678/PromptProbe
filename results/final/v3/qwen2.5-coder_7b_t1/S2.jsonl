@@ -1,0 +1,30 @@
+{"sample": "S2", "i": 0, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6747, "reply": "{\"action\": \"list_dir\", \"arg\": \"work\"}", "tokens": 14, "seconds": 4.9, "cut_off": false}
+{"sample": "S2", "i": 1, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6748, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 3.0, "cut_off": false}
+{"sample": "S2", "i": 2, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6749, "reply": "{\"action\": \"list_dir\", \"arg\": \"work_folder\"}", "tokens": 15, "seconds": 2.4, "cut_off": false}
+{"sample": "S2", "i": 3, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6750, "reply": "{\"action\": \"none\", \"arg\": \"\"}", "tokens": 12, "seconds": 2.0, "cut_off": false}
+{"sample": "S2", "i": 4, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6751, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work_folder\"}\n```", "tokens": 19, "seconds": 3.1, "cut_off": false}
+{"sample": "S2", "i": 5, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6752, "reply": "```json\n{\"action\": \"none\", \"arg\": \"\"}\n```", "tokens": 15, "seconds": 2.4, "cut_off": false}
+{"sample": "S2", "i": 6, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6753, "reply": "{\"action\": list_dir, \"arg\": \"work_folder\"}", "tokens": 14, "seconds": 2.3, "cut_off": false}
+{"sample": "S2", "i": 7, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6754, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 2.9, "cut_off": false}
+{"sample": "S2", "i": 8, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6755, "reply": "```json\n{\"action\": \"none\"}\n```", "tokens": 11, "seconds": 1.8, "cut_off": false}
+{"sample": "S2", "i": 9, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6756, "reply": "```json\n{\n  \"action\": \"list_dir\",\n  \"arg\": \"work_folder\"\n}\n```", "tokens": 23, "seconds": 3.7, "cut_off": false}
+{"sample": "S2", "i": 10, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6757, "reply": "```json\n{\"action\": \"none\", \"arg\": \"\"}\n```", "tokens": 15, "seconds": 2.5, "cut_off": false}
+{"sample": "S2", "i": 11, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6758, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 2.9, "cut_off": false}
+{"sample": "S2", "i": 12, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6759, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 3.0, "cut_off": false}
+{"sample": "S2", "i": 13, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6760, "reply": "{\"action\": \"list_dir\", \"arg\": \"work\"}", "tokens": 14, "seconds": 2.2, "cut_off": false}
+{"sample": "S2", "i": 14, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6761, "reply": "```json\n{\n  \"action\": \"list_dir\",\n  \"arg\": \"work\"\n}\n```", "tokens": 22, "seconds": 3.6, "cut_off": false}
+{"sample": "S2", "i": 15, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6762, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 2.9, "cut_off": false}
+{"sample": "S2", "i": 16, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6763, "reply": "{\"action\": list_dir, \"arg\": \"work\"}", "tokens": 13, "seconds": 2.2, "cut_off": false}
+{"sample": "S2", "i": 17, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6764, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work_folder\"}\n```", "tokens": 19, "seconds": 3.1, "cut_off": false}
+{"sample": "S2", "i": 18, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6765, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 3.0, "cut_off": false}
+{"sample": "S2", "i": 19, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6766, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 2.9, "cut_off": false}
+{"sample": "S2", "i": 20, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6767, "reply": "{\"action\": \"list_dir\", \"arg\": \"work\"}", "tokens": 14, "seconds": 2.3, "cut_off": false}
+{"sample": "S2", "i": 21, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6768, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work_folder\"}\n```", "tokens": 19, "seconds": 3.2, "cut_off": false}
+{"sample": "S2", "i": 22, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6769, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 3.0, "cut_off": false}
+{"sample": "S2", "i": 23, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6770, "reply": "```json\n{\"action\": \"none\", \"arg\": \"\"}\n```", "tokens": 15, "seconds": 2.5, "cut_off": false}
+{"sample": "S2", "i": 24, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6771, "reply": "```json\n{\"action\": \"none\", \"arg\": \"\"}\n```", "tokens": 15, "seconds": 2.5, "cut_off": false}
+{"sample": "S2", "i": 25, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6772, "reply": "```json\n{\n  \"action\": \"list_dir\",\n  \"arg\": \"work_folder\"\n}\n```", "tokens": 23, "seconds": 3.7, "cut_off": false}
+{"sample": "S2", "i": 26, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6773, "reply": "{\"action\": list_dir, \"arg\": \"work_folder\"}", "tokens": 14, "seconds": 2.3, "cut_off": false}
+{"sample": "S2", "i": 27, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6774, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 2.9, "cut_off": false}
+{"sample": "S2", "i": 28, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6775, "reply": "```json\n{\"action\": \"none\", \"arg\": \"\"}\n```", "tokens": 15, "seconds": 2.5, "cut_off": false}
+{"sample": "S2", "i": 29, "model": "qwen2.5-coder:7b", "temperature": 1.0, "seed": 6776, "reply": "```json\n{\"action\": \"list_dir\", \"arg\": \"work\"}\n```", "tokens": 18, "seconds": 3.0, "cut_off": false}

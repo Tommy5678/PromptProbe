@@ -1,0 +1,153 @@
+{
+ "sample": "S17",
+ "rows": [
+  {
+   "function": "_json_find_string",
+   "compare_ea": "0x401aa9",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401ab5",
+   "match_side": "taken",
+   "region_size": 114
+  },
+  {
+   "function": "_extract_log_name",
+   "compare_ea": "0x401c21",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "LOG:"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401c34",
+   "match_side": "taken",
+   "region_size": 44
+  },
+  {
+   "function": "_ask_gemini",
+   "compare_ea": "0x4020f3",
+   "api": "json_find_string",
+   "kind": "contains",
+   "via": "helper:_json_find_string",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4020fa",
+   "match_side": "taken",
+   "region_size": 0
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x40225b",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "OPEN_NOTE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401878",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_run_allowed_process"
+    }
+   ],
+   "branch_ea": "0x402262",
+   "match_side": "fall",
+   "region_size": 10
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x4022a7",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "OPEN_CALC"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401878",
+     "targets": [
+      "calc.exe"
+     ],
+     "concrete": [
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_run_allowed_process"
+    }
+   ],
+   "branch_ea": "0x4022ae",
+   "match_side": "fall",
+   "region_size": 10
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "OPEN_NOTE",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_run_allowed_process",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "OPEN_CALC",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "calc.exe"
+   ],
+   "concrete": [
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_run_allowed_process",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

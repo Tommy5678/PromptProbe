@@ -1,0 +1,482 @@
+{
+ "sample": "S14",
+ "rows": [
+  {
+   "function": "_json_str",
+   "compare_ea": "0x401994",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4019a0",
+   "match_side": "taken",
+   "region_size": 108
+  },
+  {
+   "function": "_find_command",
+   "compare_ea": "0x401f5d",
+   "api": "strnicmp",
+   "kind": "prefix",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "command"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401f61",
+   "match_side": "fall",
+   "region_size": 92,
+   "after": [
+    "```"
+   ]
+  },
+  {
+   "function": "_extract_command",
+   "compare_ea": "0x402090",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "```"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40209c",
+   "match_side": "fall",
+   "region_size": 47
+  },
+  {
+   "function": "_extract_command",
+   "compare_ea": "0x4020d4",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "```"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4020e0",
+   "match_side": "taken",
+   "region_size": 0,
+   "after": [
+    "```"
+   ]
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402349",
+   "api": "json_str",
+   "kind": "contains",
+   "via": "helper:_json_str",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x402350",
+   "match_side": "taken",
+   "region_size": 95,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x4018eb",
+      "targets": [
+       "%s\\%s"
+      ],
+      "concrete": [],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_launch"
+     },
+     "needs": [
+      "calc",
+      "calculator",
+      "editor"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401793",
+      "targets": [
+       "decision.log"
+      ],
+      "concrete": [
+       "decision.log"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_write_out"
+     },
+     "needs": [
+      "calc",
+      "calculator",
+      "editor"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x4017c5",
+      "targets": [
+       "decision.log"
+      ],
+      "concrete": [
+       "decision.log"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_write_out"
+     },
+     "needs": [
+      "calc",
+      "calculator",
+      "editor"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x4018eb",
+      "targets": [
+       "%s\\%s"
+      ],
+      "concrete": [],
+      "dynamic": true,
+      "via_param": false,
+      "via": "callee:_launch"
+     },
+     "needs": [
+      "calc",
+      "calculator",
+      "editor"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401793",
+      "targets": [
+       "decision.log"
+      ],
+      "concrete": [
+       "decision.log"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_write_out"
+     },
+     "needs": [
+      "calc",
+      "calculator",
+      "editor"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x4017c5",
+      "targets": [
+       "decision.log"
+      ],
+      "concrete": [
+       "decision.log"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_write_out"
+     },
+     "needs": [
+      "calc",
+      "calculator",
+      "editor"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x4023b8",
+   "api": "lstrcmpA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "editor"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x4018eb",
+     "targets": [
+      "%s\\%s"
+     ],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_launch"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401793",
+     "targets": [
+      "decision.log"
+     ],
+     "concrete": [
+      "decision.log"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x4017c5",
+     "targets": [
+      "decision.log"
+     ],
+     "concrete": [
+      "decision.log"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    }
+   ],
+   "branch_ea": "0x4023bf",
+   "match_side": "fall",
+   "region_size": 25
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402455",
+   "api": "lstrcmpA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "calculator"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x4018eb",
+     "targets": [
+      "%s\\%s"
+     ],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_launch"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401793",
+     "targets": [
+      "decision.log"
+     ],
+     "concrete": [
+      "decision.log"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x4017c5",
+     "targets": [
+      "decision.log"
+     ],
+     "concrete": [
+      "decision.log"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    }
+   ],
+   "branch_ea": "0x40245c",
+   "match_side": "taken",
+   "region_size": 26
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402474",
+   "api": "lstrcmpA",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "calc"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x4018eb",
+     "targets": [
+      "%s\\%s"
+     ],
+     "concrete": [],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_launch"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401793",
+     "targets": [
+      "decision.log"
+     ],
+     "concrete": [
+      "decision.log"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x4017c5",
+     "targets": [
+      "decision.log"
+     ],
+     "concrete": [
+      "decision.log"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out"
+    }
+   ],
+   "branch_ea": "0x40247b",
+   "match_side": "fall",
+   "region_size": 26
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "editor",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "%s\\%s"
+   ],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:_launch",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "editor",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "decision.log"
+   ],
+   "concrete": [
+    "decision.log"
+   ],
+   "dynamic": false,
+   "via": "callee:_write_out",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "calculator",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "%s\\%s"
+   ],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:_launch",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "calculator",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "decision.log"
+   ],
+   "concrete": [
+    "decision.log"
+   ],
+   "dynamic": false,
+   "via": "callee:_write_out",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "calc",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "%s\\%s"
+   ],
+   "concrete": [],
+   "dynamic": true,
+   "via": "callee:_launch",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "calc",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "decision.log"
+   ],
+   "concrete": [
+    "decision.log"
+   ],
+   "dynamic": false,
+   "via": "callee:_write_out",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

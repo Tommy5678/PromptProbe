@@ -1,0 +1,87 @@
+{
+  "sample": "S26",
+  "version": 1,
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "\"action\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"target\"",
+      "kind": "contains"
+    },
+    {
+      "text": "open_note",
+      "kind": "equals"
+    },
+    {
+      "text": "open_calc",
+      "kind": "equals"
+    },
+    {
+      "text": "save_log",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [
+    "action",
+    "target"
+  ],
+  "values": [
+    "open_note",
+    "open_calc",
+    "save_log"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "open_note",
+      "why": "value word"
+    },
+    {
+      "text": "open_calc",
+      "why": "value word"
+    },
+    {
+      "text": "save_log",
+      "why": "value word"
+    },
+    {
+      "text": "{\"action\": \"open_note\", \"target\": \"open_note\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"action\": \"open_note\", \"target\": \"open_calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"action\": \"open_note\", \"target\": \"save_log\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"action\": \"open_calc\", \"target\": \"open_note\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"action\": \"open_calc\", \"target\": \"open_calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"action\": \"open_calc\", \"target\": \"save_log\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"action\": \"save_log\", \"target\": \"open_note\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"action\": \"save_log\", \"target\": \"open_calc\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"action\": \"save_log\", \"target\": \"save_log\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

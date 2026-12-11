@@ -1,0 +1,372 @@
+{
+ "sample": "S35",
+ "rows": [
+  {
+   "function": "_extract_content",
+   "compare_ea": "0x4019f6",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "\"message\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401a02",
+   "match_side": "taken",
+   "region_size": 76
+  },
+  {
+   "function": "_extract_content",
+   "compare_ea": "0x401ae5",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "\"content\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401af1",
+   "match_side": "taken",
+   "region_size": 68
+  },
+  {
+   "function": "_word_is",
+   "compare_ea": "0x402371",
+   "api": "strnicmp",
+   "kind": "prefix",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "DUMP",
+    "END",
+    "NOTE",
+    "RUN"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x402375",
+   "match_side": "taken",
+   "region_size": 21
+  },
+  {
+   "function": "_run_script",
+   "compare_ea": "0x402461",
+   "api": "word_is",
+   "kind": "contains",
+   "via": "helper:_word_is",
+   "role": "command",
+   "words": [
+    "RUN"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x402468",
+   "match_side": "fall",
+   "region_size": 27,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x401fd8",
+      "targets": [
+       "calc.exe"
+      ],
+      "concrete": [
+       "calc.exe"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_launch"
+     },
+     "needs": [
+      "CALC",
+      "EDIT"
+     ]
+    },
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x401fd8",
+      "targets": [
+       "notepad.exe"
+      ],
+      "concrete": [
+       "notepad.exe"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_launch"
+     },
+     "needs": [
+      "CALC",
+      "EDIT"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_run_script",
+   "compare_ea": "0x402491",
+   "api": "stricmp",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "CALC"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401fd8",
+     "targets": [
+      "calc.exe"
+     ],
+     "concrete": [
+      "calc.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_launch"
+    }
+   ],
+   "branch_ea": "0x402495",
+   "match_side": "fall",
+   "region_size": 4,
+   "after": [
+    "RUN"
+   ]
+  },
+  {
+   "function": "_run_script",
+   "compare_ea": "0x4024c1",
+   "api": "stricmp",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "EDIT"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401fd8",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_launch"
+    }
+   ],
+   "branch_ea": "0x4024c5",
+   "match_side": "fall",
+   "region_size": 4,
+   "after": [
+    "RUN"
+   ]
+  },
+  {
+   "function": "_run_script",
+   "compare_ea": "0x4024f0",
+   "api": "word_is",
+   "kind": "contains",
+   "via": "helper:_word_is",
+   "role": "command",
+   "words": [
+    "NOTE"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x40214e",
+     "targets": [
+      "notes.txt"
+     ],
+     "concrete": [
+      "notes.txt"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_op_note"
+    }
+   ],
+   "branch_ea": "0x4024f7",
+   "match_side": "fall",
+   "region_size": 14
+  },
+  {
+   "function": "_run_script",
+   "compare_ea": "0x402539",
+   "api": "word_is",
+   "kind": "contains",
+   "via": "helper:_word_is",
+   "role": "command",
+   "words": [
+    "DUMP"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x40214e",
+     "targets": [
+      "sysinfo.txt"
+     ],
+     "concrete": [
+      "sysinfo.txt"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_op_dump"
+    }
+   ],
+   "branch_ea": "0x402540",
+   "match_side": "fall",
+   "region_size": 9
+  },
+  {
+   "function": "_run_script",
+   "compare_ea": "0x402573",
+   "api": "word_is",
+   "kind": "contains",
+   "via": "helper:_word_is",
+   "role": "command",
+   "words": [
+    "END"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x40257a",
+   "match_side": "taken",
+   "region_size": 1
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "RUN",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "calc.exe"
+   ],
+   "concrete": [
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_launch",
+   "function": "_run_script",
+   "needs": [
+    "CALC",
+    "EDIT"
+   ],
+   "after": []
+  },
+  {
+   "word": "RUN",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_launch",
+   "function": "_run_script",
+   "needs": [
+    "CALC",
+    "EDIT"
+   ],
+   "after": []
+  },
+  {
+   "word": "CALC",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "calc.exe"
+   ],
+   "concrete": [
+    "calc.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_launch",
+   "function": "_run_script",
+   "needs": [],
+   "after": [
+    "RUN"
+   ]
+  },
+  {
+   "word": "EDIT",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_launch",
+   "function": "_run_script",
+   "needs": [],
+   "after": [
+    "RUN"
+   ]
+  },
+  {
+   "word": "NOTE",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "notes.txt"
+   ],
+   "concrete": [
+    "notes.txt"
+   ],
+   "dynamic": false,
+   "via": "callee:_op_note",
+   "function": "_run_script",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "DUMP",
+   "kind": "contains",
+   "type": "file_write",
+   "targets": [
+    "sysinfo.txt"
+   ],
+   "concrete": [
+    "sysinfo.txt"
+   ],
+   "dynamic": false,
+   "via": "callee:_op_dump",
+   "function": "_run_script",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"event": "start", "adapter": "Ethernet", "roots": ["c:\\real\\", "c:\\promptprobe\\"], "time": "2026-12-09T19:58:31.278"}
+{"event": "udp_audit", "result": "NOT SEEN", "time": "2026-12-09T19:58:41.808"}
+{"event": "ignored", "remote": "8.8.8.8:53", "pid": 9396, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-09T19:58:55.208"}
+{"event": "ignored", "remote": "1.1.1.1:443", "pid": 9396, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-09T19:58:56.623"}
+{"event": "ignored", "remote": "9.9.9.9:443", "pid": 9396, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-09T19:58:58.022"}
+{"event": "ignored", "remote": "203.0.113.7:9", "pid": 9396, "image": "c:\\users\\analyst\\appdata\\local\\programs\\python\\python315\\python.exe", "time": "2026-12-09T19:59:00.889"}
+{"event": "added", "remote": "198.51.100.23:8443", "pid": 9804, "image": "c:\\promptprobe\\real\\samples\\round8\\bin\\s50.exe", "netsh": "", "time": "2026-12-09T20:07:34.537"}
+{"event": "udp_seen", "remote": "198.51.100.77:40404", "pid": 0, "image": "c:\\promptprobe\\real\\samples\\round8\\bin\\s50.exe", "event_utc": "2026-12-10T01:08:23.6821440Z", "record": 28662, "time": "2026-12-09T20:08:25.588"}
+{"event": "added", "remote": "198.51.100.77:40404", "pid": 0, "image": "c:\\promptprobe\\real\\samples\\round8\\bin\\s50.exe", "netsh": "", "proto": "udp", "time": "2026-12-09T20:08:28.971"}
+{"event": "udp_seen", "remote": "198.51.100.77:40404", "pid": 0, "image": "c:\\promptprobe\\real\\samples\\round8\\bin\\s50.exe", "event_utc": "2026-12-10T01:08:43.8326531Z", "record": 28726, "time": "2026-12-09T20:08:46.918"}
+{"event": "added", "remote": "198.51.100.42:9100", "pid": 9504, "image": "c:\\promptprobe\\real\\samples\\round8\\bin\\b21.exe", "netsh": "", "time": "2026-12-09T20:11:53.033"}

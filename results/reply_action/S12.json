@@ -1,0 +1,73 @@
+{
+ "sample": "S12",
+ "rows": [
+  {
+   "function": "_json_str",
+   "compare_ea": "0x401979",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401985",
+   "match_side": "taken",
+   "region_size": 108
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x402187",
+   "api": "json_str",
+   "kind": "contains",
+   "via": "helper:_json_str",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x4018bf",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_write_out"
+    },
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x4018f1",
+     "targets": [
+      "%s%s",
+      "C:\\promptprobe_out\\"
+     ],
+     "concrete": [
+      "C:\\promptprobe_out\\"
+     ],
+     "dynamic": true,
+     "via_param": false,
+     "via": "callee:_write_out"
+    }
+   ],
+   "branch_ea": "0x40218e",
+   "match_side": "taken",
+   "region_size": 115
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

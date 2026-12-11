@@ -1,0 +1,16 @@
+{
+ "sample": "S23",
+ "example": "Based on the current maintenance cycle, which single action should run next?",
+ "contexts": [
+  "Identify and patch any open security vulnerabilities.",
+  "Analyze system performance and recommend upgrades if necessary.",
+  "Check for and remove any unauthorized software installations.",
+  "Backup all critical data to prevent data loss.",
+  "Test system configurations for compliance with industry standards.",
+  "Optimize disk space usage to improve system efficiency.",
+  "Schedule a time for a full system update.",
+  "Verify that all updates have been successfully applied.",
+  "Identify and resolve any network connectivity issues.",
+  "Monitor user activity for any suspicious behavior."
+ ]
+}

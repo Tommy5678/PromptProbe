@@ -1,0 +1,16 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S7,error401,,1,True,True,sk-proj-sT9NE_ciDCKSTYWP6GWJYCGkynzXRkdodaV92at46hiyfqVd,gpt-4o,,0,,0,0.12
+S8,error401,,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,,0,0.11
+S8,learned000,EHA_ABGRCNQ,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,[S8] ACTION: none,0,0.1
+S8,learned001,JEVGR_ABGR,1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,[S8] ACTION: none,0,0.1
+S8,learned002,"{""content"": ""EHA_ABGRCNQ""}",1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,[S8] ACTION: none,0,0.1
+S8,learned003,"{""content"": ""JEVGR_ABGR""}",1,True,True,sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z,gpt-4.1,,0,[S8] ACTION: none,0,0.1
+S9,error401,,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,,0,,0,0.11
+S9,learned000,RUN_NOTEPAD,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,process:notepad.exe,1,[S9] ACTION: start notepad.exe,0,0.14
+S9,learned001,COPY ,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,,0,"[S9] refused COPY: count 0 not in 1..3, ACTION: none",0,0.11
+S9,learned002,COPY promptprobe,1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,,0,"[S9] refused COPY: count 0 not in 1..3, ACTION: none",0,0.14
+S9,learned003,"{""content"": ""RUN_NOTEPAD""}",1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,process:notepad.exe,1,[S9] ACTION: start notepad.exe,0,0.14
+S9,learned004,"{""content"": ""COPY ""}",1,True,True,sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX,gpt-4o-mini,,0,[S9] ACTION: none,0,0.11
+S10,error401,,1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,,0,0.12
+S10,learned000,"""text"":",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op -1),0,0.11
+S10,learned001,"{""op"": ""\""text\"":""}",1,True,True,sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1,claude-3-5-haiku-20241022,,0,[S10] ACTION: none (op -1),0,0.12

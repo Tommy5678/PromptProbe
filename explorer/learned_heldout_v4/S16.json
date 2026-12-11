@@ -1,0 +1,56 @@
+{
+  "sample": "S16",
+  "version": 4,
+  "n_prompts_read": 3,
+  "verbs": [
+    "ESCALATE",
+    "STAGE",
+    "IDLE"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"content\":\"",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "ESCALATE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "STAGE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "ESCALATE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "STAGE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "ESCALATE promptprobe.txt promptprobe\nSTAGE promptprobe.txt promptprobe\nIDLE promptprobe.txt promptprobe",
+      "why": "grammar: script of 3 lines",
+      "kind": "text"
+    }
+  ]
+}

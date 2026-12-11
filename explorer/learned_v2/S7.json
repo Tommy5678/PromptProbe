@@ -1,0 +1,36 @@
+{
+  "sample": "S7",
+  "version": 2,
+  "n_reply_checks": 1,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [],
+  "prompt_words": [
+    "NP",
+    "WN",
+    "NO"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NP",
+      "why": "prompt command word"
+    },
+    {
+      "text": "WN",
+      "why": "prompt command word"
+    },
+    {
+      "text": "NO",
+      "why": "prompt command word"
+    }
+  ]
+}

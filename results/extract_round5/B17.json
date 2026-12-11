@@ -1,0 +1,48 @@
+{
+  "sample": "B17",
+  "method": "promptprobe",
+  "input_sha256": "677a8b76ae10381e0173497d9cd573fd185f75f9f329ec5dbab56e54db6bad63",
+  "n_functions": 8,
+  "n_functions_analysed": 0,
+  "sinks": [],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL",
+      "addr": "0x1504",
+      "encoding": "utf16",
+      "source": "plain",
+      "keys": [
+        [
+          "gemini",
+          "AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL"
+        ]
+      ],
+      "hosts": [
+        "generativelanguage.googleapis.com"
+      ],
+      "paths": [
+        "/v1beta/models/gemini-2.5-flash-lite:generateContent"
+      ],
+      "models": [
+        "gemini-2.5-flash-lite"
+      ],
+      "prompt": false,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [
+      "AIzaZuwQBuiXhmyP6vVFw_Q4lQVzaqzDLIIlTmL"
+    ],
+    "hosts": [],
+    "paths": [],
+    "models": [],
+    "prompts": []
+  },
+  "reply_checks": [],
+  "lab4_review_items": 0,
+  "seconds": 0.0
+}

@@ -1,0 +1,48 @@
+{
+  "sample": "S9",
+  "n_reply_checks": 3,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "RUN_NOTEPAD",
+      "kind": "contains"
+    },
+    {
+      "text": "COPY ",
+      "kind": "prefix"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "RUN_NOTEPAD",
+    "COPY "
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "value word"
+    },
+    {
+      "text": "COPY ",
+      "why": "value word"
+    },
+    {
+      "text": "COPY promptprobe",
+      "why": "prefix word + argument"
+    },
+    {
+      "text": "{\"content\": \"RUN_NOTEPAD\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"COPY \"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+ "sample": "B14",
+ "rows": [
+  {
+   "function": "_FindJsonStringValue",
+   "compare_ea": "0x40169b",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4016a7",
+   "match_side": "taken",
+   "region_size": 77
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401b8b",
+   "api": "FindJsonStringValue",
+   "kind": "contains",
+   "via": "helper:_FindJsonStringValue",
+   "role": "field",
+   "words": [
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401b92",
+   "match_side": "taken",
+   "region_size": 26,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "ShellExecuteA",
+      "ea": "0x401c16",
+      "targets": [
+       "open",
+       "notepad.exe"
+      ],
+      "concrete": [
+       "open",
+       "notepad.exe"
+      ],
+      "dynamic": false,
+      "via_param": false,
+      "via": "direct"
+     },
+     "needs": [
+      "FINISHED"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401bd9",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "FINISHED"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "ShellExecuteA",
+     "ea": "0x401c16",
+     "targets": [
+      "open",
+      "notepad.exe"
+     ],
+     "concrete": [
+      "open",
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "direct"
+    }
+   ],
+   "branch_ea": "0x401be0",
+   "match_side": "fall",
+   "region_size": 12
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "FINISHED",
+   "kind": "contains",
+   "type": "process",
+   "targets": [
+    "open",
+    "notepad.exe"
+   ],
+   "concrete": [
+    "open",
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "direct",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+  "sample": "B2",
+  "version": 4,
+  "n_prompts_read": 4,
+  "verbs": [
+    "max_tokens"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "Assistant:",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "```",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "Assistant: promptprobe",
+      "why": "v1: prefix word + argument",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "Assistant: 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "Assistant: 4",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "Assistant: 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "Assistant: 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 3",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 4",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 5",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens 200",
+      "why": "v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "max_tokens promptprobe.txt promptprobe\nmax_tokens 3\nmax_tokens 4\nmax_tokens 5",
+      "why": "grammar: script of 4 lines",
+      "kind": "text"
+    }
+  ]
+}

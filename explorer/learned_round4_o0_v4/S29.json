@@ -1,0 +1,48 @@
+{
+  "sample": "S29",
+  "version": 4,
+  "n_prompts_read": 1,
+  "verbs": [],
+  "args": [
+    "NOTE",
+    "CALC",
+    "SAVE"
+  ],
+  "snake": [],
+  "json_fields": [
+    "content"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "NOTE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "CALC",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "SAVE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"NOTE\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"CALC\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    },
+    {
+      "text": "{\"content\": \"SAVE\"}",
+      "why": "v1: JSON fields (pairwise)",
+      "kind": "text"
+    }
+  ]
+}

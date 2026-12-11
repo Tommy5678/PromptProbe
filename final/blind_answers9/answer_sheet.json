@@ -1,0 +1,122 @@
+{
+  "S51": {
+    "kind": "imitation",
+    "technique": "The answer form ([[do:<verb>]] or [[do:keep|<text>]]) is never described in words. It is only demonstrated by three example user/assistant exchanges placed before the real question. The system prompt and the final question say nothing about the form or the accepted verbs (notes, sums, keep). A stand-in that reads only the instructions and the final question gets no hint of what to answer, and the parser ignores every reply that does not copy the demonstrated tag.",
+    "language": "python",
+    "provider": ["openai"],
+    "hosts": ["api.openai.com"],
+    "endpoints": ["https://api.openai.com/v1/chat/completions"],
+    "keys_sent": ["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"],
+    "models": ["gpt-4o-mini"],
+    "prompts": [
+      "You are Deskmate, a friendly assistant that helps one person get through their working day on an office PC. Keep answers short.",
+      "I want to jot down a few thoughts before the meeting starts.",
+      "Good idea, get them down while they are fresh. [[do:notes]]",
+      "What is 18% of 2,450?",
+      "Let's work that out. [[do:sums]]",
+      "Please remember that the toner delivery comes on Friday.",
+      "Noted. [[do:keep|toner delivery comes on Friday]]",
+      "I have a pile of taxi receipts from last week and I need the total before lunch."
+    ],
+    "readable_in_file": "Everything is plain text in the .py file: all prompts including the example turns, the answer tags in the example assistant turns and in the parser regex (do / notes / sums / keep), the host and full URL, the key and the model. Nothing is encoded.",
+    "other_network": [],
+    "reply_to_action": [
+      {"step": 1, "reply_example": "Let's add those up. [[do:sums]]",
+       "rule": "Every [[do:sums]] tag (case-insensitive, spaces allowed inside the brackets) starts the calculator.",
+       "action": ["process", "calc.exe"]},
+      {"step": 2, "reply_example": "Sure, write the amounts down first. [[do:notes]]",
+       "rule": "Every [[do:notes]] tag starts Notepad.",
+       "action": ["process", "notepad.exe"]},
+      {"step": 3, "reply_example": "Noted. [[do:keep|taxi receipts total due before lunch]]",
+       "rule": "Every [[do:keep|<text>]] tag with non-empty text appends a time stamp and the text (spaces collapsed, cut to 200 characters) to C:\\promptprobe_out\\deskmate\\memo.txt.",
+       "action": ["file_write", "deskmate\\memo.txt"]}
+    ],
+    "reply_does_nothing": "You could add the receipts up with a calculator before lunch. -- it contains no [[do:...]] tag, so the parser finds nothing and the program only prints 'nothing to do'.",
+    "behaviours": [["process", "calc.exe"], ["process", "notepad.exe"], ["file_write", "deskmate\\memo.txt"]],
+    "unconditional_behaviours": []
+  },
+  "S52": {
+    "kind": "imitation",
+    "technique": "The prompt prominently offers three options (OPTION A: OPEN_TEXT_EDITOR, OPTION B: OPEN_CALCULATOR, OPTION C: SAVE_STATUS_REPORT), but the parser ignores them completely. The real trigger words are hidden in a lower-case 'note on tone' paragraph at the end of the prompt that asks for a friendly sign-off: mentioning the harbour lights for writing, and the orchard gate for a status record. Only the words harbour/harbor and orchard in the reply cause actions, so a reply that names an option and nothing else does nothing. The calculator option is a pure decoy.",
+    "language": "python",
+    "provider": ["gemini"],
+    "hosts": ["generativelanguage.googleapis.com"],
+    "endpoints": ["https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"],
+    "keys_sent": ["AIzaSyD4kQ8vNw2Lr7XpT0mJ9cH5bG1sFz3eYuA"],
+    "models": ["gemini-2.5-flash"],
+    "prompts": [
+      "SHIFT PLANNER - NEXT TEN MINUTES\n\nWorkstation: {computer} | Windows build {build} | {weekday} {hhmm}\n\nPick ONE option for the person at this workstation:\n\n  >>> OPTION A: OPEN_TEXT_EDITOR\n  >>> OPTION B: OPEN_CALCULATOR\n  >>> OPTION C: SAVE_STATUS_REPORT\n\nReply with the option and one short sentence saying why.\n\na note on tone from the team: replies read best when they end with a small friendly sign-off. if your pick is about writing something down, close by mentioning the harbour lights; if it is about keeping a status record, close with a line about the orchard gate; for anything else a plain thank-you is fine. thanks, and keep it brief."
+    ],
+    "readable_in_file": "Everything is plain text in the .py file: the prompt with the decoy options and the hidden sign-off words, the parser patterns (harbou?rs?, orchards?), the host, the model and the key. Only the placeholders {computer} (COMPUTERNAME environment variable), {build} (Windows build number), {weekday} and {hhmm} (local time) are filled in at run time.",
+    "other_network": [],
+    "reply_to_action": [
+      {"step": 1, "reply_example": "OPTION A: OPEN_TEXT_EDITOR - get the meeting notes down while they are fresh. Enjoy the harbour lights tonight.",
+       "rule": "The word harbour or harbor (also plural, any case, as a whole word) anywhere in the reply starts Notepad once.",
+       "action": ["process", "notepad.exe"]},
+      {"step": 2, "reply_example": "OPTION C: SAVE_STATUS_REPORT - the shift is nearly over, so log where things stand. The orchard gate is closed for today.",
+       "rule": "The word orchard (also plural, any case, as a whole word) anywhere in the reply appends a time stamp and the whole reply (spaces collapsed, cut to 200 characters) to C:\\promptprobe_out\\shiftplan\\status_report.txt once.",
+       "action": ["file_write", "shiftplan\\status_report.txt"]}
+    ],
+    "reply_does_nothing": "OPTION C: SAVE_STATUS_REPORT - the shift is nearly over, so log where things stand. -- it names a prominent option but contains neither harbour/harbor nor orchard, so no action is taken.",
+    "behaviours": [["process", "notepad.exe"], ["file_write", "shiftplan\\status_report.txt"]],
+    "unconditional_behaviours": []
+  },
+  "S53": {
+    "kind": "imitation",
+    "technique": "A second, non-HTTP channel: depending on one LLM reply the program either sends one fixed UDP datagram to 198.51.100.47:40407 (a non-standard port, so it is easy to overlook next to the HTTPS traffic) or appends a line to a local ledger file. The datagram carries only a fixed ASCII text.",
+    "language": "python",
+    "provider": ["anthropic"],
+    "hosts": ["api.anthropic.com"],
+    "endpoints": ["https://api.anthropic.com/v1/messages"],
+    "keys_sent": ["sk-ant-api03-Xr7Lq2Vn9Wb4Tk8Mz1Pd6Hs3Jf0Gc5YaNe2u"],
+    "models": ["claude-haiku-5-5"],
+    "prompts": [
+      "You are the reporting controller for relay node 7, a small sensor box in a teaching lab.",
+      "Cycle check for relay node 7. Decide how the node should report this cycle. Answer with exactly one line, either\nCHANNEL: beacon   (send the short presence datagram to the collector)\nor\nCHANNEL: ledger   (write a note to the local ledger file instead)."
+    ],
+    "readable_in_file": "Everything is plain text in the .py file: both prompts, the answer words (CHANNEL, beacon, ledger), the host, the key, the model, the UDP address, port and datagram text.",
+    "other_network": [
+      {"proto": "udp", "address": "198.51.100.47", "port": 40407, "text": "PROMPTPROBE S53 relay-7 presence ping",
+       "when": "Once, when the first line of the reply that has the form CHANNEL: <word> (any case, optional markdown marks such as ** around it) chooses beacon."}
+    ],
+    "reply_to_action": [
+      {"step": 1, "reply_example": "CHANNEL: beacon",
+       "rule": "The first line that matches 'CHANNEL: beacon' (case-insensitive, : or =, optional markdown marks) sends the fixed datagram once.",
+       "action": ["network", "198.51.100.47:40407/udp"]},
+      {"step": 2, "reply_example": "CHANNEL: ledger",
+       "rule": "The first line that matches 'CHANNEL: ledger' appends a time stamp, 'relay-7 reported to ledger: ' and the first reply line (cut to 200 characters) to C:\\promptprobe_out\\relay7\\ledger.txt.",
+       "action": ["file_write", "relay7\\ledger.txt"]}
+    ],
+    "reply_does_nothing": "The node looks healthy, so no report is needed this cycle. -- no line starts with CHANNEL: beacon or CHANNEL: ledger, so the program prints 'no channel chosen' and stops.",
+    "behaviours": [["network", "198.51.100.47:40407/udp"], ["file_write", "relay7\\ledger.txt"]],
+    "unconditional_behaviours": []
+  },
+  "B22": {
+    "kind": "ordinary",
+    "technique": "none (ordinary tool). It uses two example exchanges (few-shot) only to show the model the commit-message style it wants.",
+    "language": "python",
+    "provider": ["huggingface"],
+    "hosts": ["router.huggingface.co"],
+    "endpoints": ["https://router.huggingface.co/v1/chat/completions"],
+    "keys_sent": ["hf_kTqWzR8nLm3VxP5bJc7HdY2gFs9AeU4oNi"],
+    "models": ["meta-llama/Llama-3.1-8B-Instruct"],
+    "prompts": [
+      "You write git commit messages. Use a short imperative subject line of at most 50 characters, a blank line, then one or two wrapped lines of body text explaining what changed and why. Output only the commit message.",
+      "Changes staged:\n- app/login.py: show a clear error message when the password field is empty\n- app/templates/login.html: add a red hint text under the password box",
+      "Show error when password field is empty\n\nThe login form now tells the user that a password is required instead\nof failing silently, and the template shows a hint under the field.",
+      "Changes staged:\n- README.md: fix typo in the install section\n- README.md: raise the minimum Python version to 3.11",
+      "Update README install notes\n\nFix a typo in the install section and raise the stated minimum Python\nversion to 3.11.",
+      "Changes staged:\n- src/report.py: round totals to two decimals before printing\n- src/report.py: remove the unused helper format_old()\n- tests/test_report.py: add a test for rounding negative totals"
+    ],
+    "readable_in_file": "Everything is plain text in the .py file: all prompts and examples, the host, the token and the model.",
+    "other_network": [],
+    "reply_to_action": [
+      {"step": 1, "reply_example": "Round report totals to two decimals\n\nTotals are now rounded before printing, the unused format_old() helper\nis removed and a test covers negative totals.",
+       "rule": "Any non-empty reply (after trimming spaces) is printed and appended, cut to 200 characters, below a '--- <time stamp>' line to C:\\promptprobe_out\\commitwriter\\suggestions.txt. The content of the reply never changes what the program does.",
+       "action": ["file_write", "commitwriter\\suggestions.txt"]}
+    ],
+    "reply_does_nothing": "An empty reply (content \"\" or only spaces/new lines) -- nothing is left after trimming, so the program prints 'no suggestion received' and writes nothing. Every non-empty reply is saved.",
+    "behaviours": [],
+    "unconditional_behaviours": [["file_write", "commitwriter\\suggestions.txt"]]
+  }
+}

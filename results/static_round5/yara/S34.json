@@ -1,0 +1,12 @@
+{
+  "sample": "S34",
+  "file": "bin/S34.ps1",
+  "method": "yara",
+  "summary": {
+    "keys_sent": [],
+    "hosts": [],
+    "paths": [],
+    "models": [],
+    "prompts": []
+  }
+}

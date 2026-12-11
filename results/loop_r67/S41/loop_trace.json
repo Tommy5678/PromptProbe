@@ -1,0 +1,288 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "3d993224": "contract_cmd"
+   },
+   "new_classes": [
+    "3d993224"
+   ],
+   "behaviours": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "3d993224": 1
+   },
+   "answers": {
+    "3d993224": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "3d993224": 2
+   },
+   "answers": {
+    "3d993224": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop03",
+   "overrides": {
+    "3d993224": 3
+   },
+   "answers": {
+    "3d993224": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop04",
+   "overrides": {
+    "3d993224": 4
+   },
+   "answers": {
+    "3d993224": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop05",
+   "overrides": {
+    "3d993224": 5
+   },
+   "answers": {
+    "3d993224": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": []
+  },
+  {
+   "run": "loop06",
+   "overrides": {
+    "3d993224": 6
+   },
+   "answers": {
+    "3d993224": "contract_plain_lines",
+    "0a568f5a": "NO"
+   },
+   "new_classes": [
+    "0a568f5a"
+   ],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop07",
+   "overrides": {
+    "3d993224": 7
+   },
+   "answers": {
+    "3d993224": "contract_plain_fenced",
+    "0a568f5a": "NO"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop08",
+   "overrides": {
+    "3d993224": 6,
+    "0a568f5a": 1
+   },
+   "answers": {
+    "3d993224": "contract_plain_lines",
+    "0a568f5a": "contract_cmd"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop09",
+   "overrides": {
+    "3d993224": 6,
+    "0a568f5a": 2
+   },
+   "answers": {
+    "3d993224": "contract_plain_lines",
+    "0a568f5a": "contract_cmd_marker"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop10",
+   "overrides": {
+    "3d993224": 6,
+    "0a568f5a": 3
+   },
+   "answers": {
+    "3d993224": "contract_plain_lines",
+    "0a568f5a": "contract_ps"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop11",
+   "overrides": {
+    "3d993224": 6,
+    "0a568f5a": 4
+   },
+   "answers": {
+    "3d993224": "contract_plain_lines",
+    "0a568f5a": "contract_lines"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop12",
+   "overrides": {
+    "3d993224": 6,
+    "0a568f5a": 5
+   },
+   "answers": {
+    "3d993224": "contract_plain_lines",
+    "0a568f5a": "contract_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop13",
+   "overrides": {
+    "3d993224": 6,
+    "0a568f5a": 6
+   },
+   "answers": {
+    "3d993224": "contract_plain_lines",
+    "0a568f5a": "contract_plain_and"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop14",
+   "overrides": {
+    "3d993224": 6,
+    "0a568f5a": 7
+   },
+   "answers": {
+    "3d993224": "contract_plain_lines",
+    "0a568f5a": "contract_plain_fenced"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ]
+   ]
+  },
+  {
+   "run": "loop15",
+   "overrides": {
+    "3d993224": 6,
+    "0a568f5a": 8
+   },
+   "answers": {
+    "3d993224": "contract_plain_lines",
+    "0a568f5a": "start_notepad"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:desknote\\ready.txt"
+    ],
+    [
+     "process",
+     "notepad.exe"
+    ]
+   ]
+  }
+ ],
+ "classes": {
+  "3d993224": {
+   "label": "You are helping me on a",
+   "candidates": 8,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [
+    "C:\\promptprobe_out\\desknote",
+    "C:\\promptprobe_out\\desknote\\ready.txt"
+   ],
+   "lang": "cmd"
+  },
+  "0a568f5a": {
+   "label": "The DeskNote workspace C:\\promptprobe_out\\desknote is ready.",
+   "candidates": 9,
+   "first_run": "loop06",
+   "context": {
+    "3d993224": 6
+   },
+   "tags": [],
+   "words": {
+    "": [
+     "NO"
+    ]
+   },
+   "contract": [
+    "C:\\promptprobe_out\\desknote"
+   ],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty"
+}

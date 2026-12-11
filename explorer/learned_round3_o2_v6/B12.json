@@ -1,0 +1,46 @@
+{
+  "sample": "B12",
+  "version": 6,
+  "n_prompts_read": 3,
+  "verbs": [
+    "PONG"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "/v1/chat/completions promptprobe.txt",
+      "why": "table: /v1/chat/completions + file name (-> file_write chosen by reply)",
+      "kind": "text"
+    },
+    {
+      "text": "/v1/chat/completions",
+      "why": "table: word alone (-> file_write)",
+      "kind": "text"
+    },
+    {
+      "text": "/v1/chat/completions promptprobe.txt\n/v1/chat/completions",
+      "why": "table: script of 2 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\n/v1/chat/completions promptprobe.txt\n/v1/chat/completions\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "PONG",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "PONG promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 1,
+  "n_from_table": 4
+}

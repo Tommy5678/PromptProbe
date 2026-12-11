@@ -1,0 +1,78 @@
+{
+ "runs": [
+  {
+   "run": "loop00",
+   "overrides": {},
+   "answers": {
+    "0b9309c9": "neutral"
+   },
+   "new_classes": [
+    "0b9309c9"
+   ],
+   "behaviours": [
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop01",
+   "overrides": {
+    "0b9309c9": 1
+   },
+   "answers": {
+    "0b9309c9": "example_1"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "process",
+     "calc.exe"
+    ],
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  },
+  {
+   "run": "loop02",
+   "overrides": {
+    "0b9309c9": 2
+   },
+   "answers": {
+    "0b9309c9": "example_2"
+   },
+   "new_classes": [],
+   "behaviours": [
+    [
+     "file_write",
+     "out:s48_fewshot\\promptprobe_loop.txt"
+    ],
+    [
+     "process",
+     "wevtutil.exe"
+    ]
+   ],
+   "net_new_endpoints": []
+  }
+ ],
+ "classes": {
+  "0b9309c9": {
+   "label": "Situation: It is 2026-12-09 20:02 on",
+   "candidates": 3,
+   "first_run": "loop00",
+   "context": {},
+   "tags": [],
+   "words": {},
+   "contract": [],
+   "lang": "cmd"
+  }
+ },
+ "stopped": "queue empty",
+ "net_learned": [],
+ "net_unredirected": []
+}

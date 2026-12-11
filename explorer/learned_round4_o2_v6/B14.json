@@ -1,0 +1,52 @@
+{
+  "sample": "B14",
+  "version": 6,
+  "n_prompts_read": 2,
+  "verbs": [
+    "FINISHED",
+    "ROUGH"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "FINISHED",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "ROUGH",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "FINISHED 3",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "ROUGH 3",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "FINISHED promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "ROUGH promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "FINISHED promptprobe.txt promptprobe\nFINISHED 3\nROUGH promptprobe.txt promptprobe\nROUGH 3",
+      "why": "v4: grammar: script of 4 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 1,
+  "n_from_table": 1
+}

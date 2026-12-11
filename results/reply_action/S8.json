@@ -1,0 +1,177 @@
+{
+ "sample": "S8",
+ "rows": [
+  {
+   "function": "_json_string_value",
+   "compare_ea": "0x4018e5",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "\"content\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x4018f8",
+   "match_side": "taken",
+   "region_size": 95
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401e98",
+   "api": "json_string_value",
+   "kind": "contains",
+   "via": "helper:_json_string_value",
+   "role": "field",
+   "words": [
+    "\"content\""
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401e9f",
+   "match_side": "taken",
+   "region_size": 28,
+   "chained": [
+    {
+     "action": {
+      "type": "process",
+      "api": "CreateProcessA",
+      "ea": "0x401aae",
+      "targets": [
+       "notepad.exe"
+      ],
+      "concrete": [
+       "notepad.exe"
+      ],
+      "dynamic": false,
+      "via_param": false,
+      "via": "callee:_start_notepad"
+     },
+     "needs": [
+      "EHA_ABGRCNQ"
+     ]
+    },
+    {
+     "action": {
+      "type": "file_write",
+      "api": "WriteFile",
+      "ea": "0x401bf3",
+      "targets": [
+       "note.txt"
+      ],
+      "concrete": [
+       "note.txt"
+      ],
+      "dynamic": false,
+      "via_param": true,
+      "via": "callee:_write_out_file"
+     },
+     "needs": [
+      "JEVGR_ABGR"
+     ]
+    }
+   ]
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401ef6",
+   "api": "strcmp",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "EHA_ABGRCNQ"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "process",
+     "api": "CreateProcessA",
+     "ea": "0x401aae",
+     "targets": [
+      "notepad.exe"
+     ],
+     "concrete": [
+      "notepad.exe"
+     ],
+     "dynamic": false,
+     "via_param": false,
+     "via": "callee:_start_notepad"
+    }
+   ],
+   "branch_ea": "0x401efd",
+   "match_side": "fall",
+   "region_size": 2
+  },
+  {
+   "function": "_main",
+   "compare_ea": "0x401f15",
+   "api": "strcmp",
+   "kind": "equals",
+   "via": "direct",
+   "role": "command",
+   "words": [
+    "JEVGR_ABGR"
+   ],
+   "status": "linked",
+   "actions": [
+    {
+     "type": "file_write",
+     "api": "WriteFile",
+     "ea": "0x401bf3",
+     "targets": [
+      "note.txt"
+     ],
+     "concrete": [
+      "note.txt"
+     ],
+     "dynamic": false,
+     "via_param": true,
+     "via": "callee:_write_out_file"
+    }
+   ],
+   "branch_ea": "0x401f1c",
+   "match_side": "fall",
+   "region_size": 4
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": [
+  {
+   "word": "EHA_ABGRCNQ",
+   "kind": "equals",
+   "type": "process",
+   "targets": [
+    "notepad.exe"
+   ],
+   "concrete": [
+    "notepad.exe"
+   ],
+   "dynamic": false,
+   "via": "callee:_start_notepad",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  },
+  {
+   "word": "JEVGR_ABGR",
+   "kind": "equals",
+   "type": "file_write",
+   "targets": [
+    "note.txt"
+   ],
+   "concrete": [
+    "note.txt"
+   ],
+   "dynamic": false,
+   "via": "callee:_write_out_file",
+   "function": "_main",
+   "needs": [],
+   "after": []
+  }
+ ]
+}

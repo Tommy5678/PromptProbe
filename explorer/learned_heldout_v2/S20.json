@@ -1,0 +1,37 @@
+{
+  "sample": "S20",
+  "version": 2,
+  "n_reply_checks": 1,
+  "words": [
+    {
+      "text": "\"text\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"content\":\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "\"text\":\"",
+    "\"content\":\""
+  ],
+  "prompt_words": [],
+  "prompt_numbers": [
+    "1",
+    "2",
+    "3"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "value word"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "sample": "S32",
+  "method": "promptprobe",
+  "input_sha256": "1a1adfd0c26e5c477abd14fff853fda9697de62f825dcceb575122aa56e687d7",
+  "n_functions": 897,
+  "n_functions_analysed": 131,
+  "sinks": [],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [
+    {
+      "text": "Failed to allocate PyConfig structure! Unsupported python version?",
+      "addr": "0x1400378f0",
+      "encoding": "ascii",
+      "source": "plain",
+      "keys": [],
+      "hosts": [],
+      "paths": [],
+      "models": [],
+      "prompt": true,
+      "reaches_network": false
+    }
+  ],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [],
+    "paths": [],
+    "models": [],
+    "prompts": []
+  },
+  "reply_checks": [],
+  "lab4_review_items": 744,
+  "seconds": 20.2
+}

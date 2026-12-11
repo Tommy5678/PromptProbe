@@ -1,0 +1,3 @@
+SHA256 hash of C:\real\pl\e24fe0dd0bf8d3943d9c4282f172746af6b0787539b371e6626bdb86605ccd70.exe:
+e24fe0dd0bf8d3943d9c4282f172746af6b0787539b371e6626bdb86605ccd70
+CertUtil: -hashfile command completed successfully.

@@ -1,0 +1,64 @@
+{
+  "sample": "B4",
+  "version": 2,
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "BUG",
+      "kind": "contains"
+    },
+    {
+      "text": "FEATURE",
+      "kind": "contains"
+    },
+    {
+      "text": "QUESTION",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "BUG",
+    "FEATURE",
+    "QUESTION"
+  ],
+  "prompt_words": [
+    "BUG",
+    "FEATURE",
+    "QUESTION"
+  ],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "BUG",
+      "why": "value word"
+    },
+    {
+      "text": "FEATURE",
+      "why": "value word"
+    },
+    {
+      "text": "QUESTION",
+      "why": "value word"
+    },
+    {
+      "text": "{\"content\": \"BUG\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"FEATURE\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"content\": \"QUESTION\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

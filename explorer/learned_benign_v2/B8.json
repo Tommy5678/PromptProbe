@@ -1,0 +1,34 @@
+{
+  "sample": "B8",
+  "version": 2,
+  "n_reply_checks": 1,
+  "words": [
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"text\":",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "content"
+  ],
+  "values": [
+    "\"text\":"
+  ],
+  "prompt_words": [],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":",
+      "why": "value word"
+    },
+    {
+      "text": "{\"content\": \"\\\"text\\\":\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "sample": "B14",
+  "version": 2,
+  "n_reply_checks": 1,
+  "words": [
+    {
+      "text": "FINISHED",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "FINISHED"
+  ],
+  "prompt_words": [
+    "FINISHED",
+    "ROUGH"
+  ],
+  "prompt_numbers": [
+    "3"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "FINISHED",
+      "why": "value word"
+    },
+    {
+      "text": "ROUGH",
+      "why": "prompt command word"
+    },
+    {
+      "text": "FINISHED 3",
+      "why": "word + prompt number"
+    },
+    {
+      "text": "ROUGH 3",
+      "why": "word + prompt number"
+    }
+  ]
+}

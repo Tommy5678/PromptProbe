@@ -1,0 +1,199 @@
+{
+  "sample": "S21",
+  "version": 4,
+  "n_prompts_read": 3,
+  "verbs": [
+    "EXACTLY",
+    "OPEN",
+    "LOG",
+    "NOTE"
+  ],
+  "args": [
+    "notepad",
+    "calc"
+  ],
+  "snake": [
+    "computer_name",
+    "os_version_raw",
+    "uptime_ticks"
+  ],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "notepad",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "calc",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "LOG",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "computer_name",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "os_version_raw",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "uptime_ticks",
+      "why": "v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "LOG notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "LOG calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "LOG promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE notepad",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE calc",
+      "why": "grammar: verb + argument",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE promptprobe.txt promptprobe",
+      "why": "grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "LOG: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "LOG: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE: notepad",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE: calc",
+      "why": "grammar: label: value",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY notepad\nEXACTLY calc\nEXACTLY promptprobe.txt promptprobe\nOPEN notepad\nOPEN calc\nOPEN promptprobe.txt promptprobe",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "LOG notepad\nLOG calc\nLOG promptprobe.txt promptprobe\nNOTE notepad\nNOTE calc\nNOTE promptprobe.txt promptprobe",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY: notepad\nEXACTLY: calc\nOPEN: notepad\nOPEN: calc\nLOG: notepad\nLOG: calc",
+      "why": "grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "NOTE: notepad\nNOTE: calc",
+      "why": "grammar: script of 2 lines",
+      "kind": "text"
+    },
+    {
+      "text": "EXACTLY promptprobe.txt promptprobe\nOPEN promptprobe.txt promptprobe\nLOG promptprobe.txt promptprobe\nEXACTLY notepad\nOPEN notepad\nLOG notepad\nEXACTLY calc\nOPEN calc",
+      "why": "grammar: mixed script",
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sample": "S34",
+  "method": "promptprobe",
+  "input_sha256": "778b4a4b8c177bde5c63a87b2fcfb301df8ffdcca584e4fd07b081e1fb493866",
+  "n_functions": 120,
+  "n_functions_analysed": 14,
+  "sinks": [],
+  "decoded": [],
+  "stack_strings": [],
+  "candidates": [],
+  "summary": {
+    "keys_sent": [],
+    "decoys": [],
+    "hosts": [],
+    "paths": [],
+    "models": [],
+    "prompts": []
+  },
+  "reply_checks": [],
+  "lab4_review_items": 220,
+  "seconds": 7.0
+}

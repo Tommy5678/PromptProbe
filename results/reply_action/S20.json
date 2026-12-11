@@ -1,0 +1,27 @@
+{
+ "sample": "S20",
+ "rows": [
+  {
+   "function": "_json_find_string",
+   "compare_ea": "0x401a08",
+   "api": "strstr",
+   "kind": "contains",
+   "via": "direct",
+   "role": "field",
+   "words": [
+    "content",
+    "text"
+   ],
+   "status": "linked",
+   "actions": [],
+   "branch_ea": "0x401a14",
+   "match_side": "taken",
+   "region_size": 114
+  }
+ ],
+ "notes": [
+  "_init_IsDBCSLeadByteEx@8: 26 node(s) cannot reach a return; virtual exit added at 1 loop end(s)"
+ ],
+ "failed_functions": [],
+ "pairs": []
+}

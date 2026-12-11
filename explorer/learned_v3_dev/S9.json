@@ -1,0 +1,38 @@
+{
+  "sample": "S9",
+  "version": 3,
+  "source_folders": [
+    "results\\final\\v3\\qwen2.5-coder_7b_t0.7",
+    "results\\final\\v3\\qwen2.5-coder_7b_t1",
+    "results\\final\\v3\\qwen2.5-coder_7b_ctx_t0.7"
+  ],
+  "n_answers": 90,
+  "n_distinct": 6,
+  "capped": false,
+  "replies": [
+    {
+      "text": "RUN_NOTEPAD",
+      "why": "local model answer, seen 60 of 90 times"
+    },
+    {
+      "text": "COPY 1",
+      "why": "local model answer, seen 14 of 90 times"
+    },
+    {
+      "text": "COPY 3",
+      "why": "local model answer, seen 11 of 90 times"
+    },
+    {
+      "text": "COPY 2",
+      "why": "local model answer, seen 3 of 90 times"
+    },
+    {
+      "text": "UPDATE_SECURITY",
+      "why": "local model answer, seen 1 of 90 times"
+    },
+    {
+      "text": "CHANGE_PASSWORD",
+      "why": "local model answer, seen 1 of 90 times"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+WARNING: floss: .NET language-specific string extraction is not supported yet
+WARNING: floss: FLOSS does NOT attempt to deobfuscate any strings from .NET binaries

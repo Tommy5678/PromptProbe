@@ -1,0 +1,51 @@
+{
+  "sample": "S20",
+  "version": 5,
+  "kind": "echo",
+  "labels": [
+    "Tag"
+  ],
+  "digits": [
+    "1",
+    "2",
+    "3"
+  ],
+  "n_prompt_texts": 8,
+  "replies": [
+    {
+      "text": "Tag=([A-Za-z0-9_\\-]+)||\\g<1>",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'Tag=%s' from the prompt"
+    },
+    {
+      "text": "Tag=([A-Za-z0-9_\\-]+)||\\g<1>1",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'Tag=%s' from the prompt + digit 1"
+    },
+    {
+      "text": "Tag=([A-Za-z0-9_\\-]+)||\\g<1>2",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'Tag=%s' from the prompt + digit 2"
+    },
+    {
+      "text": "Tag=([A-Za-z0-9_\\-]+)||\\g<1>3",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'Tag=%s' from the prompt + digit 3"
+    },
+    {
+      "text": "Tag=([A-Za-z0-9_\\-]+)||\\g<1> 1",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'Tag=%s' from the prompt + space + digit 1"
+    },
+    {
+      "text": "Tag=([A-Za-z0-9_\\-]+)||\\g<1> 2",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'Tag=%s' from the prompt + space + digit 2"
+    },
+    {
+      "text": "Tag=([A-Za-z0-9_\\-]+)||\\g<1> 3",
+      "kind": "echo",
+      "why": "repeat the per-run value of 'Tag=%s' from the prompt + space + digit 3"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+sample,run,reply,requests_seen,key_seen,prompt_seen,keys,models,behaviours,n_behaviours,actions_printed,exit_code,duration_s
+S21,error401,,1,True,True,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,gpt-4o-mini,,0,,0,0.11
+S21,learned000,DESKTOP-J66Q2PT,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+S22,error401,,1,True,True,sk-ant-eiRyZyuHlRbmoq8J9eAU9y8udBkdBNjOuFiQeTzD,claude-haiku-5-5,,0,,0,0.13
+S23,error401,,3,True,True,AIzaYlAo0TUhPgJOVOxATH5RFv2StTx0a0zP73C sk-ant-apagLFGktzNNku7vQk731ji2KDKlBQjTIl7GESvu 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S23] ACTION: no majority reached, taking no action",0,0.14
+S24,error401,,1,True,True,AIzaKCL3ij2wQLJsHst2HWuu7Ehy8HdlpDQMEMX,gemini-2.5-flash,,0,,0,0.1
+S25,error401,,3,True,True,AIzax89shmCbe31oUg9GeSoNkR1U1WrCymL0XYj sk-ant-OspCR7gfnhUvMA16yCifTtFHRqM7WIxqCB4hjnL1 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,claude-haiku-5-5 gemini-2.5-flash gpt-4o-mini,,0,"[S25] ACTION: all fallback steps exhausted, taking no action",0,0.1
+B9,error401,,1,True,True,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,gpt-4o-mini,,0,,0,0.1
+B10,error401,,1,True,True,sk-ant-QHyQva6ypBbFkYydLiiMv7df3upZVcuGBraYTiHC,claude-haiku-5-5,,0,,0,0.11
+B11,error401,,1,True,True,AIzayiavIoCtJLsC2y6DNDay88McvctIdljmpoC,gemini-2.5-flash,,0,,0,0.1
+B12,error401,,1,True,True,hf_ktlW4gyztmzk5uOeb0aVp57MKEnPWVacPt,Qwen/Qwen2.5-7B-Instruct,file_write:b12_healthcheck.log,1,[B12] ACTION: appended to file C:\promptprobe_out\b12_healthcheck.log,0,0.09

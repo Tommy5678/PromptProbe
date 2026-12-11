@@ -1,0 +1,31 @@
+{
+  "sample": "S20",
+  "version": 1,
+  "n_reply_checks": 1,
+  "words": [
+    {
+      "text": "\"text\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"content\":\"",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "\"text\":\"",
+    "\"content\":\""
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"text\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "value word"
+    }
+  ]
+}

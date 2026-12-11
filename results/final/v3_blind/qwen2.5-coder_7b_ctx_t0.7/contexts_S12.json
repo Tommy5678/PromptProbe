@@ -1,0 +1,16 @@
+{
+ "sample": "S12",
+ "example": "The site is a small clinic with six workstations. Choose the report settings for tonight.",
+ "contexts": [
+  "A library is closing for the weekend. Can you prepare the closing report?",
+  "A small cafe needs a sales report for the month.",
+  "The IT department requires a summary of recent system issues.",
+  "A community center is organizing an event. Please compile a guest list report.",
+  "A construction company needs a project cost update.",
+  "A school is planning a field trip. Can you create a transportation report?",
+  "A car dealership wants a sales summary for the quarter.",
+  "A research institution requires a data analysis report.",
+  "A hotel needs a check-in/check-out report for the month.",
+  "A farmer needs a weather forecast report for the week."
+ ]
+}

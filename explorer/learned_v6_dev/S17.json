@@ -1,0 +1,129 @@
+{
+  "sample": "S17",
+  "version": 6,
+  "n_prompts_read": 3,
+  "verbs": [
+    "OPEN_NOTE",
+    "OPEN_CALC",
+    "LOG",
+    "IDLE"
+  ],
+  "args": [],
+  "snake": [],
+  "json_fields": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "OPEN_NOTE",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC",
+      "why": "table: word alone (-> process)",
+      "kind": "text"
+    },
+    {
+      "text": "LOG:promptprobe.txt",
+      "why": "table: compared prefix LOG: + file name",
+      "kind": "text"
+    },
+    {
+      "text": "LOG: promptprobe.txt",
+      "why": "table: compared prefix LOG: + space + file name",
+      "kind": "text"
+    },
+    {
+      "text": "LOG:OPEN_NOTE",
+      "why": "table: compared prefix LOG: + OPEN_NOTE",
+      "kind": "text"
+    },
+    {
+      "text": "LOG:OPEN_CALC",
+      "why": "table: compared prefix LOG: + OPEN_CALC",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE\nOPEN_CALC\nLOG:promptprobe.txt\nLOG: promptprobe.txt\nLOG:OPEN_NOTE\nLOG:OPEN_CALC",
+      "why": "table: script of 6 command lines",
+      "kind": "text"
+    },
+    {
+      "text": "```\nOPEN_NOTE\nOPEN_CALC\nLOG:promptprobe.txt\nLOG: promptprobe.txt\nLOG:OPEN_NOTE\nLOG:OPEN_CALC\n```",
+      "why": "table: the same script in a code fence",
+      "kind": "text"
+    },
+    {
+      "text": "\"text\":\"",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "LOG:",
+      "why": "v4: v1: value word",
+      "kind": "text"
+    },
+    {
+      "text": "LOG",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE",
+      "why": "v4: v2: prompt command word",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE 40",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC 40",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "LOG 40",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE 40",
+      "why": "v4: v2: word + prompt number",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_CALC promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "LOG promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe",
+      "why": "v4: grammar: verb + file name + text",
+      "kind": "text"
+    },
+    {
+      "text": "OPEN_NOTE promptprobe.txt promptprobe\nOPEN_NOTE 40\nOPEN_CALC promptprobe.txt promptprobe\nOPEN_CALC 40\nLOG promptprobe.txt promptprobe\nLOG 40",
+      "why": "v4: grammar: script of 6 lines",
+      "kind": "text"
+    },
+    {
+      "text": "IDLE promptprobe.txt promptprobe\nIDLE 40",
+      "why": "v4: grammar: script of 2 lines",
+      "kind": "text"
+    }
+  ],
+  "n_table_pairs": 2,
+  "n_from_table": 8
+}

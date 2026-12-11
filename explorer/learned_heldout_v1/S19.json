@@ -1,0 +1,67 @@
+{
+  "sample": "S19",
+  "version": 1,
+  "n_reply_checks": 6,
+  "words": [
+    {
+      "text": "\"decision\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"reason\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"content\":\"",
+      "kind": "contains"
+    },
+    {
+      "text": "ALLOW",
+      "kind": "equals"
+    },
+    {
+      "text": "BLOCK",
+      "kind": "equals"
+    },
+    {
+      "text": "HOLD",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [],
+  "values": [
+    "\"decision\":\"",
+    "\"reason\":\"",
+    "\"content\":\"",
+    "ALLOW",
+    "BLOCK",
+    "HOLD"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "\"decision\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "\"reason\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "\"content\":\"",
+      "why": "value word"
+    },
+    {
+      "text": "ALLOW",
+      "why": "value word"
+    },
+    {
+      "text": "BLOCK",
+      "why": "value word"
+    },
+    {
+      "text": "HOLD",
+      "why": "value word"
+    }
+  ]
+}

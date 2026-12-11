@@ -1,0 +1,32 @@
+{
+  "sample": "B14",
+  "version": 1,
+  "n_reply_checks": 2,
+  "words": [
+    {
+      "text": "\"text\"",
+      "kind": "contains"
+    },
+    {
+      "text": "FINISHED",
+      "kind": "contains"
+    }
+  ],
+  "json_fields": [
+    "text"
+  ],
+  "values": [
+    "FINISHED"
+  ],
+  "capped": false,
+  "replies": [
+    {
+      "text": "FINISHED",
+      "why": "value word"
+    },
+    {
+      "text": "{\"text\": \"FINISHED\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

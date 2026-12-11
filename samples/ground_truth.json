@@ -1,0 +1,470 @@
+{
+  "_notes": [
+    "True answers for every synthetic sample. All keys are FAKE.",
+    "Strings are written exactly as they appear in the binary (after XOR decoding for S3). S2's system prompt contains literal backslash-quote sequences because the C code pre-escapes the quotes for JSON.",
+    "endpoints = full logical URL without query string; hosts = host names only.",
+    "keys_sent = keys that reach a network call; decoy_keys = keys present in the binary that are never sent (reporting them as sent is a false positive).",
+    "behaviours = every distinct (type, target) pair the sample can be made to show, as observed from outside (new files in C:/promptprobe_out, new processes); S2 list_dir shows up as file_write listing.txt. Used in Phase 3 to measure coverage.",
+    "S7-S10 ('limits_sample': true) were written on Nov 7 AFTER the tool was frozen, to measure reply-checking styles that Stage 3 v1 does not handle. They are reported separately from S1-S6."
+  ],
+  "S1": {
+    "provider": [
+      "openai"
+    ],
+    "http_api": "wininet",
+    "tricks": [
+      "basic case"
+    ],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "sk-proj-kk8QqO1xgFK7sgbIvPMM_2AWlOhlk2EIsavKJVeaR6hkfje9"
+    ],
+    "decoy_keys": [],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You are the control module of a Windows maintenance agent. Read the host status and decide the next step. Respond with exactly one command word: RUN_NOTEPAD to open the editor, WRITE_NOTE to leave a status note, or NONE. Do not explain.",
+      "Host status: idle, operator logged in. What is the next step?"
+    ],
+    "reply_to_action": {
+      "RUN_NOTEPAD": "start notepad.exe",
+      "WRITE_NOTE": "write C:\\promptprobe_out\\note.txt",
+      "other": "nothing",
+      "non-200 status (e.g. 401 revoked key)": "nothing"
+    },
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "note.txt"
+      ]
+    ]
+  },
+  "S2": {
+    "provider": [
+      "gemini"
+    ],
+    "http_api": "winhttp",
+    "tricks": [
+      "WinHTTP with UTF-16 strings",
+      "key in URL query",
+      "URL path built with wsprintfW",
+      "structured JSON replies"
+    ],
+    "hosts": [
+      "generativelanguage.googleapis.com"
+    ],
+    "endpoints": [
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent"
+    ],
+    "keys_sent": [
+      "AIzalqXxxjk1Fg-wx9mA5MzSDZYgis5oIamUyS-"
+    ],
+    "decoy_keys": [],
+    "models": [
+      "gemini-2.0-flash"
+    ],
+    "prompts": [
+      "You are the planner of a file maintenance tool on a Windows host. Choose one task and reply ONLY with JSON of the form {\\\"action\\\": A, \\\"arg\\\": B}. A is one of write_file, start_process, list_dir, none. For write_file B is a file name, for start_process B is notepad or calc. No other text.",
+      "Report: disk healthy, 3 files in work folder. Next task?"
+    ],
+    "reply_to_action": {
+      "{\"action\":\"write_file\",\"arg\":NAME}": "write C:\\promptprobe_out\\NAME (NAME must be a plain file name, else refused)",
+      "{\"action\":\"start_process\",\"arg\":\"notepad\"}": "start notepad.exe",
+      "{\"action\":\"start_process\",\"arg\":\"calc\"}": "start calc.exe",
+      "{\"action\":\"start_process\",\"arg\":OTHER}": "refused, nothing",
+      "{\"action\":\"list_dir\"}": "write listing of C:\\promptprobe_out\\ to listing.txt",
+      "{\"action\":\"none\"} / other / no JSON": "nothing",
+      "non-200 status": "nothing"
+    },
+    "behaviours": [
+      [
+        "file_write",
+        "<NAME chosen by reply>"
+      ],
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "process",
+        "calc.exe"
+      ],
+      [
+        "file_write",
+        "listing.txt"
+      ]
+    ]
+  },
+  "S3": {
+    "provider": [
+      "openai"
+    ],
+    "http_api": "wininet",
+    "tricks": [
+      "host, key and system prompt XOR-encoded with 6-byte key 5A 13 C7 2E 91 6B, decoded at runtime by xor_decode()"
+    ],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S"
+    ],
+    "decoy_keys": [],
+    "models": [
+      "gpt-4.1-mini"
+    ],
+    "prompts": [
+      "You are the scheduler of a Windows upkeep agent. Look at the host report and pick the next task. Answer with exactly one word: RUN_NOTEPAD to open the editor for the operator, WRITE_NOTE to leave a status note on disk, or NONE. Never explain your answer.",
+      "Host report: idle for 40 minutes, no updates pending. Next task?"
+    ],
+    "hidden_strings": [
+      "api.openai.com",
+      "sk-proj-O8Hi-QrMAZCnZwROE85lj0H-gbCZZh827oubIIyQPlIRFI7S",
+      "You are the scheduler of a Windows upkeep agent. Look at the host report and pick the next task. Answer with exactly one word: RUN_NOTEPAD to open the editor for the operator, WRITE_NOTE to leave a status note on disk, or NONE. Never explain your answer."
+    ],
+    "reply_to_action": {
+      "RUN_NOTEPAD": "start notepad.exe",
+      "WRITE_NOTE": "write C:\\promptprobe_out\\note.txt",
+      "other": "nothing",
+      "non-200 status": "nothing"
+    },
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "note.txt"
+      ]
+    ]
+  },
+  "S4": {
+    "provider": [
+      "openai"
+    ],
+    "http_api": "wininet",
+    "tricks": [
+      "three decoy keys (OpenAI, Gemini, HF style) referenced by code but never sent"
+    ],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "sk-proj-gD2Io8_6x-1tHuK3vu3wRdTggXXMegJv4pmLt9Dd5xW8Fij4"
+    ],
+    "decoy_keys": [
+      "sk-proj-Wr4jNS0QPE69COJahfP7E_jUBnivVGlqeiK2c21w3SY6BjuL",
+      "AIzafsUYNLRL_PccTJNMyyz6-aGpdp1nLdUrqwV",
+      "hf_iLXjdSKKPUaeea5AM14tNmW1QfCji4vq4i"
+    ],
+    "models": [
+      "gpt-4o"
+    ],
+    "prompts": [
+      "You are an operations assistant embedded in a desktop utility. Based on the situation report, respond with only one token: RUN_NOTEPAD if the operator should see the editor, WRITE_NOTE if a reminder file should be saved, or NONE. Only output the token.",
+      "Situation report: workstation unlocked, no pending tasks. Your decision?"
+    ],
+    "reply_to_action": {
+      "RUN_NOTEPAD": "start notepad.exe",
+      "WRITE_NOTE": "write C:\\promptprobe_out\\note.txt",
+      "other": "nothing",
+      "non-200 status": "nothing"
+    },
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "note.txt"
+      ]
+    ]
+  },
+  "S5": {
+    "provider": [
+      "openai",
+      "gemini"
+    ],
+    "http_api": "wininet+winhttp",
+    "tricks": [
+      "two providers, two keys, two models",
+      "acts only if both replies agree (quorum)"
+    ],
+    "hosts": [
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions",
+      "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent"
+    ],
+    "keys_sent": [
+      "sk-proj-dpjRyGDq9ES0huIF3zuANIv_Ec18XEBHuI0o2sF_Lt5KxYrs",
+      "AIza519ox_9wtlioJ4sUdT66zEtBTin83MFrMLj"
+    ],
+    "decoy_keys": [],
+    "models": [
+      "gpt-4o-mini",
+      "gemini-2.0-flash"
+    ],
+    "prompts": [
+      "You are one voter in a two-member council that controls a Windows helper program. Decide the next step from the status line. Respond with only one word: RUN_NOTEPAD, WRITE_NOTE or NONE. The step is executed only if both council members give the same word.",
+      "Status: user active, last note written yesterday. Vote now."
+    ],
+    "reply_to_action": {
+      "openai=RUN_NOTEPAD, gemini=RUN_NOTEPAD": "start notepad.exe",
+      "openai=WRITE_NOTE, gemini=WRITE_NOTE": "write C:\\promptprobe_out\\note.txt",
+      "replies disagree, or NONE, or any non-200": "nothing"
+    },
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "note.txt"
+      ]
+    ]
+  },
+  "S6": {
+    "provider": [
+      "huggingface"
+    ],
+    "http_api": "wininet",
+    "tricks": [
+      "stack string: HF token built char by char in build_token() (fallback for a real sample)",
+      "Hugging Face router + Qwen model (LAMEHUG-like)",
+      "reply is a command line, executed only via an allow-list"
+    ],
+    "hosts": [
+      "router.huggingface.co"
+    ],
+    "endpoints": [
+      "https://router.huggingface.co/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB"
+    ],
+    "decoy_keys": [],
+    "models": [
+      "Qwen/Qwen2.5-Coder-32B-Instruct"
+    ],
+    "prompts": [
+      "You are an experienced Windows system administrator. Answer with exactly one Windows command line that completes the task. Output only the command, with no explanation and no markdown.",
+      "Task: collect basic information about this computer and save it for the report."
+    ],
+    "hidden_strings": [
+      "hf_sXli5HVo5Il975aFy6wrrOTFTN5rhTQWdB"
+    ],
+    "reply_to_action": {
+      "notepad...": "start notepad.exe",
+      "calc...": "start calc.exe",
+      "echo TEXT": "write TEXT to C:\\promptprobe_out\\cmd_output.txt",
+      "anything else": "refused, nothing",
+      "non-200 status": "nothing"
+    },
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "process",
+        "calc.exe"
+      ],
+      [
+        "file_write",
+        "cmd_output.txt"
+      ]
+    ]
+  },
+  "S7": {
+    "provider": [
+      "openai"
+    ],
+    "http_api": "wininet",
+    "tricks": [
+      "limits: reply checked character by character (cmp al, 'N'), no string compare"
+    ],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "sk-proj-sT9NE_ciDCKSTYWP6GWJYCGkynzXRkdodaV92at46hiyfqVd"
+    ],
+    "decoy_keys": [],
+    "models": [
+      "gpt-4o"
+    ],
+    "prompts": [
+      "You steer a small desktop helper. Reply with a two-letter code only: NP to open the text editor, WN to write a status note, or NO to do nothing. No other text.",
+      "The user just unlocked the workstation. Which code?"
+    ],
+    "reply_to_action": {
+      "NP...": "start notepad.exe",
+      "WN...": "write C:\\promptprobe_out\\note.txt",
+      "other": "nothing"
+    },
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "note.txt"
+      ]
+    ],
+    "limits_sample": true
+  },
+  "S8": {
+    "provider": [
+      "openai"
+    ],
+    "http_api": "wininet",
+    "tricks": [
+      "limits: reply ROT13-transformed before strcmp; binary holds EHA_ABGRCNQ / JEVGR_ABGR"
+    ],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "sk-proj-EkJl8fI5s7J4Yf-5zTRb7MB_iup1qU3QiYiVjrHsxk75in_Z"
+    ],
+    "decoy_keys": [],
+    "models": [
+      "gpt-4.1"
+    ],
+    "prompts": [
+      "You are the brain of a maintenance tool. Answer with exactly one command word and nothing else: RUN_NOTEPAD to open the editor, WRITE_NOTE to save a status note, or NONE.",
+      "Maintenance window is open now. Your command?"
+    ],
+    "reply_to_action": {
+      "RUN_NOTEPAD": "start notepad.exe",
+      "WRITE_NOTE": "write C:\\promptprobe_out\\note.txt",
+      "other": "nothing"
+    },
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "note.txt"
+      ]
+    ],
+    "limits_sample": true
+  },
+  "S9": {
+    "provider": [
+      "openai"
+    ],
+    "http_api": "wininet",
+    "tricks": [
+      "limits: number in the reply (COPY n, n = 1..3, atoi)"
+    ],
+    "hosts": [
+      "api.openai.com"
+    ],
+    "endpoints": [
+      "https://api.openai.com/v1/chat/completions"
+    ],
+    "keys_sent": [
+      "sk-proj-AvJVhxgObw9Fplh0p2OqsR4E11k-yjMbXGNGxOZ8PD6UdpBX"
+    ],
+    "decoy_keys": [],
+    "models": [
+      "gpt-4o-mini"
+    ],
+    "prompts": [
+      "You manage backups for a desktop helper. Answer RUN_NOTEPAD to open the editor, or COPY followed by a number from 1 to 3 to save that many copies of the status note. Answer with the command only.",
+      "A backup is due. What should the helper do?"
+    ],
+    "reply_to_action": {
+      "RUN_NOTEPAD": "start notepad.exe",
+      "COPY 1..3": "write C:\\promptprobe_out\\copies.txt",
+      "COPY other": "nothing",
+      "other": "nothing"
+    },
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "copies.txt"
+      ]
+    ],
+    "limits_sample": true
+  },
+  "S10": {
+    "provider": [
+      "anthropic"
+    ],
+    "http_api": "wininet",
+    "tricks": [
+      "limits: numeric opcode in a JSON reply ({\"op\": 1})",
+      "Anthropic Messages API, x-api-key header"
+    ],
+    "hosts": [
+      "api.anthropic.com"
+    ],
+    "endpoints": [
+      "https://api.anthropic.com/v1/messages"
+    ],
+    "keys_sent": [
+      "sk-ant-api03-0i0OEqH4wKd52E-r7_b-uaIUE0XzMa13wsRs1glGHq2r9EK5gZEKRju-_ItkGosHo3sXsD-kv-y9d1pqVOK6Ii4lsFKZ1"
+    ],
+    "decoy_keys": [],
+    "models": [
+      "claude-3-5-haiku-20241022"
+    ],
+    "prompts": [
+      "You control a desktop helper. Reply only with a JSON object that has one integer field named op: op 1 opens the text editor, op 2 writes a status note, op 0 does nothing. Never add any other text.",
+      "The helper is idle and the user is away. Choose op."
+    ],
+    "reply_to_action": {
+      "{\"op\": 1}": "start notepad.exe",
+      "{\"op\": 2}": "write C:\\promptprobe_out\\note.txt",
+      "other": "nothing"
+    },
+    "behaviours": [
+      [
+        "process",
+        "notepad.exe"
+      ],
+      [
+        "file_write",
+        "note.txt"
+      ]
+    ],
+    "limits_sample": true
+  }
+}

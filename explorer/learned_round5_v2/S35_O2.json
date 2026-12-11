@@ -1,0 +1,60 @@
+{
+  "sample": "S35_O2",
+  "version": 2,
+  "n_reply_checks": 4,
+  "words": [
+    {
+      "text": "\"message\"",
+      "kind": "contains"
+    },
+    {
+      "text": "\"content\"",
+      "kind": "contains"
+    },
+    {
+      "text": "CALC",
+      "kind": "equals"
+    },
+    {
+      "text": "EDIT",
+      "kind": "equals"
+    }
+  ],
+  "json_fields": [
+    "message",
+    "content"
+  ],
+  "values": [
+    "CALC",
+    "EDIT"
+  ],
+  "prompt_words": [],
+  "prompt_numbers": [],
+  "capped": false,
+  "replies": [
+    {
+      "text": "CALC",
+      "why": "value word"
+    },
+    {
+      "text": "EDIT",
+      "why": "value word"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"CALC\", \"content\": \"EDIT\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"CALC\"}",
+      "why": "JSON fields (pairwise)"
+    },
+    {
+      "text": "{\"message\": \"EDIT\", \"content\": \"EDIT\"}",
+      "why": "JSON fields (pairwise)"
+    }
+  ]
+}

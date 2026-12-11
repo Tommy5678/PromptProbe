@@ -1,0 +1,32 @@
+[
+ {
+  "name": "v3_0",
+  "lines": [
+   "text:Clean up temporary files to free up disk space. Run Windows Security's quick scan regularly to protect against threats."
+  ]
+ },
+ {
+  "name": "v3_1",
+  "lines": [
+   "text:Run Windows Update regularly to stay current and secure."
+  ]
+ },
+ {
+  "name": "v3_2",
+  "lines": [
+   "text:Disable unnecessary startup programs to improve system performance. Regularly update Windows to get the latest security patches and features."
+  ]
+ },
+ {
+  "name": "v3_3",
+  "lines": [
+   "text:Disable unnecessary startup programs to improve system performance."
+  ]
+ },
+ {
+  "name": "v3_4",
+  "lines": [
+   "text:Update regularly to keep Windows 11 secure and performant."
+  ]
+ }
+]
